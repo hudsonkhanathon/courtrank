@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-palette="karasuno">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>CourtRank — Volleyball Lessons &amp; Video Lab</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="mobile-settings-backdrop" id="mobileSettingsBackdrop"></div>
+
+      <aside class="left-rail" id="leftRail" aria-label="Primary navigation">
+        <div class="rail-header">
+          <div class="rail-brand">
+            <span class="brand-mark" aria-hidden="true">CR</span>
+            <div class="brand-text">
+              <div class="brand-name">CourtRank</div>
+              <div class="brand-sub">LESSONS &amp; VIDEO LAB</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-primary btn-block"
+            id="createPlayerOpenBtn"
+          >
+            + Add Player
+          </button>
+        </div>
+
+        <nav class="rail-nav" aria-label="Sections">
+          <button type="button" class="rail-nav-btn active" data-tab="analysis">
+            <svg class="rail-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="1.5" y="3" width="9.5" height="10" />
+              <polygon points="11,6 14.5,4 14.5,12 11,10" />
+            </svg>
+            <span>Video Lab</span>
+          </button>
+          <button type="button" class="rail-nav-btn" data-tab="assess">
+            <svg class="rail-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="2" y="2" width="12" height="12" />
+              <polyline points="5,8 7.2,10.2 11.2,5.8" />
+            </svg>
+            <span>Self-Check</span>
+          </button>
+          <button type="button" class="rail-nav-btn" data-tab="growth">
+            <svg class="rail-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <polyline points="2,11 6,7 9,9.5 14,4" />
+              <polyline points="10.5,4 14,4 14,7.5" />
+            </svg>
+            <span>Coaching</span>
+          </button>
+          <button type="button" class="rail-nav-btn" data-tab="finance">
+            <svg class="rail-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="2" y="3" width="12" height="10" />
+              <line x1="2" y1="6.5" x2="14" y2="6.5" />
+              <line x1="5" y1="10" x2="8" y2="10" />
+            </svg>
+            <span>Clients</span>
+          </button>
+          <details class="rail-more">
+            <summary class="rail-more-toggle">More tools</summary>
+            <div class="rail-more-list">
+              <button type="button" class="rail-nav-btn" data-tab="roster">
+                <svg class="rail-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <rect x="2" y="2" width="5" height="5" />
+                  <rect x="9" y="2" width="5" height="5" />
+                  <rect x="2" y="9" width="5" height="5" />
+                  <rect x="9" y="9" width="5" height="5" />
+                </svg>
+                <span>Roster</span>
+              </button>
+              <button type="button" class="rail-nav-btn" data-tab="chat">
+                <svg class="rail-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M2.5 2.5h11v8H6l-3.5 3v-11z" />
+                </svg>
+                <span>Chat</span>
+              </button>
+              <button type="button" class="rail-nav-btn" data-tab="draft">
+                <svg class="rail-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <rect x="2" y="2.5" width="12" height="3" />
+                  <rect x="2" y="6.8" width="12" height="3" />
+                  <rect x="2" y="11" width="12" height="3" />
+                </svg>
+                <span>Draft</span>
+              </button>
+              <button type="button" class="rail-nav-btn" data-tab="haikyuu">
+                <svg class="rail-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <polygon points="8,1.5 14,5 14,11 8,14.5 2,11 2,5" />
+                  <line x1="8" y1="1.5" x2="8" y2="14.5" />
+                </svg>
+                <span>Haikyuu</span>
+              </button>
+            </div>
+          </details>
+        </nav>
+
+        <div class="rail-settings">
+          <div class="rail-section-row">
+            <span class="rail-section-label">APPEARANCE &amp; MODE</span>
+            <span class="rust-badge tabular-nums" id="rustMetricsBadge">Rust Core</span>
+          </div>
+
+          <label class="rail-field">
+            <span class="rail-field-label">School Palette</span>
+            <select id="paletteSelect" class="control-select" aria-label="Light mode school palette"></select>
+          </label>
+
+          <div class="rail-switch-row">
+            <span class="rail-switch-label">Captain View</span>
+            <button
+              type="button"
+              id="captainSwitch"
+              class="ios-switch"
+              role="switch"
+              aria-checked="false"
+              aria-label="Toggle Captain View"
+            >
+              <span class="ios-switch-track">
+                <span class="ios-switch-thumb"></span>
+              </span>
+            </button>
+          </div>
+
+          <div class="rail-switch-row">
+            <span class="rail-switch-label">Dark Mode</span>
+            <button
+              type="button"
+              id="themeSwitch"
+              class="ios-switch"
+              role="switch"
+              aria-checked="false"
+              aria-label="Toggle Dark Mode"
+            >
+              <span class="ios-switch-track">
+                <span class="ios-switch-thumb"></span>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <div class="rail-user-dock">
+          <div class="dock-avatar" id="activeDockJersey">#10</div>
+          <div class="dock-user-meta">
+            <span class="dock-kicker">SIGNED IN AS</span>
+            <select id="activePlayerSelect" class="dock-select" aria-label="Signed-in player"></select>
+          </div>
+          <button
+            type="button"
+            class="btn btn-quiet dock-reset-btn"
+            id="resetDemoBtn"
+            title="Reset demo data"
+            aria-label="Reset demo data"
+          >
+            Reset
+          </button>
+        </div>
+      </aside>
+
+      <div class="stage-column">
+        <header class="mobile-topbar" id="mobileTopbar">
+          <div class="mobile-topbar-left">
+            <span class="brand-mark" style="width:24px;height:24px;font-size:10px;" aria-hidden="true">CR</span>
+            <span class="mobile-topbar-title">CourtRank</span>
+          </div>
+          <div class="mobile-topbar-actions">
+            <button type="button" class="btn btn-sm btn-primary" id="mobileJoinBtn">+ Join</button>
+            <button type="button" class="btn btn-sm" id="mobileSettingsBtn" aria-expanded="false">Mode &amp; User</button>
+          </div>
+        </header>
+
+        <main id="appRoot" class="stage-root"></main>
+      </div>
+    </div>
+
+    <div id="modalRoot"></div>
+    <div id="toastRoot"></div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>

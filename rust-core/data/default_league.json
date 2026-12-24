@@ -1,0 +1,3271 @@
+{
+  "defaultState": {
+    "schemaVersion": 2,
+    "theme": "light",
+    "palette": "karasuno",
+    "viewMode": "player",
+    "activePlayerId": "p-ren",
+    "selectedPlayerId": "p-ren",
+    "players": [
+      {
+        "id": "p-ren",
+        "name": "Ren Takahashi",
+        "jersey": 10,
+        "position": "OH",
+        "height": "5'10\"",
+        "reach": "10'3\"",
+        "currentGoal": "Stay patient on out-of-system pipe sets and sharpen float serve zone-1 accuracy.",
+        "avatarInitials": "RT",
+        "selfStats": {
+          "physical": {
+            "power": 7,
+            "jumping": 8,
+            "stamina": 8,
+            "speed": 8,
+            "agility": 7,
+            "gameSense": 7
+          },
+          "technique": {
+            "serve": 6,
+            "reception": 7,
+            "dig": 7,
+            "setting": 5,
+            "spike": 8,
+            "block": 6
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Maya Chen",
+            "physical": {
+              "power": 7,
+              "jumping": 9,
+              "stamina": 8,
+              "speed": 9,
+              "agility": 8,
+              "gameSense": 8
+            },
+            "technique": {
+              "serve": 5,
+              "reception": 6,
+              "dig": 8,
+              "setting": 6,
+              "spike": 8,
+              "block": 5
+            },
+            "shoutouts": [
+              "Court Energy & Hype",
+              "Fastest Learner"
+            ]
+          },
+          {
+            "raterName": "Devon Brooks",
+            "physical": {
+              "power": 8,
+              "jumping": 9,
+              "stamina": 9,
+              "speed": 8,
+              "agility": 8,
+              "gameSense": 7
+            },
+            "technique": {
+              "serve": 6,
+              "reception": 6,
+              "dig": 8,
+              "setting": 5,
+              "spike": 9,
+              "block": 6
+            },
+            "shoutouts": [
+              "Clutch Under Pressure",
+              "Always Covers Hitters"
+            ]
+          },
+          {
+            "raterName": "Sora Patel",
+            "physical": {
+              "power": 7,
+              "jumping": 8,
+              "stamina": 8,
+              "speed": 9,
+              "agility": 8,
+              "gameSense": 8
+            },
+            "technique": {
+              "serve": 5,
+              "reception": 7,
+              "dig": 8,
+              "setting": 6,
+              "spike": 8,
+              "block": 5
+            },
+            "shoutouts": [
+              "Smart Shot Placement",
+              "Court Energy & Hype"
+            ]
+          },
+          {
+            "raterName": "Elena Alvarez",
+            "physical": {
+              "power": 7,
+              "jumping": 9,
+              "stamina": 8,
+              "speed": 8,
+              "agility": 7,
+              "gameSense": 8
+            },
+            "technique": {
+              "serve": 5,
+              "reception": 6,
+              "dig": 7,
+              "setting": 5,
+              "spike": 8,
+              "block": 6
+            },
+            "shoutouts": [
+              "Fastest Learner"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-ren-1",
+            "title": "Set 3 Cross-Court Tool off Double Block",
+            "skill": "spike",
+            "platform": "TikTok",
+            "url": "https://www.tiktok.com/search?q=volleyball%20tooling%20the%20block%20highlight",
+            "summary": "High contact wipe off outside blocker hands at 22–21 in Tuesday Open Gym.",
+            "duration": "0:18"
+          },
+          {
+            "id": "h-ren-2",
+            "title": "Diving Seam Save to Quick Transition",
+            "skill": "dig",
+            "platform": "Instagram",
+            "url": "https://www.instagram.com/explore/search/keyword/?q=volleyball%20defensive%20dig%20highlight",
+            "summary": "Read the sharp angle tip, sprawled cleanly, and bounced right back to hit.",
+            "duration": "0:24"
+          }
+        ]
+      },
+      {
+        "id": "p-maya",
+        "name": "Maya Chen",
+        "jersey": 9,
+        "position": "S",
+        "height": "5'7\"",
+        "reach": "9'6\"",
+        "currentGoal": "Disguise back-sets longer to freeze the opposing middle blocker.",
+        "avatarInitials": "MC",
+        "selfStats": {
+          "physical": {
+            "power": 5,
+            "jumping": 6,
+            "stamina": 8,
+            "speed": 8,
+            "agility": 9,
+            "gameSense": 9
+          },
+          "technique": {
+            "serve": 8,
+            "reception": 6,
+            "dig": 8,
+            "setting": 9,
+            "spike": 5,
+            "block": 6
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Ren Takahashi",
+            "physical": {
+              "power": 6,
+              "jumping": 7,
+              "stamina": 9,
+              "speed": 8,
+              "agility": 9,
+              "gameSense": 10
+            },
+            "technique": {
+              "serve": 8,
+              "reception": 6,
+              "dig": 8,
+              "setting": 9,
+              "spike": 6,
+              "block": 6
+            },
+            "shoutouts": [
+              "Calm Out-of-System Anchor",
+              "Clutch Under Pressure"
+            ]
+          },
+          {
+            "raterName": "Tariq Vance",
+            "physical": {
+              "power": 5,
+              "jumping": 6,
+              "stamina": 9,
+              "speed": 9,
+              "agility": 9,
+              "gameSense": 9
+            },
+            "technique": {
+              "serve": 9,
+              "reception": 6,
+              "dig": 8,
+              "setting": 10,
+              "spike": 5,
+              "block": 6
+            },
+            "shoutouts": [
+              "Consistent Float Serve",
+              "Great Seam Communication"
+            ]
+          },
+          {
+            "raterName": "Lucas Meyer",
+            "physical": {
+              "power": 6,
+              "jumping": 6,
+              "stamina": 8,
+              "speed": 8,
+              "agility": 9,
+              "gameSense": 9
+            },
+            "technique": {
+              "serve": 8,
+              "reception": 7,
+              "dig": 8,
+              "setting": 9,
+              "spike": 5,
+              "block": 7
+            },
+            "shoutouts": [
+              "Calm Out-of-System Anchor"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-maya-1",
+            "title": "One-Hand Jump Set Back to Opposite",
+            "skill": "setting",
+            "platform": "Instagram",
+            "url": "https://www.instagram.com/explore/search/keyword/?q=volleyball%20setter%20back%20set",
+            "summary": "Turned a tight overpass into a clean 1-on-1 back-row attack.",
+            "duration": "0:15"
+          },
+          {
+            "id": "h-maya-2",
+            "title": "3-Point Float Serve Run in Finals",
+            "skill": "serve",
+            "platform": "YouTube",
+            "url": "https://www.youtube.com/results?search_query=volleyball+float+serve+run+highlights",
+            "summary": "Deep seam floats forcing out-of-system passes on three straight serves.",
+            "duration": "0:42"
+          }
+        ]
+      },
+      {
+        "id": "p-sora",
+        "name": "Sora Patel",
+        "jersey": 4,
+        "position": "L",
+        "height": "5'6\"",
+        "reach": "9'2\"",
+        "currentGoal": "Call seams half a beat earlier and keep platform quiet on fast topspin serves.",
+        "avatarInitials": "SP",
+        "selfStats": {
+          "physical": {
+            "power": 4,
+            "jumping": 5,
+            "stamina": 9,
+            "speed": 9,
+            "agility": 9,
+            "gameSense": 8
+          },
+          "technique": {
+            "serve": 6,
+            "reception": 9,
+            "dig": 9,
+            "setting": 7,
+            "spike": 3,
+            "block": 2
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Ren Takahashi",
+            "physical": {
+              "power": 4,
+              "jumping": 6,
+              "stamina": 9,
+              "speed": 10,
+              "agility": 10,
+              "gameSense": 9
+            },
+            "technique": {
+              "serve": 6,
+              "reception": 9,
+              "dig": 10,
+              "setting": 8,
+              "spike": 3,
+              "block": 2
+            },
+            "shoutouts": [
+              "Fearless Floor Defense",
+              "Great Seam Communication"
+            ]
+          },
+          {
+            "raterName": "Maya Chen",
+            "physical": {
+              "power": 4,
+              "jumping": 5,
+              "stamina": 9,
+              "speed": 9,
+              "agility": 9,
+              "gameSense": 9
+            },
+            "technique": {
+              "serve": 6,
+              "reception": 10,
+              "dig": 9,
+              "setting": 8,
+              "spike": 4,
+              "block": 2
+            },
+            "shoutouts": [
+              "Calm Out-of-System Anchor",
+              "Fearless Floor Defense"
+            ]
+          },
+          {
+            "raterName": "Elena Alvarez",
+            "physical": {
+              "power": 5,
+              "jumping": 5,
+              "stamina": 9,
+              "speed": 9,
+              "agility": 10,
+              "gameSense": 9
+            },
+            "technique": {
+              "serve": 6,
+              "reception": 9,
+              "dig": 10,
+              "setting": 7,
+              "spike": 3,
+              "block": 2
+            },
+            "shoutouts": [
+              "Court Energy & Hype"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-sora-1",
+            "title": "Pancake Save + Bump Set from Court Corner",
+            "skill": "dig",
+            "platform": "TikTok",
+            "url": "https://www.tiktok.com/search?q=volleyball%20libero%20pancake%20save",
+            "summary": "Kept a tipped ball off the hardwood by inches and put up a high playable 2-ball.",
+            "duration": "0:21"
+          },
+          {
+            "id": "h-sora-2",
+            "title": "Perfect 3-Option Serve Receive Streak",
+            "skill": "reception",
+            "platform": "YouTube",
+            "url": "https://www.youtube.com/results?search_query=libero+serve+receive+dimes",
+            "summary": "Five consecutive passes right on the setter’s forehead against jump-topspin.",
+            "duration": "0:36"
+          }
+        ]
+      },
+      {
+        "id": "p-tariq",
+        "name": "Tariq Vance",
+        "jersey": 11,
+        "position": "MB",
+        "height": "6'3\"",
+        "reach": "10'9\"",
+        "currentGoal": "Close the pin seam faster against fast-tempo outside sets.",
+        "avatarInitials": "TV",
+        "selfStats": {
+          "physical": {
+            "power": 8,
+            "jumping": 9,
+            "stamina": 7,
+            "speed": 7,
+            "agility": 7,
+            "gameSense": 8
+          },
+          "technique": {
+            "serve": 7,
+            "reception": 4,
+            "dig": 5,
+            "setting": 5,
+            "spike": 8,
+            "block": 9
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Maya Chen",
+            "physical": {
+              "power": 8,
+              "jumping": 9,
+              "stamina": 7,
+              "speed": 7,
+              "agility": 7,
+              "gameSense": 9
+            },
+            "technique": {
+              "serve": 7,
+              "reception": 4,
+              "dig": 6,
+              "setting": 5,
+              "spike": 8,
+              "block": 10
+            },
+            "shoutouts": [
+              "Net Presence",
+              "Clutch Under Pressure"
+            ]
+          },
+          {
+            "raterName": "Devon Brooks",
+            "physical": {
+              "power": 9,
+              "jumping": 9,
+              "stamina": 8,
+              "speed": 7,
+              "agility": 7,
+              "gameSense": 8
+            },
+            "technique": {
+              "serve": 7,
+              "reception": 4,
+              "dig": 5,
+              "setting": 4,
+              "spike": 9,
+              "block": 9
+            },
+            "shoutouts": [
+              "Net Presence"
+            ]
+          },
+          {
+            "raterName": "Jules Park",
+            "physical": {
+              "power": 8,
+              "jumping": 8,
+              "stamina": 7,
+              "speed": 8,
+              "agility": 7,
+              "gameSense": 8
+            },
+            "technique": {
+              "serve": 7,
+              "reception": 5,
+              "dig": 6,
+              "setting": 5,
+              "spike": 8,
+              "block": 9
+            },
+            "shoutouts": [
+              "Always Covers Hitters",
+              "Net Presence"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-tariq-1",
+            "title": "Solo Roof Block Reading Setter Back-Quick",
+            "skill": "block",
+            "platform": "Instagram",
+            "url": "https://www.instagram.com/explore/search/keyword/?q=volleyball%20middle%20blocker%20roof",
+            "summary": "Held middle, read the shoulder dip, and sealed straight down on the 31.",
+            "duration": "0:14"
+          }
+        ]
+      },
+      {
+        "id": "p-devon",
+        "name": "Devon Brooks",
+        "jersey": 3,
+        "position": "OPP",
+        "height": "6'1\"",
+        "reach": "10'6\"",
+        "currentGoal": "Add a controlled off-speed roll shot when the double block seals the line.",
+        "avatarInitials": "DB",
+        "selfStats": {
+          "physical": {
+            "power": 9,
+            "jumping": 8,
+            "stamina": 7,
+            "speed": 7,
+            "agility": 6,
+            "gameSense": 7
+          },
+          "technique": {
+            "serve": 8,
+            "reception": 5,
+            "dig": 6,
+            "setting": 6,
+            "spike": 9,
+            "block": 8
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Maya Chen",
+            "physical": {
+              "power": 10,
+              "jumping": 8,
+              "stamina": 7,
+              "speed": 7,
+              "agility": 6,
+              "gameSense": 7
+            },
+            "technique": {
+              "serve": 9,
+              "reception": 5,
+              "dig": 6,
+              "setting": 6,
+              "spike": 9,
+              "block": 8
+            },
+            "shoutouts": [
+              "Clutch Under Pressure",
+              "Net Presence"
+            ]
+          },
+          {
+            "raterName": "Ren Takahashi",
+            "physical": {
+              "power": 9,
+              "jumping": 9,
+              "stamina": 7,
+              "speed": 7,
+              "agility": 7,
+              "gameSense": 7
+            },
+            "technique": {
+              "serve": 8,
+              "reception": 6,
+              "dig": 6,
+              "setting": 6,
+              "spike": 9,
+              "block": 8
+            },
+            "shoutouts": [
+              "Court Energy & Hype"
+            ]
+          },
+          {
+            "raterName": "Tariq Vance",
+            "physical": {
+              "power": 9,
+              "jumping": 8,
+              "stamina": 8,
+              "speed": 7,
+              "agility": 6,
+              "gameSense": 8
+            },
+            "technique": {
+              "serve": 8,
+              "reception": 5,
+              "dig": 7,
+              "setting": 5,
+              "spike": 9,
+              "block": 8
+            },
+            "shoutouts": [
+              "Clutch Under Pressure"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-devon-1",
+            "title": "D-Ball Back-Row Cannon Down the Seam",
+            "skill": "spike",
+            "platform": "YouTube",
+            "url": "https://www.youtube.com/results?search_query=volleyball+opposite+back+row+attack",
+            "summary": "Clean 3-step approach from behind the 10ft line splitting both blockers.",
+            "duration": "0:19"
+          },
+          {
+            "id": "h-devon-2",
+            "title": "Topspin Jump Serve Ace on Set Point",
+            "skill": "serve",
+            "platform": "TikTok",
+            "url": "https://www.tiktok.com/search?q=volleyball%20jump%20topspin%20serve",
+            "summary": "Heavy dive straight onto the deep zone-5 baseline.",
+            "duration": "0:12"
+          }
+        ]
+      },
+      {
+        "id": "p-elena",
+        "name": "Elena Alvarez",
+        "jersey": 1,
+        "position": "OH",
+        "height": "5'9\"",
+        "reach": "9'10\"",
+        "currentGoal": "Increase jump height out of transition and stay aggressive against tall pins.",
+        "avatarInitials": "EA",
+        "selfStats": {
+          "physical": {
+            "power": 6,
+            "jumping": 6,
+            "stamina": 9,
+            "speed": 8,
+            "agility": 8,
+            "gameSense": 9
+          },
+          "technique": {
+            "serve": 7,
+            "reception": 9,
+            "dig": 8,
+            "setting": 7,
+            "spike": 7,
+            "block": 6
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Sora Patel",
+            "physical": {
+              "power": 7,
+              "jumping": 7,
+              "stamina": 9,
+              "speed": 8,
+              "agility": 8,
+              "gameSense": 9
+            },
+            "technique": {
+              "serve": 8,
+              "reception": 9,
+              "dig": 9,
+              "setting": 7,
+              "spike": 8,
+              "block": 6
+            },
+            "shoutouts": [
+              "Great Seam Communication",
+              "Calm Out-of-System Anchor"
+            ]
+          },
+          {
+            "raterName": "Ren Takahashi",
+            "physical": {
+              "power": 6,
+              "jumping": 6,
+              "stamina": 9,
+              "speed": 8,
+              "agility": 9,
+              "gameSense": 10
+            },
+            "technique": {
+              "serve": 7,
+              "reception": 10,
+              "dig": 9,
+              "setting": 8,
+              "spike": 7,
+              "block": 6
+            },
+            "shoutouts": [
+              "Smart Shot Placement",
+              "Always Covers Hitters"
+            ]
+          },
+          {
+            "raterName": "Maya Chen",
+            "physical": {
+              "power": 7,
+              "jumping": 7,
+              "stamina": 9,
+              "speed": 8,
+              "agility": 8,
+              "gameSense": 9
+            },
+            "technique": {
+              "serve": 8,
+              "reception": 9,
+              "dig": 8,
+              "setting": 7,
+              "spike": 8,
+              "block": 7
+            },
+            "shoutouts": [
+              "Consistent Float Serve"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-elena-1",
+            "title": "Deep Corner Roll Shot Over Tight Double Block",
+            "skill": "spike",
+            "platform": "Instagram",
+            "url": "https://www.instagram.com/explore/search/keyword/?q=volleyball%20smart%20roll%20shot",
+            "summary": "Spotted the setter stuck at the net and dropped a rainbow tip into empty zone 1.",
+            "duration": "0:16"
+          }
+        ]
+      },
+      {
+        "id": "p-lucas",
+        "name": "Lucas Meyer",
+        "jersey": 7,
+        "position": "S",
+        "height": "6'0\"",
+        "reach": "10'1\"",
+        "currentGoal": "Speed up defensive pursuit on shanked first balls.",
+        "avatarInitials": "LM",
+        "selfStats": {
+          "physical": {
+            "power": 7,
+            "jumping": 7,
+            "stamina": 7,
+            "speed": 6,
+            "agility": 7,
+            "gameSense": 8
+          },
+          "technique": {
+            "serve": 8,
+            "reception": 6,
+            "dig": 6,
+            "setting": 8,
+            "spike": 7,
+            "block": 8
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Maya Chen",
+            "physical": {
+              "power": 7,
+              "jumping": 8,
+              "stamina": 7,
+              "speed": 6,
+              "agility": 7,
+              "gameSense": 9
+            },
+            "technique": {
+              "serve": 8,
+              "reception": 6,
+              "dig": 7,
+              "setting": 8,
+              "spike": 7,
+              "block": 8
+            },
+            "shoutouts": [
+              "Net Presence",
+              "Smart Shot Placement"
+            ]
+          },
+          {
+            "raterName": "Devon Brooks",
+            "physical": {
+              "power": 7,
+              "jumping": 8,
+              "stamina": 8,
+              "speed": 6,
+              "agility": 7,
+              "gameSense": 8
+            },
+            "technique": {
+              "serve": 9,
+              "reception": 5,
+              "dig": 6,
+              "setting": 8,
+              "spike": 7,
+              "block": 8
+            },
+            "shoutouts": [
+              "Consistent Float Serve"
+            ]
+          },
+          {
+            "raterName": "Tariq Vance",
+            "physical": {
+              "power": 7,
+              "jumping": 7,
+              "stamina": 7,
+              "speed": 6,
+              "agility": 7,
+              "gameSense": 9
+            },
+            "technique": {
+              "serve": 8,
+              "reception": 6,
+              "dig": 6,
+              "setting": 9,
+              "spike": 7,
+              "block": 8
+            },
+            "shoutouts": [
+              "Net Presence"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-lucas-1",
+            "title": "Left-Hand Setter Dump on 2nd Touch",
+            "skill": "setting",
+            "platform": "TikTok",
+            "url": "https://www.tiktok.com/search?q=volleyball%20setter%20dump%20left%20hand",
+            "summary": "Baited the middle blocker with eyes on the outside, then tucked it deep.",
+            "duration": "0:11"
+          }
+        ]
+      },
+      {
+        "id": "p-jules",
+        "name": "Jules Park",
+        "jersey": 12,
+        "position": "MB",
+        "height": "6'1\"",
+        "reach": "10'4\"",
+        "currentGoal": "Build faster lateral shuffle footwork and stronger serve-receive awareness when stuck in back row.",
+        "avatarInitials": "JP",
+        "avatarUrl": "",
+        "bannerUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20200%22%3E%3Crect%20width%3D%22800%22%20height%3D%22200%22%20fill%3D%22%23271745%22%2F%3E%3Cpolygon%20points%3D%22120%2C200%20240%2C20%20560%2C20%20680%2C200%22%20fill%3D%22%233B2366%22%20stroke%3D%22%23A78BFA%22%20stroke-width%3D%223%22%2F%3E%3Cline%20x1%3D%22175%22%20y1%3D%22110%22%20x2%3D%22625%22%20y2%3D%22110%22%20stroke%3D%22%23FBBF24%22%20stroke-width%3D%223%22%2F%3E%3Crect%20x%3D%22372%22%20y%3D%2246%22%20width%3D%2256%22%20height%3D%2210%22%20fill%3D%22%23FFFFFF%22%2F%3E%3C%2Fsvg%3E",
+        "bannerColor": "",
+        "selfStats": {
+          "physical": {
+            "power": 6,
+            "jumping": 7,
+            "stamina": 8,
+            "speed": 7,
+            "agility": 6,
+            "gameSense": 7
+          },
+          "technique": {
+            "serve": 6,
+            "reception": 5,
+            "dig": 6,
+            "setting": 5,
+            "spike": 7,
+            "block": 7
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Tariq Vance",
+            "physical": {
+              "power": 7,
+              "jumping": 8,
+              "stamina": 8,
+              "speed": 8,
+              "agility": 7,
+              "gameSense": 8
+            },
+            "technique": {
+              "serve": 7,
+              "reception": 5,
+              "dig": 6,
+              "setting": 5,
+              "spike": 8,
+              "block": 8
+            },
+            "shoutouts": [
+              "Fastest Learner",
+              "Always Covers Hitters"
+            ]
+          },
+          {
+            "raterName": "Elena Alvarez",
+            "physical": {
+              "power": 7,
+              "jumping": 8,
+              "stamina": 9,
+              "speed": 7,
+              "agility": 7,
+              "gameSense": 7
+            },
+            "technique": {
+              "serve": 6,
+              "reception": 5,
+              "dig": 7,
+              "setting": 5,
+              "spike": 7,
+              "block": 8
+            },
+            "shoutouts": [
+              "Court Energy & Hype",
+              "Fastest Learner"
+            ]
+          },
+          {
+            "raterName": "Sora Patel",
+            "physical": {
+              "power": 6,
+              "jumping": 8,
+              "stamina": 8,
+              "speed": 8,
+              "agility": 7,
+              "gameSense": 8
+            },
+            "technique": {
+              "serve": 7,
+              "reception": 5,
+              "dig": 6,
+              "setting": 6,
+              "spike": 8,
+              "block": 8
+            },
+            "shoutouts": [
+              "Fastest Learner",
+              "Net Presence"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-jules-1",
+            "title": "First-Tempo Quick Hit Transition",
+            "skill": "spike",
+            "platform": "YouTube",
+            "url": "https://www.youtube.com/results?search_query=volleyball+middle+blocker+quick+attack",
+            "summary": "Beat the split block off a low pass with fast 3-step transition.",
+            "duration": "0:17"
+          }
+        ]
+      },
+      {
+        "id": "p-noah",
+        "name": "Noah Kim",
+        "jersey": 2,
+        "position": "S",
+        "height": "5'11\"",
+        "reach": "9'11\"",
+        "currentGoal": "Keep jump-set tempo steady on 2nd balls off deep serve-receive.",
+        "avatarInitials": "NK",
+        "avatarUrl": "",
+        "bannerUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20200%22%3E%3Crect%20width%3D%22800%22%20height%3D%22200%22%20fill%3D%22%23C96A2B%22%2F%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22800%22%20height%3D%2244%22%20fill%3D%22%23181A22%22%2F%3E%3Crect%20x%3D%2270%22%20y%3D%2264%22%20width%3D%22660%22%20height%3D%22118%22%20fill%3D%22%23D97E3C%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%2F%3E%3Cline%20x1%3D%22290%22%20y1%3D%2264%22%20x2%3D%22290%22%20y2%3D%22182%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%2F%3E%3Cline%20x1%3D%22510%22%20y1%3D%2264%22%20x2%3D%22510%22%20y2%3D%22182%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%2F%3E%3Cline%20x1%3D%22400%22%20y1%3D%2248%22%20x2%3D%22400%22%20y2%3D%22194%22%20stroke%3D%22%23181A22%22%20stroke-width%3D%228%22%2F%3E%3C%2Fsvg%3E",
+        "bannerColor": "",
+        "selfStats": {
+          "physical": {
+            "power": 6,
+            "jumping": 7,
+            "stamina": 8,
+            "speed": 8,
+            "agility": 8,
+            "gameSense": 9
+          },
+          "technique": {
+            "serve": 8,
+            "reception": 6,
+            "dig": 7,
+            "setting": 8,
+            "spike": 6,
+            "block": 7
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Ren Takahashi",
+            "physical": {
+              "power": 7,
+              "jumping": 7,
+              "stamina": 9,
+              "speed": 8,
+              "agility": 9,
+              "gameSense": 9
+            },
+            "technique": {
+              "serve": 8,
+              "reception": 7,
+              "dig": 7,
+              "setting": 9,
+              "spike": 6,
+              "block": 8
+            },
+            "shoutouts": [
+              "Calm Out-of-System Anchor",
+              "Great Seam Communication"
+            ]
+          },
+          {
+            "raterName": "Sora Patel",
+            "physical": {
+              "power": 6,
+              "jumping": 8,
+              "stamina": 8,
+              "speed": 9,
+              "agility": 8,
+              "gameSense": 10
+            },
+            "technique": {
+              "serve": 9,
+              "reception": 6,
+              "dig": 8,
+              "setting": 8,
+              "spike": 7,
+              "block": 7
+            },
+            "shoutouts": [
+              "Calm Out-of-System Anchor"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-p-noah-1",
+            "title": "Tight-Net Reverse Quick Set to #8",
+            "skill": "setting",
+            "platform": "Instagram",
+            "url": "https://www.instagram.com/explore/search/keyword/?q=volleyball%20highlight",
+            "summary": "Baited the opposing middle on an off-pass and dished a one-hand back-1.",
+            "duration": "0:18"
+          }
+        ]
+      },
+      {
+        "id": "p-marcus",
+        "name": "Marcus Holloway",
+        "jersey": 8,
+        "position": "MB",
+        "height": "6'4\"",
+        "reach": "10'11\"",
+        "currentGoal": "Stay loaded on read-block footwork before committing to pins.",
+        "avatarInitials": "MH",
+        "avatarUrl": "",
+        "bannerUrl": "",
+        "bannerColor": "#181A22",
+        "selfStats": {
+          "physical": {
+            "power": 9,
+            "jumping": 9,
+            "stamina": 7,
+            "speed": 7,
+            "agility": 6,
+            "gameSense": 7
+          },
+          "technique": {
+            "serve": 7,
+            "reception": 4,
+            "dig": 5,
+            "setting": 5,
+            "spike": 8,
+            "block": 9
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Noah Kim",
+            "physical": {
+              "power": 10,
+              "jumping": 9,
+              "stamina": 8,
+              "speed": 7,
+              "agility": 7,
+              "gameSense": 7
+            },
+            "technique": {
+              "serve": 7,
+              "reception": 5,
+              "dig": 5,
+              "setting": 6,
+              "spike": 8,
+              "block": 10
+            },
+            "shoutouts": [
+              "Net Presence",
+              "Always Covers Hitters"
+            ]
+          },
+          {
+            "raterName": "Elena Alvarez",
+            "physical": {
+              "power": 9,
+              "jumping": 10,
+              "stamina": 7,
+              "speed": 8,
+              "agility": 6,
+              "gameSense": 8
+            },
+            "technique": {
+              "serve": 8,
+              "reception": 4,
+              "dig": 6,
+              "setting": 5,
+              "spike": 9,
+              "block": 9
+            },
+            "shoutouts": [
+              "Net Presence"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-p-marcus-1",
+            "title": "31 Slide Read Block & Quick Transition Bounce",
+            "skill": "block",
+            "platform": "TikTok",
+            "url": "https://www.tiktok.com/search?q=volleyball%20highlight",
+            "summary": "Pressed square over the net to shut down a first-tempo middle.",
+            "duration": "0:18"
+          }
+        ]
+      },
+      {
+        "id": "p-hana",
+        "name": "Hana Mori",
+        "jersey": 15,
+        "position": "OPP",
+        "height": "5'11\"",
+        "reach": "10'2\"",
+        "currentGoal": "Tool the outside blocker hands cleanly when tight to the antenna.",
+        "avatarInitials": "HM",
+        "avatarUrl": "",
+        "bannerUrl": "",
+        "bannerColor": "",
+        "selfStats": {
+          "physical": {
+            "power": 8,
+            "jumping": 8,
+            "stamina": 8,
+            "speed": 7,
+            "agility": 7,
+            "gameSense": 8
+          },
+          "technique": {
+            "serve": 8,
+            "reception": 6,
+            "dig": 7,
+            "setting": 6,
+            "spike": 8,
+            "block": 8
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Ren Takahashi",
+            "physical": {
+              "power": 9,
+              "jumping": 8,
+              "stamina": 9,
+              "speed": 7,
+              "agility": 8,
+              "gameSense": 8
+            },
+            "technique": {
+              "serve": 8,
+              "reception": 7,
+              "dig": 7,
+              "setting": 7,
+              "spike": 8,
+              "block": 9
+            },
+            "shoutouts": [
+              "Clutch Under Pressure",
+              "Smart Shot Placement"
+            ]
+          },
+          {
+            "raterName": "Marcus Holloway",
+            "physical": {
+              "power": 8,
+              "jumping": 9,
+              "stamina": 8,
+              "speed": 8,
+              "agility": 7,
+              "gameSense": 9
+            },
+            "technique": {
+              "serve": 9,
+              "reception": 6,
+              "dig": 8,
+              "setting": 6,
+              "spike": 9,
+              "block": 8
+            },
+            "shoutouts": [
+              "Clutch Under Pressure"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-p-hana-1",
+            "title": "Right-Side Line Shot Past Double Block",
+            "skill": "spike",
+            "platform": "YouTube",
+            "url": "https://www.youtube.com/results?search_query=volleyball+league+highlight",
+            "summary": "High arm swing down the right sideline at 21-20.",
+            "duration": "0:18"
+          }
+        ]
+      },
+      {
+        "id": "p-koji",
+        "name": "Koji Watanabe",
+        "jersey": 5,
+        "position": "OH",
+        "height": "6'0\"",
+        "reach": "10'4\"",
+        "currentGoal": "Keep serve-receive platform quiet against short floats.",
+        "avatarInitials": "KW",
+        "avatarUrl": "",
+        "bannerUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20200%22%3E%3Crect%20width%3D%22800%22%20height%3D%22200%22%20fill%3D%22%23161922%22%2F%3E%3Crect%20x%3D%220%22%20y%3D%2242%22%20width%3D%22800%22%20height%3D%2210%22%20fill%3D%22%23FFFFFF%22%2F%3E%3Crect%20x%3D%220%22%20y%3D%2234%22%20width%3D%22800%22%20height%3D%228%22%20fill%3D%22%23E56324%22%2F%3E%3Cg%20stroke%3D%22%23363B4D%22%20stroke-width%3D%222%22%3E%3Cline%20x1%3D%220%22%20y1%3D%2276%22%20x2%3D%22800%22%20y2%3D%2276%22%2F%3E%3Cline%20x1%3D%220%22%20y1%3D%22106%22%20x2%3D%22800%22%20y2%3D%22106%22%2F%3E%3Cline%20x1%3D%220%22%20y1%3D%22136%22%20x2%3D%22800%22%20y2%3D%22136%22%2F%3E%3Cline%20x1%3D%220%22%20y1%3D%22166%22%20x2%3D%22800%22%20y2%3D%22166%22%2F%3E%3Cline%20x1%3D%2280%22%20y1%3D%2252%22%20x2%3D%2280%22%20y2%3D%22200%22%2F%3E%3Cline%20x1%3D%22160%22%20y1%3D%2252%22%20x2%3D%22160%22%20y2%3D%22200%22%2F%3E%3Cline%20x1%3D%22240%22%20y1%3D%2252%22%20x2%3D%22240%22%20y2%3D%22200%22%2F%3E%3Cline%20x1%3D%22320%22%20y1%3D%2252%22%20x2%3D%22320%22%20y2%3D%22200%22%2F%3E%3Cline%20x1%3D%22400%22%20y1%3D%2252%22%20x2%3D%22400%22%20y2%3D%22200%22%2F%3E%3Cline%20x1%3D%22480%22%20y1%3D%2252%22%20x2%3D%22480%22%20y2%3D%22200%22%2F%3E%3Cline%20x1%3D%22560%22%20y1%3D%2252%22%20x2%3D%22560%22%20y2%3D%22200%22%2F%3E%3Cline%20x1%3D%22640%22%20y1%3D%2252%22%20x2%3D%22640%22%20y2%3D%22200%22%2F%3E%3Cline%20x1%3D%22720%22%20y1%3D%2252%22%20x2%3D%22720%22%20y2%3D%22200%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E",
+        "bannerColor": "",
+        "selfStats": {
+          "physical": {
+            "power": 7,
+            "jumping": 8,
+            "stamina": 8,
+            "speed": 8,
+            "agility": 8,
+            "gameSense": 8
+          },
+          "technique": {
+            "serve": 7,
+            "reception": 8,
+            "dig": 8,
+            "setting": 6,
+            "spike": 8,
+            "block": 7
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Maya Chen",
+            "physical": {
+              "power": 8,
+              "jumping": 8,
+              "stamina": 9,
+              "speed": 8,
+              "agility": 9,
+              "gameSense": 8
+            },
+            "technique": {
+              "serve": 7,
+              "reception": 9,
+              "dig": 8,
+              "setting": 7,
+              "spike": 8,
+              "block": 8
+            },
+            "shoutouts": [
+              "Fastest Learner",
+              "Smart Shot Placement"
+            ]
+          },
+          {
+            "raterName": "Devon Brooks",
+            "physical": {
+              "power": 7,
+              "jumping": 9,
+              "stamina": 8,
+              "speed": 9,
+              "agility": 8,
+              "gameSense": 9
+            },
+            "technique": {
+              "serve": 8,
+              "reception": 8,
+              "dig": 9,
+              "setting": 6,
+              "spike": 9,
+              "block": 7
+            },
+            "shoutouts": [
+              "Fastest Learner"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-p-koji-1",
+            "title": "Pipe Attack Transition off Free Ball",
+            "skill": "spike",
+            "platform": "TikTok",
+            "url": "https://www.tiktok.com/search?q=volleyball%20highlight",
+            "summary": "Explosive step-in from back middle off Maya’s tempo bump.",
+            "duration": "0:18"
+          }
+        ]
+      },
+      {
+        "id": "p-claire",
+        "name": "Claire Bennett",
+        "jersey": 14,
+        "position": "OH",
+        "height": "5'10\"",
+        "reach": "10'0\"",
+        "currentGoal": "Drive topspin float serves deep into zone 5 corners.",
+        "avatarInitials": "CB",
+        "avatarUrl": "",
+        "bannerUrl": "",
+        "bannerColor": "#2563EB",
+        "selfStats": {
+          "physical": {
+            "power": 7,
+            "jumping": 7,
+            "stamina": 9,
+            "speed": 8,
+            "agility": 7,
+            "gameSense": 8
+          },
+          "technique": {
+            "serve": 8,
+            "reception": 8,
+            "dig": 8,
+            "setting": 6,
+            "spike": 7,
+            "block": 6
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Maya Chen",
+            "physical": {
+              "power": 8,
+              "jumping": 7,
+              "stamina": 10,
+              "speed": 8,
+              "agility": 8,
+              "gameSense": 8
+            },
+            "technique": {
+              "serve": 8,
+              "reception": 9,
+              "dig": 8,
+              "setting": 7,
+              "spike": 7,
+              "block": 7
+            },
+            "shoutouts": [
+              "Consistent Float Serve",
+              "Always Covers Hitters"
+            ]
+          },
+          {
+            "raterName": "Koji Watanabe",
+            "physical": {
+              "power": 7,
+              "jumping": 8,
+              "stamina": 9,
+              "speed": 9,
+              "agility": 7,
+              "gameSense": 9
+            },
+            "technique": {
+              "serve": 9,
+              "reception": 8,
+              "dig": 9,
+              "setting": 6,
+              "spike": 8,
+              "block": 6
+            },
+            "shoutouts": [
+              "Consistent Float Serve"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-p-claire-1",
+            "title": "Seam Serve-Receive Dime + Cut Shot",
+            "skill": "reception",
+            "platform": "Instagram",
+            "url": "https://www.instagram.com/explore/search/keyword/?q=volleyball%20highlight",
+            "summary": "Picked up a sharp float in zone 6 and terminated off the high hands.",
+            "duration": "0:18"
+          }
+        ]
+      },
+      {
+        "id": "p-caleb",
+        "name": "Caleb Okafor",
+        "jersey": 16,
+        "position": "MB",
+        "height": "6'5\"",
+        "reach": "11'0\"",
+        "currentGoal": "Sprint off the net faster on defense-to-offense transitions.",
+        "avatarInitials": "CO",
+        "avatarUrl": "",
+        "bannerUrl": "",
+        "bannerColor": "",
+        "selfStats": {
+          "physical": {
+            "power": 9,
+            "jumping": 9,
+            "stamina": 7,
+            "speed": 7,
+            "agility": 6,
+            "gameSense": 7
+          },
+          "technique": {
+            "serve": 6,
+            "reception": 4,
+            "dig": 5,
+            "setting": 4,
+            "spike": 9,
+            "block": 9
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Maya Chen",
+            "physical": {
+              "power": 10,
+              "jumping": 9,
+              "stamina": 8,
+              "speed": 7,
+              "agility": 7,
+              "gameSense": 7
+            },
+            "technique": {
+              "serve": 6,
+              "reception": 5,
+              "dig": 5,
+              "setting": 5,
+              "spike": 9,
+              "block": 10
+            },
+            "shoutouts": [
+              "Net Presence",
+              "Court Energy & Hype"
+            ]
+          },
+          {
+            "raterName": "Devon Brooks",
+            "physical": {
+              "power": 9,
+              "jumping": 10,
+              "stamina": 7,
+              "speed": 8,
+              "agility": 6,
+              "gameSense": 8
+            },
+            "technique": {
+              "serve": 7,
+              "reception": 4,
+              "dig": 6,
+              "setting": 4,
+              "spike": 10,
+              "block": 9
+            },
+            "shoutouts": [
+              "Net Presence"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-p-caleb-1",
+            "title": "Double-Block Roof at Match Point",
+            "skill": "block",
+            "platform": "YouTube",
+            "url": "https://www.youtube.com/results?search_query=volleyball+league+highlight",
+            "summary": "Closed the pin seam with Devon on a high outside swing.",
+            "duration": "0:18"
+          }
+        ]
+      },
+      {
+        "id": "p-mina",
+        "name": "Mina Seo",
+        "jersey": 6,
+        "position": "L",
+        "height": "5'5\"",
+        "reach": "9'0\"",
+        "currentGoal": "Keep bump-set tempo high and playable off shanked digs.",
+        "avatarInitials": "MS",
+        "avatarUrl": "",
+        "bannerUrl": "",
+        "bannerColor": "",
+        "selfStats": {
+          "physical": {
+            "power": 4,
+            "jumping": 5,
+            "stamina": 9,
+            "speed": 9,
+            "agility": 9,
+            "gameSense": 9
+          },
+          "technique": {
+            "serve": 6,
+            "reception": 9,
+            "dig": 9,
+            "setting": 8,
+            "spike": 3,
+            "block": 2
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Maya Chen",
+            "physical": {
+              "power": 5,
+              "jumping": 5,
+              "stamina": 10,
+              "speed": 9,
+              "agility": 10,
+              "gameSense": 9
+            },
+            "technique": {
+              "serve": 6,
+              "reception": 10,
+              "dig": 9,
+              "setting": 9,
+              "spike": 3,
+              "block": 3
+            },
+            "shoutouts": [
+              "Fearless Floor Defense",
+              "Calm Out-of-System Anchor"
+            ]
+          },
+          {
+            "raterName": "Claire Bennett",
+            "physical": {
+              "power": 4,
+              "jumping": 6,
+              "stamina": 9,
+              "speed": 10,
+              "agility": 9,
+              "gameSense": 10
+            },
+            "technique": {
+              "serve": 7,
+              "reception": 9,
+              "dig": 10,
+              "setting": 8,
+              "spike": 4,
+              "block": 2
+            },
+            "shoutouts": [
+              "Fearless Floor Defense"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-p-mina-1",
+            "title": "One-Arm Dig Save to Cross-Court Kill",
+            "skill": "dig",
+            "platform": "TikTok",
+            "url": "https://www.tiktok.com/search?q=volleyball%20highlight",
+            "summary": "Sprawled to dig a sharp cross and bounced straight up to cover.",
+            "duration": "0:18"
+          }
+        ]
+      },
+      {
+        "id": "p-nadia",
+        "name": "Nadia Haddad",
+        "jersey": 2,
+        "position": "OH",
+        "height": "5'11\"",
+        "reach": "10'2\"",
+        "currentGoal": "Mix line wipes with deep corner rolls when the middle closes.",
+        "avatarInitials": "NH",
+        "avatarUrl": "",
+        "bannerUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20200%22%3E%3Crect%20width%3D%22800%22%20height%3D%22200%22%20fill%3D%22%230F5C54%22%2F%3E%3Crect%20x%3D%2244%22%20y%3D%2224%22%20width%3D%22712%22%20height%3D%22152%22%20fill%3D%22none%22%20stroke%3D%22%23AEE8DF%22%20stroke-width%3D%223%22%2F%3E%3Cline%20x1%3D%22400%22%20y1%3D%2224%22%20x2%3D%22400%22%20y2%3D%22176%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%2F%3E%3Cline%20x1%3D%22260%22%20y1%3D%2224%22%20x2%3D%22260%22%20y2%3D%22176%22%20stroke%3D%22%232CE6CF%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%228%206%22%2F%3E%3Cline%20x1%3D%22540%22%20y1%3D%2224%22%20x2%3D%22540%22%20y2%3D%22176%22%20stroke%3D%22%232CE6CF%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%228%206%22%2F%3E%3Crect%20x%3D%22116%22%20y%3D%2272%22%20width%3D%2218%22%20height%3D%2218%22%20fill%3D%22%23FFFFFF%22%2F%3E%3Crect%20x%3D%22330%22%20y%3D%2248%22%20width%3D%2218%22%20height%3D%2218%22%20fill%3D%22%232CE6CF%22%2F%3E%3Crect%20x%3D%22610%22%20y%3D%22114%22%20width%3D%2218%22%20height%3D%2218%22%20fill%3D%22%23FFFFFF%22%2F%3E%3C%2Fsvg%3E",
+        "bannerColor": "",
+        "selfStats": {
+          "physical": {
+            "power": 8,
+            "jumping": 8,
+            "stamina": 8,
+            "speed": 8,
+            "agility": 7,
+            "gameSense": 8
+          },
+          "technique": {
+            "serve": 7,
+            "reception": 8,
+            "dig": 7,
+            "setting": 6,
+            "spike": 8,
+            "block": 7
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Tariq Vance",
+            "physical": {
+              "power": 9,
+              "jumping": 8,
+              "stamina": 9,
+              "speed": 8,
+              "agility": 8,
+              "gameSense": 8
+            },
+            "technique": {
+              "serve": 7,
+              "reception": 9,
+              "dig": 7,
+              "setting": 7,
+              "spike": 8,
+              "block": 8
+            },
+            "shoutouts": [
+              "Clutch Under Pressure",
+              "Smart Shot Placement"
+            ]
+          },
+          {
+            "raterName": "Lucas Meyer",
+            "physical": {
+              "power": 8,
+              "jumping": 9,
+              "stamina": 8,
+              "speed": 9,
+              "agility": 7,
+              "gameSense": 9
+            },
+            "technique": {
+              "serve": 8,
+              "reception": 8,
+              "dig": 8,
+              "setting": 6,
+              "spike": 9,
+              "block": 7
+            },
+            "shoutouts": [
+              "Clutch Under Pressure"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-p-nadia-1",
+            "title": "High-Hands Wipe off Twin Block",
+            "skill": "spike",
+            "platform": "Instagram",
+            "url": "https://www.instagram.com/explore/search/keyword/?q=volleyball%20highlight",
+            "summary": "Used the outside blocker’s pinky for the point out of bounds.",
+            "duration": "0:18"
+          }
+        ]
+      },
+      {
+        "id": "p-owen",
+        "name": "Owen Gallagher",
+        "jersey": 13,
+        "position": "OH",
+        "height": "6'0\"",
+        "reach": "10'3\"",
+        "currentGoal": "Stay low through serve-receive seams on jump-floats.",
+        "avatarInitials": "OG",
+        "avatarUrl": "",
+        "bannerUrl": "",
+        "bannerColor": "#0D9488",
+        "selfStats": {
+          "physical": {
+            "power": 7,
+            "jumping": 8,
+            "stamina": 8,
+            "speed": 7,
+            "agility": 7,
+            "gameSense": 7
+          },
+          "technique": {
+            "serve": 8,
+            "reception": 7,
+            "dig": 7,
+            "setting": 5,
+            "spike": 8,
+            "block": 7
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Tariq Vance",
+            "physical": {
+              "power": 8,
+              "jumping": 8,
+              "stamina": 9,
+              "speed": 7,
+              "agility": 8,
+              "gameSense": 7
+            },
+            "technique": {
+              "serve": 8,
+              "reception": 8,
+              "dig": 7,
+              "setting": 6,
+              "spike": 8,
+              "block": 8
+            },
+            "shoutouts": [
+              "Court Energy & Hype",
+              "Consistent Float Serve"
+            ]
+          },
+          {
+            "raterName": "Nadia Haddad",
+            "physical": {
+              "power": 7,
+              "jumping": 9,
+              "stamina": 8,
+              "speed": 8,
+              "agility": 7,
+              "gameSense": 8
+            },
+            "technique": {
+              "serve": 9,
+              "reception": 7,
+              "dig": 8,
+              "setting": 5,
+              "spike": 9,
+              "block": 7
+            },
+            "shoutouts": [
+              "Court Energy & Hype"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-p-owen-1",
+            "title": "Zone-1 Ace Run to Force Timeout",
+            "skill": "serve",
+            "platform": "TikTok",
+            "url": "https://www.tiktok.com/search?q=volleyball%20highlight",
+            "summary": "Two straight deep line floats clipped the tape and dropped cleanly.",
+            "duration": "0:18"
+          }
+        ]
+      },
+      {
+        "id": "p-victor",
+        "name": "Victor Reyes",
+        "jersey": 18,
+        "position": "OPP",
+        "height": "6'2\"",
+        "reach": "10'7\"",
+        "currentGoal": "Release higher on D-ball approaches from back row.",
+        "avatarInitials": "VR",
+        "avatarUrl": "",
+        "bannerUrl": "",
+        "bannerColor": "",
+        "selfStats": {
+          "physical": {
+            "power": 9,
+            "jumping": 8,
+            "stamina": 7,
+            "speed": 7,
+            "agility": 6,
+            "gameSense": 7
+          },
+          "technique": {
+            "serve": 8,
+            "reception": 5,
+            "dig": 6,
+            "setting": 6,
+            "spike": 9,
+            "block": 8
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Lucas Meyer",
+            "physical": {
+              "power": 10,
+              "jumping": 8,
+              "stamina": 8,
+              "speed": 7,
+              "agility": 7,
+              "gameSense": 7
+            },
+            "technique": {
+              "serve": 8,
+              "reception": 6,
+              "dig": 6,
+              "setting": 7,
+              "spike": 9,
+              "block": 9
+            },
+            "shoutouts": [
+              "Net Presence",
+              "Clutch Under Pressure"
+            ]
+          },
+          {
+            "raterName": "Tariq Vance",
+            "physical": {
+              "power": 9,
+              "jumping": 9,
+              "stamina": 7,
+              "speed": 8,
+              "agility": 6,
+              "gameSense": 8
+            },
+            "technique": {
+              "serve": 9,
+              "reception": 5,
+              "dig": 7,
+              "setting": 6,
+              "spike": 10,
+              "block": 8
+            },
+            "shoutouts": [
+              "Net Presence"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-p-victor-1",
+            "title": "Left-Handed Opposite Bounce off Block",
+            "skill": "spike",
+            "platform": "YouTube",
+            "url": "https://www.youtube.com/results?search_query=volleyball+league+highlight",
+            "summary": "Heavy right-side swing off Lucas’s quick back-set.",
+            "duration": "0:18"
+          }
+        ]
+      },
+      {
+        "id": "p-priya",
+        "name": "Priya Nair",
+        "jersey": 5,
+        "position": "L",
+        "height": "5'6\"",
+        "reach": "9'1\"",
+        "currentGoal": "Own deep seam communication with both outside hitters.",
+        "avatarInitials": "PN",
+        "avatarUrl": "",
+        "bannerUrl": "",
+        "bannerColor": "",
+        "selfStats": {
+          "physical": {
+            "power": 4,
+            "jumping": 5,
+            "stamina": 9,
+            "speed": 9,
+            "agility": 9,
+            "gameSense": 9
+          },
+          "technique": {
+            "serve": 6,
+            "reception": 9,
+            "dig": 9,
+            "setting": 7,
+            "spike": 3,
+            "block": 2
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Nadia Haddad",
+            "physical": {
+              "power": 5,
+              "jumping": 5,
+              "stamina": 10,
+              "speed": 9,
+              "agility": 10,
+              "gameSense": 9
+            },
+            "technique": {
+              "serve": 6,
+              "reception": 10,
+              "dig": 9,
+              "setting": 8,
+              "spike": 3,
+              "block": 3
+            },
+            "shoutouts": [
+              "Great Seam Communication",
+              "Fearless Floor Defense"
+            ]
+          },
+          {
+            "raterName": "Tariq Vance",
+            "physical": {
+              "power": 4,
+              "jumping": 6,
+              "stamina": 9,
+              "speed": 10,
+              "agility": 9,
+              "gameSense": 10
+            },
+            "technique": {
+              "serve": 7,
+              "reception": 9,
+              "dig": 10,
+              "setting": 7,
+              "spike": 4,
+              "block": 2
+            },
+            "shoutouts": [
+              "Great Seam Communication"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-p-priya-1",
+            "title": "Back-Row Coverage + Forearm Set",
+            "skill": "dig",
+            "platform": "Instagram",
+            "url": "https://www.instagram.com/explore/search/keyword/?q=volleyball%20highlight",
+            "summary": "Read the blocker’s tip, slid underneath, and popped an in-system 2-ball.",
+            "duration": "0:18"
+          }
+        ]
+      },
+      {
+        "id": "p-kenji",
+        "name": "Kenji Sato",
+        "jersey": 1,
+        "position": "S",
+        "height": "5'10\"",
+        "reach": "9'10\"",
+        "currentGoal": "Freeze opposing blockers with faster release on reverse 31s.",
+        "avatarInitials": "KS",
+        "avatarUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%23271745%22%2F%3E%3Cpolygon%20points%3D%2260%2C20%2098%2C92%2022%2C92%22%20fill%3D%22none%22%20stroke%3D%22%23A78BFA%22%20stroke-width%3D%225%22%2F%3E%3Cpolygon%20points%3D%2260%2C44%2078%2C80%2042%2C80%22%20fill%3D%22%23FBBF24%22%2F%3E%3C%2Fsvg%3E",
+        "bannerUrl": "",
+        "bannerColor": "",
+        "selfStats": {
+          "physical": {
+            "power": 6,
+            "jumping": 7,
+            "stamina": 8,
+            "speed": 8,
+            "agility": 9,
+            "gameSense": 9
+          },
+          "technique": {
+            "serve": 8,
+            "reception": 6,
+            "dig": 7,
+            "setting": 9,
+            "spike": 6,
+            "block": 7
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Jules Park",
+            "physical": {
+              "power": 7,
+              "jumping": 7,
+              "stamina": 9,
+              "speed": 8,
+              "agility": 10,
+              "gameSense": 9
+            },
+            "technique": {
+              "serve": 8,
+              "reception": 7,
+              "dig": 7,
+              "setting": 10,
+              "spike": 6,
+              "block": 8
+            },
+            "shoutouts": [
+              "Calm Out-of-System Anchor",
+              "Smart Shot Placement"
+            ]
+          },
+          {
+            "raterName": "Zoe Lindqvist",
+            "physical": {
+              "power": 6,
+              "jumping": 8,
+              "stamina": 8,
+              "speed": 9,
+              "agility": 9,
+              "gameSense": 10
+            },
+            "technique": {
+              "serve": 9,
+              "reception": 6,
+              "dig": 8,
+              "setting": 9,
+              "spike": 7,
+              "block": 7
+            },
+            "shoutouts": [
+              "Calm Out-of-System Anchor"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-p-kenji-1",
+            "title": "Back-Row Jump Set to Right Pin",
+            "skill": "setting",
+            "platform": "TikTok",
+            "url": "https://www.tiktok.com/search?q=volleyball%20highlight",
+            "summary": "Ran the middle decoy and pushed wide to Aisha for a clean 1-on-1.",
+            "duration": "0:18"
+          }
+        ]
+      },
+      {
+        "id": "p-zoe",
+        "name": "Zoe Lindqvist",
+        "jersey": 8,
+        "position": "OH",
+        "height": "6'0\"",
+        "reach": "10'4\"",
+        "currentGoal": "Keep wrist snap fast on sharp cross-court cut shots.",
+        "avatarInitials": "ZL",
+        "avatarUrl": "",
+        "bannerUrl": "",
+        "bannerColor": "#7C3AED",
+        "selfStats": {
+          "physical": {
+            "power": 8,
+            "jumping": 8,
+            "stamina": 8,
+            "speed": 8,
+            "agility": 7,
+            "gameSense": 8
+          },
+          "technique": {
+            "serve": 8,
+            "reception": 8,
+            "dig": 8,
+            "setting": 6,
+            "spike": 8,
+            "block": 7
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Kenji Sato",
+            "physical": {
+              "power": 9,
+              "jumping": 8,
+              "stamina": 9,
+              "speed": 8,
+              "agility": 8,
+              "gameSense": 8
+            },
+            "technique": {
+              "serve": 8,
+              "reception": 9,
+              "dig": 8,
+              "setting": 7,
+              "spike": 8,
+              "block": 8
+            },
+            "shoutouts": [
+              "Clutch Under Pressure",
+              "Always Covers Hitters"
+            ]
+          },
+          {
+            "raterName": "Jules Park",
+            "physical": {
+              "power": 8,
+              "jumping": 9,
+              "stamina": 8,
+              "speed": 9,
+              "agility": 7,
+              "gameSense": 9
+            },
+            "technique": {
+              "serve": 9,
+              "reception": 8,
+              "dig": 9,
+              "setting": 6,
+              "spike": 9,
+              "block": 7
+            },
+            "shoutouts": [
+              "Clutch Under Pressure"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-p-zoe-1",
+            "title": "Cut Shot Past Middle Seam",
+            "skill": "spike",
+            "platform": "Instagram",
+            "url": "https://www.instagram.com/explore/search/keyword/?q=volleyball%20highlight",
+            "summary": "High contact point turning inside the block toward the 10-foot line.",
+            "duration": "0:18"
+          }
+        ]
+      },
+      {
+        "id": "p-mateo",
+        "name": "Mateo Silva",
+        "jersey": 17,
+        "position": "OH",
+        "height": "5'11\"",
+        "reach": "10'2\"",
+        "currentGoal": "Turn emergency digs upward into target zone for Kenji.",
+        "avatarInitials": "MS",
+        "avatarUrl": "",
+        "bannerUrl": "",
+        "bannerColor": "",
+        "selfStats": {
+          "physical": {
+            "power": 7,
+            "jumping": 8,
+            "stamina": 8,
+            "speed": 8,
+            "agility": 8,
+            "gameSense": 7
+          },
+          "technique": {
+            "serve": 7,
+            "reception": 8,
+            "dig": 8,
+            "setting": 6,
+            "spike": 7,
+            "block": 6
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Kenji Sato",
+            "physical": {
+              "power": 8,
+              "jumping": 8,
+              "stamina": 9,
+              "speed": 8,
+              "agility": 9,
+              "gameSense": 7
+            },
+            "technique": {
+              "serve": 7,
+              "reception": 9,
+              "dig": 8,
+              "setting": 7,
+              "spike": 7,
+              "block": 7
+            },
+            "shoutouts": [
+              "Fastest Learner",
+              "Great Seam Communication"
+            ]
+          },
+          {
+            "raterName": "Zoe Lindqvist",
+            "physical": {
+              "power": 7,
+              "jumping": 9,
+              "stamina": 8,
+              "speed": 9,
+              "agility": 8,
+              "gameSense": 8
+            },
+            "technique": {
+              "serve": 8,
+              "reception": 8,
+              "dig": 9,
+              "setting": 6,
+              "spike": 8,
+              "block": 6
+            },
+            "shoutouts": [
+              "Fastest Learner"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-p-mateo-1",
+            "title": "Serve-Receive Streak in Set 2 Comeback",
+            "skill": "reception",
+            "platform": "YouTube",
+            "url": "https://www.youtube.com/results?search_query=volleyball+league+highlight",
+            "summary": "Passed four straight jump-serves cleanly inside the 10ft line.",
+            "duration": "0:18"
+          }
+        ]
+      },
+      {
+        "id": "p-aisha",
+        "name": "Aisha Mensah",
+        "jersey": 9,
+        "position": "OPP",
+        "height": "6'2\"",
+        "reach": "10'8\"",
+        "currentGoal": "Seal right-side seams earlier against quick outside shoots.",
+        "avatarInitials": "AM",
+        "avatarUrl": "",
+        "bannerUrl": "",
+        "bannerColor": "",
+        "selfStats": {
+          "physical": {
+            "power": 9,
+            "jumping": 9,
+            "stamina": 8,
+            "speed": 7,
+            "agility": 7,
+            "gameSense": 8
+          },
+          "technique": {
+            "serve": 8,
+            "reception": 5,
+            "dig": 6,
+            "setting": 6,
+            "spike": 9,
+            "block": 8
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Jules Park",
+            "physical": {
+              "power": 10,
+              "jumping": 9,
+              "stamina": 9,
+              "speed": 7,
+              "agility": 8,
+              "gameSense": 8
+            },
+            "technique": {
+              "serve": 8,
+              "reception": 6,
+              "dig": 6,
+              "setting": 7,
+              "spike": 9,
+              "block": 9
+            },
+            "shoutouts": [
+              "Net Presence",
+              "Court Energy & Hype"
+            ]
+          },
+          {
+            "raterName": "Kenji Sato",
+            "physical": {
+              "power": 9,
+              "jumping": 10,
+              "stamina": 8,
+              "speed": 8,
+              "agility": 7,
+              "gameSense": 9
+            },
+            "technique": {
+              "serve": 9,
+              "reception": 5,
+              "dig": 7,
+              "setting": 6,
+              "spike": 10,
+              "block": 8
+            },
+            "shoutouts": [
+              "Net Presence"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-p-aisha-1",
+            "title": "Overpass Roof + Transition Kill",
+            "skill": "block",
+            "platform": "TikTok",
+            "url": "https://www.tiktok.com/search?q=volleyball%20highlight",
+            "summary": "Pressed tight over the tape to stuff a tight overpass.",
+            "duration": "0:18"
+          }
+        ]
+      },
+      {
+        "id": "p-leo",
+        "name": "Leo Cho",
+        "jersey": 3,
+        "position": "L",
+        "height": "5'7\"",
+        "reach": "9'3\"",
+        "currentGoal": "Track opposing opposite shoulder angle earlier from zone 5.",
+        "avatarInitials": "LC",
+        "avatarUrl": "",
+        "bannerUrl": "",
+        "bannerColor": "",
+        "selfStats": {
+          "physical": {
+            "power": 4,
+            "jumping": 5,
+            "stamina": 9,
+            "speed": 9,
+            "agility": 9,
+            "gameSense": 8
+          },
+          "technique": {
+            "serve": 6,
+            "reception": 9,
+            "dig": 9,
+            "setting": 7,
+            "spike": 3,
+            "block": 2
+          }
+        },
+        "rubricAnswers": {},
+        "peerRatings": [
+          {
+            "raterName": "Jules Park",
+            "physical": {
+              "power": 5,
+              "jumping": 5,
+              "stamina": 10,
+              "speed": 9,
+              "agility": 10,
+              "gameSense": 8
+            },
+            "technique": {
+              "serve": 6,
+              "reception": 10,
+              "dig": 9,
+              "setting": 8,
+              "spike": 3,
+              "block": 3
+            },
+            "shoutouts": [
+              "Fearless Floor Defense",
+              "Calm Out-of-System Anchor"
+            ]
+          },
+          {
+            "raterName": "Zoe Lindqvist",
+            "physical": {
+              "power": 4,
+              "jumping": 6,
+              "stamina": 9,
+              "speed": 10,
+              "agility": 9,
+              "gameSense": 9
+            },
+            "technique": {
+              "serve": 7,
+              "reception": 9,
+              "dig": 10,
+              "setting": 7,
+              "spike": 4,
+              "block": 2
+            },
+            "shoutouts": [
+              "Fearless Floor Defense"
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "id": "h-p-leo-1",
+            "title": "Chase-Down Save Outside the Antenna",
+            "skill": "dig",
+            "platform": "Instagram",
+            "url": "https://www.instagram.com/explore/search/keyword/?q=volleyball%20highlight",
+            "summary": "Tracked down a wide deflection past the bench and popped it back in play.",
+            "duration": "0:18"
+          }
+        ]
+      }
+    ],
+    "draftTeams": [
+      {
+        "id": "team-alpha",
+        "teamKey": "alpha",
+        "name": "Court Alpha",
+        "captain": "Ren Takahashi",
+        "record": "2-0",
+        "playerIds": [
+          "p-ren",
+          "p-elena",
+          "p-sora",
+          "p-noah",
+          "p-marcus",
+          "p-hana"
+        ]
+      },
+      {
+        "id": "team-bravo",
+        "teamKey": "bravo",
+        "name": "Court Bravo",
+        "captain": "Maya Chen",
+        "record": "1-1",
+        "playerIds": [
+          "p-maya",
+          "p-devon",
+          "p-koji",
+          "p-claire",
+          "p-caleb",
+          "p-mina"
+        ]
+      },
+      {
+        "id": "team-charlie",
+        "teamKey": "charlie",
+        "name": "Court Charlie",
+        "captain": "Tariq Vance",
+        "record": "0-2",
+        "playerIds": [
+          "p-tariq",
+          "p-lucas",
+          "p-nadia",
+          "p-owen",
+          "p-victor",
+          "p-priya"
+        ]
+      },
+      {
+        "id": "team-delta",
+        "teamKey": "delta",
+        "name": "Court Delta",
+        "captain": "Jules Park",
+        "record": "1-1",
+        "playerIds": [
+          "p-jules",
+          "p-kenji",
+          "p-zoe",
+          "p-mateo",
+          "p-aisha",
+          "p-leo"
+        ]
+      }
+    ],
+    "completedChecks": {},
+    "chatChannels": [
+      {
+        "id": "ch-announcements",
+        "category": "league",
+        "name": "announcements",
+        "topic": "Winter Test League · Week 3 court assignments & standings (4 teams · 6v6)"
+      },
+      {
+        "id": "ch-general",
+        "category": "league",
+        "name": "general-court",
+        "topic": "Open league chat for all 24 players across Courts Alpha, Bravo, Charlie & Delta"
+      },
+      {
+        "id": "ch-clips",
+        "category": "league",
+        "name": "film-and-clips",
+        "topic": "Share match clips, rally breakdowns & form checks"
+      },
+      {
+        "id": "ch-subs",
+        "category": "league",
+        "name": "sub-board",
+        "topic": "Open sub requests & extra pickup reps"
+      },
+      {
+        "id": "ch-team-alpha",
+        "category": "team",
+        "teamKey": "alpha",
+        "name": "court-alpha",
+        "topic": "Court Alpha locker room · 6-player rotation & match prep"
+      },
+      {
+        "id": "ch-team-bravo",
+        "category": "team",
+        "teamKey": "bravo",
+        "name": "court-bravo",
+        "topic": "Court Bravo locker room · 6-player rotation & match prep"
+      },
+      {
+        "id": "ch-team-charlie",
+        "category": "team",
+        "teamKey": "charlie",
+        "name": "court-charlie",
+        "topic": "Court Charlie locker room · 6-player rotation & match prep"
+      },
+      {
+        "id": "ch-team-delta",
+        "category": "team",
+        "teamKey": "delta",
+        "name": "court-delta",
+        "topic": "Court Delta locker room · 6-player rotation & match prep"
+      },
+      {
+        "id": "dm-p-maya--p-ren",
+        "category": "dm",
+        "participants": [
+          "p-ren",
+          "p-maya"
+        ],
+        "topic": "Direct Message"
+      },
+      {
+        "id": "dm-p-noah--p-ren",
+        "category": "dm",
+        "participants": [
+          "p-ren",
+          "p-noah"
+        ],
+        "topic": "Direct Message"
+      }
+    ],
+    "chatMessages": {
+      "ch-announcements": [
+        {
+          "id": "m-ann-1",
+          "authorId": "p-ren",
+          "timestamp": "Today 10:15 AM",
+          "text": "Week 3 Test Run schedule is locked! Doors open at 6:30 PM for warmups.\n• 7:00 PM Ct 1: Court Alpha (2-0) vs Court Bravo (1-1)\n• 7:00 PM Ct 2: Court Charlie (0-2) vs Court Delta (1-1)",
+          "clip": null,
+          "reactions": {
+            "Clutch": [
+              "p-maya",
+              "p-kenji"
+            ],
+            "In": [
+              "p-sora",
+              "p-tariq",
+              "p-jules"
+            ]
+          }
+        },
+        {
+          "id": "m-ann-2",
+          "authorId": "p-maya",
+          "timestamp": "Today 11:02 AM",
+          "text": "Friendly reminder: please drop quick 1–10 ratings for players you scrimmaged last week so captains can check draft parity before playoffs.",
+          "clip": null,
+          "reactions": {
+            "Nice Read": [
+              "p-elena",
+              "p-zoe"
+            ]
+          }
+        }
+      ],
+      "ch-general": [
+        {
+          "id": "m-gen-1",
+          "authorId": "p-devon",
+          "timestamp": "Today 12:18 PM",
+          "text": "Alpha vs Bravo on Court 1 at 7:00 is going to be loud. @Noah Kim and @Ren Takahashi better bring legs for 3 sets.",
+          "clip": null,
+          "reactions": {
+            "Clutch": [
+              "p-koji",
+              "p-hana"
+            ]
+          }
+        },
+        {
+          "id": "m-gen-2",
+          "authorId": "p-kenji",
+          "timestamp": "Today 12:34 PM",
+          "text": "Court Delta is running our new violet banner this week — watch out for Aisha on the right pin.",
+          "clip": null,
+          "reactions": {
+            "Nice Read": [
+              "p-zoe",
+              "p-jules",
+              "p-leo"
+            ]
+          }
+        },
+        {
+          "id": "m-gen-3",
+          "authorId": "p-tariq",
+          "timestamp": "Today 1:05 PM",
+          "text": "Anyone bringing extra ball pumps and court tape tonight? My bag is down to one half-roll.",
+          "clip": null,
+          "reactions": {
+            "In": [
+              "p-lucas",
+              "p-priya"
+            ]
+          }
+        }
+      ],
+      "ch-clips": [
+        {
+          "id": "m-clip-1",
+          "authorId": "p-sora",
+          "timestamp": "Yesterday 9:40 PM",
+          "text": "Still hyped on this emergency pancake from Tuesday scrimmage — watch #10 Ren bounce right back up to cover.",
+          "clip": {
+            "id": "h-sora-1",
+            "title": "Pancake Save + Bump Set from Court Corner",
+            "skill": "dig",
+            "platform": "TikTok",
+            "url": "https://www.tiktok.com/search?q=volleyball%20libero%20pancake%20save",
+            "duration": "0:21"
+          },
+          "reactions": {
+            "Clutch": [
+              "p-ren",
+              "p-maya",
+              "p-mina"
+            ],
+            "Nice Read": [
+              "p-elena"
+            ]
+          }
+        }
+      ],
+      "ch-subs": [
+        {
+          "id": "m-sub-1",
+          "authorId": "p-lucas",
+          "timestamp": "Today 9:20 AM",
+          "text": "Thursday open-gym warmup run at 8:00 PM needs 1 more MB or OPP for full 6v6 — drop In if you want extra touches.",
+          "clip": null,
+          "reactions": {
+            "In": [
+              "p-marcus",
+              "p-aisha"
+            ]
+          }
+        }
+      ],
+      "ch-team-alpha": [
+        {
+          "id": "m-alp-1",
+          "authorId": "p-noah",
+          "timestamp": "Today 1:15 PM",
+          "text": "Starting rotation for Ct 1: I start S1, Elena & Ren at pins, Marcus middle, Hana OPP, Sora libero on my back row. Let’s call seams early on Devon.",
+          "clip": null,
+          "reactions": {
+            "Nice Read": [
+              "p-ren",
+              "p-sora",
+              "p-hana"
+            ]
+          }
+        }
+      ],
+      "ch-team-bravo": [
+        {
+          "id": "m-brv-1",
+          "authorId": "p-maya",
+          "timestamp": "Today 1:20 PM",
+          "text": "Warmup passes at 6:35 PM sharp. Koji & Claire let’s push quick shoots to keep Marcus honest in the middle.",
+          "clip": null,
+          "reactions": {
+            "Clutch": [
+              "p-koji",
+              "p-claire",
+              "p-caleb"
+            ]
+          }
+        }
+      ],
+      "ch-team-charlie": [
+        {
+          "id": "m-chr-1",
+          "authorId": "p-tariq",
+          "timestamp": "Today 1:25 PM",
+          "text": "Court Charlie gameplan vs Delta: watch Kenji’s back-row dump when he rotates front-right. Victor & Owen stay disciplined on block seal.",
+          "clip": null,
+          "reactions": {
+            "Nice Read": [
+              "p-nadia",
+              "p-victor",
+              "p-priya"
+            ]
+          }
+        }
+      ],
+      "ch-team-delta": [
+        {
+          "id": "m-dlt-1",
+          "authorId": "p-jules",
+          "timestamp": "Today 1:30 PM",
+          "text": "6-player squad is locked! Leo & Mateo hold serve-receive middle-left while Zoe & Aisha tee off on transition.",
+          "clip": null,
+          "reactions": {
+            "In": [
+              "p-kenji",
+              "p-zoe",
+              "p-aisha",
+              "p-leo"
+            ]
+          }
+        }
+      ],
+      "dm-p-maya--p-ren": [
+        {
+          "id": "m-dm1-1",
+          "authorId": "p-maya",
+          "timestamp": "Today 11:45 AM",
+          "text": "Good luck at 7:00 — promise not to dump over your block more than twice 😉",
+          "clip": null,
+          "reactions": {
+            "Clutch": [
+              "p-ren"
+            ]
+          }
+        }
+      ],
+      "dm-p-noah--p-ren": [
+        {
+          "id": "m-dm2-1",
+          "authorId": "p-noah",
+          "timestamp": "Today 12:50 PM",
+          "text": "Want to run 10 extra pipe reps during warmups before Alpha vs Bravo starts?",
+          "clip": null,
+          "reactions": {
+            "In": [
+              "p-ren"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "teams": [
+    {
+      "id": "team-alpha",
+      "key": "alpha",
+      "name": "Court Alpha",
+      "label": "Court Alpha",
+      "light": {
+        "stroke": "#E56324",
+        "fill": "rgba(229, 99, 36, 0.16)"
+      },
+      "dark": {
+        "stroke": "#FF7E2E",
+        "fill": "rgba(255, 126, 46, 0.22)"
+      }
+    },
+    {
+      "id": "team-bravo",
+      "key": "bravo",
+      "name": "Court Bravo",
+      "label": "Court Bravo",
+      "light": {
+        "stroke": "#2563EB",
+        "fill": "rgba(37, 99, 235, 0.15)"
+      },
+      "dark": {
+        "stroke": "#60A5FA",
+        "fill": "rgba(96, 165, 250, 0.20)"
+      }
+    },
+    {
+      "id": "team-charlie",
+      "key": "charlie",
+      "name": "Court Charlie",
+      "label": "Court Charlie",
+      "light": {
+        "stroke": "#0D9488",
+        "fill": "rgba(13, 148, 136, 0.15)"
+      },
+      "dark": {
+        "stroke": "#2DD4BF",
+        "fill": "rgba(45, 212, 191, 0.20)"
+      }
+    },
+    {
+      "id": "team-delta",
+      "key": "delta",
+      "name": "Court Delta",
+      "label": "Court Delta",
+      "light": {
+        "stroke": "#7C3AED",
+        "fill": "rgba(124, 58, 237, 0.15)"
+      },
+      "dark": {
+        "stroke": "#A78BFA",
+        "fill": "rgba(167, 139, 250, 0.20)"
+      }
+    }
+  ],
+  "lightPalettes": [
+    {
+      "key": "karasuno",
+      "label": "Karasuno Light · Orange",
+      "light": {
+        "stroke": "#E56324",
+        "fill": "rgba(229, 99, 36, 0.16)"
+      },
+      "dark": {
+        "stroke": "#FF7E2E",
+        "fill": "rgba(255, 126, 46, 0.22)"
+      }
+    },
+    {
+      "key": "aobajohsai",
+      "label": "Aoba Johsai Light · Mint",
+      "light": {
+        "stroke": "#138A7E",
+        "fill": "rgba(19, 138, 126, 0.16)"
+      },
+      "dark": {
+        "stroke": "#2CE6CF",
+        "fill": "rgba(44, 230, 207, 0.19)"
+      }
+    },
+    {
+      "key": "nekoma",
+      "label": "Nekoma Light · Crimson",
+      "light": {
+        "stroke": "#D93248",
+        "fill": "rgba(217, 50, 72, 0.16)"
+      },
+      "dark": {
+        "stroke": "#FF4F66",
+        "fill": "rgba(255, 79, 102, 0.20)"
+      }
+    },
+    {
+      "key": "fukurodani",
+      "label": "Fukurodani Light · Gold",
+      "light": {
+        "stroke": "#C98A00",
+        "fill": "rgba(201, 138, 0, 0.16)"
+      },
+      "dark": {
+        "stroke": "#FBBF24",
+        "fill": "rgba(251, 191, 36, 0.20)"
+      }
+    },
+    {
+      "key": "shiratorizawa",
+      "label": "Shiratorizawa Light · Plum",
+      "light": {
+        "stroke": "#7E3AF2",
+        "fill": "rgba(126, 58, 242, 0.15)"
+      },
+      "dark": {
+        "stroke": "#C084FC",
+        "fill": "rgba(192, 132, 252, 0.20)"
+      }
+    },
+    {
+      "key": "inarizaki",
+      "label": "Inarizaki Light · Fox Red",
+      "light": {
+        "stroke": "#BE2847",
+        "fill": "rgba(190, 40, 71, 0.15)"
+      },
+      "dark": {
+        "stroke": "#FB7185",
+        "fill": "rgba(251, 113, 133, 0.20)"
+      }
+    },
+    {
+      "key": "datetech",
+      "label": "Date Tech Light · Iron Teal",
+      "light": {
+        "stroke": "#1B8280",
+        "fill": "rgba(27, 130, 128, 0.15)"
+      },
+      "dark": {
+        "stroke": "#2DD4BF",
+        "fill": "rgba(45, 212, 191, 0.20)"
+      }
+    },
+    {
+      "key": "neutral",
+      "label": "Classic White",
+      "light": {
+        "stroke": "#E56324",
+        "fill": "rgba(229, 99, 36, 0.16)"
+      },
+      "dark": {
+        "stroke": "#FF7E2E",
+        "fill": "rgba(255, 126, 46, 0.22)"
+      }
+    }
+  ],
+  "positions": {
+    "S": {
+      "code": "S",
+      "name": "Setter",
+      "jp": "セッター",
+      "badgeColor": "#F97316"
+    },
+    "OH": {
+      "code": "OH",
+      "name": "Outside Hitter",
+      "jp": "ウィングスパイカー",
+      "badgeColor": "#FB923C"
+    },
+    "OPP": {
+      "code": "OPP",
+      "name": "Opposite Hitter",
+      "jp": "オポジット",
+      "badgeColor": "#FBBF24"
+    },
+    "MB": {
+      "code": "MB",
+      "name": "Middle Blocker",
+      "jp": "ミドルブロッカー",
+      "badgeColor": "#38BDF8"
+    },
+    "L": {
+      "code": "L",
+      "name": "Libero / DS",
+      "jp": "リベロ",
+      "badgeColor": "#34D399"
+    }
+  },
+  "positionWeights": {
+    "S": {
+      "power": 0.5,
+      "jumping": 0.7,
+      "stamina": 1.1,
+      "speed": 1.1,
+      "agility": 1.2,
+      "gameSense": 1.5,
+      "serve": 1.1,
+      "reception": 0.4,
+      "dig": 1,
+      "setting": 1.8,
+      "spike": 0.6,
+      "block": 0.9
+    },
+    "OH": {
+      "power": 1.1,
+      "jumping": 1.1,
+      "stamina": 1.1,
+      "speed": 1,
+      "agility": 1,
+      "gameSense": 1.1,
+      "serve": 1,
+      "reception": 1.4,
+      "dig": 1.1,
+      "setting": 0.6,
+      "spike": 1.4,
+      "block": 0.9
+    },
+    "OPP": {
+      "power": 1.4,
+      "jumping": 1.3,
+      "stamina": 1,
+      "speed": 0.9,
+      "agility": 0.9,
+      "gameSense": 1,
+      "serve": 1.2,
+      "reception": 0.7,
+      "dig": 0.9,
+      "setting": 0.8,
+      "spike": 1.6,
+      "block": 1.2
+    },
+    "MB": {
+      "power": 1.1,
+      "jumping": 1.5,
+      "stamina": 1,
+      "speed": 1.1,
+      "agility": 1,
+      "gameSense": 1.1,
+      "serve": 0.9,
+      "reception": 0.3,
+      "dig": 0.6,
+      "setting": 0.4,
+      "spike": 1.4,
+      "block": 1.8
+    },
+    "L": {
+      "power": 0.3,
+      "jumping": 0.4,
+      "stamina": 1.2,
+      "speed": 1.5,
+      "agility": 1.6,
+      "gameSense": 1.4,
+      "serve": 0.7,
+      "reception": 1.9,
+      "dig": 1.9,
+      "setting": 1.1,
+      "spike": 0.2,
+      "block": 0.1
+    }
+  },
+  "rubrics": {
+    "power": {
+      "anchors": "1–3 Developing · 4–6 Solid League · 7–8 Competitive Standout · 9–10 Heavy Cannon",
+      "questions": [
+        "How consistently do your full-swing attacks force defenders back on their heels?",
+        "When hitting out-of-system high balls, how much pace can you generate safely?",
+        "How strong is your core-to-shoulder whip on jump or standing serves?"
+      ]
+    },
+    "jumping": {
+      "anchors": "1–3 Grounded · 4–6 Net-Level Reach · 7–8 Solid Above-Tape · 9–10 Sky-High Hangtime",
+      "questions": [
+        "How clean and explosive is your 3-step or 4-step approach plant into vertical lift?",
+        "How reliably do your hands penetrate above the top tape when blocking?",
+        "How well do you maintain your peak jump height late into Set 3?"
+      ]
+    },
+    "stamina": {
+      "anchors": "1–3 Winded Early · 4–6 Steady 2 Sets · 7–8 All-Night Engine · 9–10 Endless Tank",
+      "questions": [
+        "Do your legs stay low on defense during 25+ second rallies?",
+        "How sharp is your decision-making in Set 3 of a tight league night?",
+        "How quickly do you recover between repeated transition approaches?"
+      ]
+    },
+    "speed": {
+      "anchors": "1–3 Measured · 4–6 Good Base Range · 7–8 Fast Transition · 9–10 Flash Decoy",
+      "questions": [
+        "How fast do you peel off the net to get into your hitting or defensive base?",
+        "Can you sprint down short tips and shanked passes outside the sidelines?",
+        "How quickly do you close lateral gaps on outside or quick-tempo sets?"
+      ]
+    },
+    "agility": {
+      "anchors": "1–3 Upright · 4–6 Balanced Footwork · 7–8 Crisp Micro-Steps · 9–10 Elastic Balance",
+      "questions": [
+        "How smoothly do you adjust your feet when a pass or set drifts off target?",
+        "How cleanly do you roll, sprawl, or recover back to your feet after a floor save?",
+        "How well can you adjust your body mid-air to hit a tight or inside set?"
+      ]
+    },
+    "gameSense": {
+      "anchors": "1–3 Ball-Watching · 4–6 Knows Rotations · 7–8 Reads Seams · 9–10 Court Tactician",
+      "questions": [
+        "Do you read the opposing setter’s shoulders and hips before the ball leaves their hands?",
+        "How well do you spot open court pockets, deep corners, or high hands to tool?",
+        "How proactively do you communicate seams, tips, and hitter tendencies to teammates?"
+      ]
+    },
+    "serve": {
+      "anchors": "1–3 Getting It In · 4–6 Reliable Target · 7–8 Tricky Float/Spin · 9–10 Ace Threat",
+      "questions": [
+        "How high is your in-bounds serve percentage when targeting a specific zone (1, 5, or short)?",
+        "How much late float movement or heavy topspin drop does your serve create?",
+        "How calm and routine-driven are you at the line at 23–23?"
+      ]
+    },
+    "reception": {
+      "anchors": "1–3 Keep It Up · 4–6 Playable Passes · 7–8 In-System Target · 9–10 Dime Machine",
+      "questions": [
+        "How quiet and early do you form your platform against tough float and topspin serves?",
+        "How often do your serve-receives land cleanly in the setter’s 10-foot target zone?",
+        "How well do you take ownership of seam balls with clear vocal calls?"
+      ]
+    },
+    "dig": {
+      "anchors": "1–3 Reaction Only · 4–6 Solid Base Digs · 7–8 Fearless Saves · 9–10 Guardian Deity",
+      "questions": [
+        "Are you stopped, low, and balanced right at the moment the opposing hitter contacts the ball?",
+        "How well do you absorb hard-driven spikes upward into the middle of the court?",
+        "How reliable are your emergency one-arm, pancake, or sprawl touches?"
+      ]
+    },
+    "setting": {
+      "anchors": "1–3 Emergency Bump · 4–6 High & Playable · 7–8 Tempo & Location · 9–10 Pinpoint Conductor",
+      "questions": [
+        "How consistent is your neutral hand posture and clean release without double-contact calls?",
+        "How accurately can you locate high balls, quicks, and back-sets from off the net?",
+        "How smartly do you vary tempo or isolate 1-on-1 blockers for your hitters?"
+      ]
+    },
+    "spike": {
+      "anchors": "1–3 Safe Clears · 4–6 Solid Cross/Line · 7–8 Range & Tooling · 9–10 Unstoppable Ace",
+      "questions": [
+        "How consistently do you contact the ball high and in front of your hitting shoulder?",
+        "Can you purposefully choose cross-court, sharp line, roll shot, or block-out wipe?",
+        "How effectively do you stay behind the ball on imperfect out-of-system sets?"
+      ]
+    },
+    "block": {
+      "anchors": "1–3 Hands Up · 4–6 Soft Touch · 7–8 Disciplined Seal · 9–10 Iron Wall",
+      "questions": [
+        "How well do you time your jump with the hitter rather than biting early on fakes?",
+        "Do you press your hands over the net and angle thumbs inward to seal the seam?",
+        "When late, how cleanly do you funnel the spike toward your defenders instead of getting tooled?"
+      ]
+    }
+  },
+  "shoutoutTags": [
+    "Court Energy & Hype",
+    "Clutch Under Pressure",
+    "Fearless Floor Defense",
+    "Smart Shot Placement",
+    "Consistent Float Serve",
+    "Great Seam Communication",
+    "Net Presence",
+    "Fastest Learner",
+    "Always Covers Hitters",
+    "Calm Out-of-System Anchor"
+  ],
+  "avatarPresets": [
+    {
+      "id": "av-crow",
+      "label": "Crow Strike",
+      "url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%23181A22%22%2F%3E%3Crect%20x%3D%228%22%20y%3D%228%22%20width%3D%22104%22%20height%3D%22104%22%20fill%3D%22none%22%20stroke%3D%22%23E56324%22%20stroke-width%3D%224%22%2F%3E%3Cpolygon%20points%3D%2224%2C84%2060%2C26%2096%2C84%2074%2C84%2060%2C56%2046%2C84%22%20fill%3D%22%23E56324%22%2F%3E%3Crect%20x%3D%2250%22%20y%3D%2288%22%20width%3D%2220%22%20height%3D%226%22%20fill%3D%22%23FFFFFF%22%2F%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "av-setter",
+      "label": "Setter Tempo",
+      "url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%23123C38%22%2F%3E%3Crect%20x%3D%2210%22%20y%3D%2210%22%20width%3D%22100%22%20height%3D%22100%22%20fill%3D%22none%22%20stroke%3D%22%232CE6CF%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2240%22%20r%3D%2216%22%20fill%3D%22%23FFFFFF%22%2F%3E%3Cpolygon%20points%3D%2228%2C88%2052%2C58%2058%2C88%22%20fill%3D%22%232CE6CF%22%2F%3E%3Cpolygon%20points%3D%2292%2C88%2068%2C58%2062%2C88%22%20fill%3D%22%232CE6CF%22%2F%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "av-block",
+      "label": "Iron Block",
+      "url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%231B2A38%22%2F%3E%3Cline%20x1%3D%2212%22%20y1%3D%2268%22%20x2%3D%22108%22%20y2%3D%2268%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%2F%3E%3Crect%20x%3D%2226%22%20y%3D%2224%22%20width%3D%2216%22%20height%3D%2264%22%20fill%3D%22%2338BDF8%22%2F%3E%3Crect%20x%3D%2252%22%20y%3D%2218%22%20width%3D%2216%22%20height%3D%2270%22%20fill%3D%22%232DD4BF%22%2F%3E%3Crect%20x%3D%2278%22%20y%3D%2224%22%20width%3D%2216%22%20height%3D%2264%22%20fill%3D%22%2338BDF8%22%2F%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "av-ace",
+      "label": "Baseline Ace",
+      "url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%232B1419%22%2F%3E%3Crect%20x%3D%2216%22%20y%3D%2216%22%20width%3D%2288%22%20height%3D%2288%22%20fill%3D%22none%22%20stroke%3D%22%23FB7185%22%20stroke-width%3D%223%22%2F%3E%3Cpolyline%20points%3D%2220%2C92%2058%2C34%20100%2C92%22%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%225%22%2F%3E%3Crect%20x%3D%2248%22%20y%3D%2226%22%20width%3D%2224%22%20height%3D%2210%22%20fill%3D%22%23D93248%22%2F%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "av-guard",
+      "label": "Floor Guard",
+      "url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%23172554%22%2F%3E%3Cpolygon%20points%3D%2260%2C18%2096%2C34%2086%2C86%2060%2C104%2034%2C86%2024%2C34%22%20fill%3D%22%232563EB%22%20stroke%3D%22%2393C5FD%22%20stroke-width%3D%223%22%2F%3E%3Cpolygon%20points%3D%2260%2C34%2078%2C44%2072%2C76%2060%2C88%2048%2C76%2042%2C44%22%20fill%3D%22%23FFFFFF%22%2F%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "av-delta",
+      "label": "Delta Crest",
+      "url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%23271745%22%2F%3E%3Cpolygon%20points%3D%2260%2C20%2098%2C92%2022%2C92%22%20fill%3D%22none%22%20stroke%3D%22%23A78BFA%22%20stroke-width%3D%225%22%2F%3E%3Cpolygon%20points%3D%2260%2C44%2078%2C80%2042%2C80%22%20fill%3D%22%23FBBF24%22%2F%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "bannerPresets": [
+    {
+      "id": "bn-hardwood",
+      "label": "Hardwood Court",
+      "url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20200%22%3E%3Crect%20width%3D%22800%22%20height%3D%22200%22%20fill%3D%22%23C96A2B%22%2F%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22800%22%20height%3D%2244%22%20fill%3D%22%23181A22%22%2F%3E%3Crect%20x%3D%2270%22%20y%3D%2264%22%20width%3D%22660%22%20height%3D%22118%22%20fill%3D%22%23D97E3C%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%2F%3E%3Cline%20x1%3D%22290%22%20y1%3D%2264%22%20x2%3D%22290%22%20y2%3D%22182%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%2F%3E%3Cline%20x1%3D%22510%22%20y1%3D%2264%22%20x2%3D%22510%22%20y2%3D%22182%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%2F%3E%3Cline%20x1%3D%22400%22%20y1%3D%2248%22%20x2%3D%22400%22%20y2%3D%22194%22%20stroke%3D%22%23181A22%22%20stroke-width%3D%228%22%2F%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "bn-net",
+      "label": "Net Mesh",
+      "url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20200%22%3E%3Crect%20width%3D%22800%22%20height%3D%22200%22%20fill%3D%22%23161922%22%2F%3E%3Crect%20x%3D%220%22%20y%3D%2242%22%20width%3D%22800%22%20height%3D%2210%22%20fill%3D%22%23FFFFFF%22%2F%3E%3Crect%20x%3D%220%22%20y%3D%2234%22%20width%3D%22800%22%20height%3D%228%22%20fill%3D%22%23E56324%22%2F%3E%3Cg%20stroke%3D%22%23363B4D%22%20stroke-width%3D%222%22%3E%3Cline%20x1%3D%220%22%20y1%3D%2276%22%20x2%3D%22800%22%20y2%3D%2276%22%2F%3E%3Cline%20x1%3D%220%22%20y1%3D%22106%22%20x2%3D%22800%22%20y2%3D%22106%22%2F%3E%3Cline%20x1%3D%220%22%20y1%3D%22136%22%20x2%3D%22800%22%20y2%3D%22136%22%2F%3E%3Cline%20x1%3D%220%22%20y1%3D%22166%22%20x2%3D%22800%22%20y2%3D%22166%22%2F%3E%3Cline%20x1%3D%2280%22%20y1%3D%2252%22%20x2%3D%2280%22%20y2%3D%22200%22%2F%3E%3Cline%20x1%3D%22160%22%20y1%3D%2252%22%20x2%3D%22160%22%20y2%3D%22200%22%2F%3E%3Cline%20x1%3D%22240%22%20y1%3D%2252%22%20x2%3D%22240%22%20y2%3D%22200%22%2F%3E%3Cline%20x1%3D%22320%22%20y1%3D%2252%22%20x2%3D%22320%22%20y2%3D%22200%22%2F%3E%3Cline%20x1%3D%22400%22%20y1%3D%2252%22%20x2%3D%22400%22%20y2%3D%22200%22%2F%3E%3Cline%20x1%3D%22480%22%20y1%3D%2252%22%20x2%3D%22480%22%20y2%3D%22200%22%2F%3E%3Cline%20x1%3D%22560%22%20y1%3D%2252%22%20x2%3D%22560%22%20y2%3D%22200%22%2F%3E%3Cline%20x1%3D%22640%22%20y1%3D%2252%22%20x2%3D%22640%22%20y2%3D%22200%22%2F%3E%3Cline%20x1%3D%22720%22%20y1%3D%2252%22%20x2%3D%22720%22%20y2%3D%22200%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "bn-tactical",
+      "label": "Mint Rotation",
+      "url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20200%22%3E%3Crect%20width%3D%22800%22%20height%3D%22200%22%20fill%3D%22%230F5C54%22%2F%3E%3Crect%20x%3D%2244%22%20y%3D%2224%22%20width%3D%22712%22%20height%3D%22152%22%20fill%3D%22none%22%20stroke%3D%22%23AEE8DF%22%20stroke-width%3D%223%22%2F%3E%3Cline%20x1%3D%22400%22%20y1%3D%2224%22%20x2%3D%22400%22%20y2%3D%22176%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%2F%3E%3Cline%20x1%3D%22260%22%20y1%3D%2224%22%20x2%3D%22260%22%20y2%3D%22176%22%20stroke%3D%22%232CE6CF%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%228%206%22%2F%3E%3Cline%20x1%3D%22540%22%20y1%3D%2224%22%20x2%3D%22540%22%20y2%3D%22176%22%20stroke%3D%22%232CE6CF%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%228%206%22%2F%3E%3Crect%20x%3D%22116%22%20y%3D%2272%22%20width%3D%2218%22%20height%3D%2218%22%20fill%3D%22%23FFFFFF%22%2F%3E%3Crect%20x%3D%22330%22%20y%3D%2248%22%20width%3D%2218%22%20height%3D%2218%22%20fill%3D%22%232CE6CF%22%2F%3E%3Crect%20x%3D%22610%22%20y%3D%22114%22%20width%3D%2218%22%20height%3D%2218%22%20fill%3D%22%23FFFFFF%22%2F%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "bn-violet",
+      "label": "Violet Night",
+      "url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20200%22%3E%3Crect%20width%3D%22800%22%20height%3D%22200%22%20fill%3D%22%23271745%22%2F%3E%3Cpolygon%20points%3D%22120%2C200%20240%2C20%20560%2C20%20680%2C200%22%20fill%3D%22%233B2366%22%20stroke%3D%22%23A78BFA%22%20stroke-width%3D%223%22%2F%3E%3Cline%20x1%3D%22175%22%20y1%3D%22110%22%20x2%3D%22625%22%20y2%3D%22110%22%20stroke%3D%22%23FBBF24%22%20stroke-width%3D%223%22%2F%3E%3Crect%20x%3D%22372%22%20y%3D%2246%22%20width%3D%2256%22%20height%3D%2210%22%20fill%3D%22%23FFFFFF%22%2F%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "bannerSwatches": [
+    "",
+    "#181A22",
+    "#E56324",
+    "#2563EB",
+    "#0D9488",
+    "#7C3AED",
+    "#D93248",
+    "#C98A00"
+  ],
+  "reactionLabels": [
+    "Clutch",
+    "Nice Read",
+    "In"
+  ],
+  "leagueSchedule": [
+    "7:00 PM Ct 1 · Court Alpha (2-0) vs Court Bravo (1-1)",
+    "7:00 PM Ct 2 · Court Charlie (0-2) vs Court Delta (1-1)",
+    "8:15 PM · Winners Match (Ct 1) & Consolation (Ct 2)"
+  ],
+  "physicalAxes": [
+    {
+      "key": "power",
+      "label": "Power",
+      "jp": "パワー",
+      "code": "PWR",
+      "description": "Arm swing velocity, heavy ball contact, and topspin serve force."
+    },
+    {
+      "key": "jumping",
+      "label": "Jumping",
+      "jp": "バネ",
+      "code": "JMP",
+      "description": "Approach vertical, standing block touch, and hang-time control."
+    },
+    {
+      "key": "stamina",
+      "label": "Stamina",
+      "jp": "スタミナ",
+      "code": "STA",
+      "description": "Consistency across long 3-set matches and back-to-back rallies."
+    },
+    {
+      "key": "speed",
+      "label": "Speed",
+      "jp": "スピード",
+      "code": "SPD",
+      "description": "First-step burst to chase tips, cover blocks, and transition fast."
+    },
+    {
+      "key": "agility",
+      "label": "Agility",
+      "jp": "敏捷性",
+      "code": "AGL",
+      "description": "Footwork adjustments, mid-air body control, and quick direction changes."
+    },
+    {
+      "key": "gameSense",
+      "label": "Game Sense",
+      "jp": "頭脳",
+      "code": "IQ",
+      "description": "Reading hitters/setters, shot selection, and court awareness."
+    }
+  ],
+  "techniqueAxes": [
+    {
+      "key": "serve",
+      "label": "Serve",
+      "jp": "サーブ",
+      "code": "SRV",
+      "description": "Serve placement, float/topspin consistency, and pressure under score."
+    },
+    {
+      "key": "reception",
+      "label": "Reception",
+      "jp": "レセプション",
+      "code": "REC",
+      "description": "Serve-receive platform stability and passing in-system to target."
+    },
+    {
+      "key": "dig",
+      "label": "Dig",
+      "jp": "ディグ",
+      "code": "DIG",
+      "description": "Hard-driven spike saves, pancake/dive timing, and out-of-system emergency touches."
+    },
+    {
+      "key": "setting",
+      "label": "Setting",
+      "jp": "トス",
+      "code": "SET",
+      "description": "Hand contact cleanliness, tempo control, and out-of-system bump sets."
+    },
+    {
+      "key": "spike",
+      "label": "Spike",
+      "jp": "スパイク",
+      "code": "SPK",
+      "description": "Approach timing, wrist snap, tooling the block, and wiping/rolling shots."
+    },
+    {
+      "key": "block",
+      "label": "Block",
+      "jp": "ブロック",
+      "code": "BLK",
+      "description": "Read-blocking footwork, pressing over the tape, and closing seams."
+    }
+  ]
+}

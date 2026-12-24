@@ -1,0 +1,1658 @@
+{
+  "clips": [
+    {
+      "detectedFrames": 4,
+      "durationSec": 10,
+      "frames": [
+        {
+          "avgConfidence": 0.715,
+          "joints": {
+            "leftElbow": {
+              "c": 0.783,
+              "x": 0.792,
+              "y": 0.66
+            },
+            "leftHip": {
+              "c": 0.469,
+              "x": 0.753,
+              "y": 0.678
+            },
+            "leftKnee": {
+              "c": 0.738,
+              "x": 0.74,
+              "y": 0.728
+            },
+            "leftShoulder": {
+              "c": 0.765,
+              "x": 0.789,
+              "y": 0.51
+            },
+            "leftWrist": {
+              "c": 0.831,
+              "x": 0.72,
+              "y": 0.673
+            },
+            "neck": {
+              "c": 0.772,
+              "x": 0.745,
+              "y": 0.482
+            },
+            "nose": {
+              "c": 0.73,
+              "x": 0.701,
+              "y": 0.413
+            },
+            "rightAnkle": {
+              "c": 0.699,
+              "x": 0.617,
+              "y": 0.933
+            },
+            "rightElbow": {
+              "c": 0.801,
+              "x": 0.677,
+              "y": 0.56
+            },
+            "rightHip": {
+              "c": 0.58,
+              "x": 0.705,
+              "y": 0.651
+            },
+            "rightKnee": {
+              "c": 0.708,
+              "x": 0.627,
+              "y": 0.728
+            },
+            "rightShoulder": {
+              "c": 0.779,
+              "x": 0.701,
+              "y": 0.455
+            },
+            "rightWrist": {
+              "c": 0.828,
+              "x": 0.693,
+              "y": 0.627
+            },
+            "root": {
+              "c": 0.525,
+              "x": 0.729,
+              "y": 0.664
+            }
+          },
+          "lowResEnhanced": false,
+          "metrics": {
+            "elbowAngleL": 99.1,
+            "elbowAngleR": 153.7,
+            "hipHeightNorm": 0.664,
+            "kneeAngleR": 137.4,
+            "shoulderTiltDeg": 32,
+            "torsoLeanDeg": 5,
+            "wristHeightVsShoulderL": -0.163,
+            "wristHeightVsShoulderR": -0.172
+          },
+          "peopleCount": 12,
+          "t": 0
+        },
+        {
+          "avgConfidence": 0.715,
+          "joints": {
+            "leftAnkle": {
+              "c": 0.605,
+              "x": 0.779,
+              "y": 0.952
+            },
+            "leftElbow": {
+              "c": 0.838,
+              "x": 0.795,
+              "y": 0.649
+            },
+            "leftHip": {
+              "c": 0.491,
+              "x": 0.752,
+              "y": 0.665
+            },
+            "leftKnee": {
+              "c": 0.784,
+              "x": 0.74,
+              "y": 0.726
+            },
+            "leftShoulder": {
+              "c": 0.732,
+              "x": 0.79,
+              "y": 0.484
+            },
+            "leftWrist": {
+              "c": 0.846,
+              "x": 0.716,
+              "y": 0.673
+            },
+            "neck": {
+              "c": 0.744,
+              "x": 0.747,
+              "y": 0.454
+            },
+            "nose": {
+              "c": 0.648,
+              "x": 0.699,
+              "y": 0.381
+            },
+            "rightAnkle": {
+              "c": 0.704,
+              "x": 0.603,
+              "y": 0.95
+            },
+            "rightElbow": {
+              "c": 0.841,
+              "x": 0.679,
+              "y": 0.534
+            },
+            "rightHip": {
+              "c": 0.538,
+              "x": 0.7,
+              "y": 0.642
+            },
+            "rightKnee": {
+              "c": 0.805,
+              "x": 0.615,
+              "y": 0.719
+            },
+            "rightShoulder": {
+              "c": 0.755,
+              "x": 0.703,
+              "y": 0.424
+            },
+            "rightWrist": {
+              "c": 0.881,
+              "x": 0.69,
+              "y": 0.616
+            },
+            "root": {
+              "c": 0.514,
+              "x": 0.726,
+              "y": 0.653
+            }
+          },
+          "lowResEnhanced": false,
+          "metrics": {
+            "elbowAngleL": 105.2,
+            "elbowAngleR": 160.1,
+            "hipHeightNorm": 0.653,
+            "kneeAngleL": 159.1,
+            "kneeAngleR": 135.1,
+            "shoulderTiltDeg": 34.6,
+            "stanceWidthRatio": 3.096,
+            "symmetryDiffDeg": 24,
+            "torsoLeanDeg": 6,
+            "wristHeightVsShoulderL": -0.189,
+            "wristHeightVsShoulderR": -0.192
+          },
+          "peopleCount": 10,
+          "t": 0.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 1
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 1.5
+        },
+        {
+          "avgConfidence": 0.285,
+          "joints": {
+            "leftElbow": {
+              "c": 0.499,
+              "x": 0.903,
+              "y": 0.331
+            },
+            "leftShoulder": {
+              "c": 0.307,
+              "x": 0.881,
+              "y": 0.06
+            },
+            "leftWrist": {
+              "c": 0.311,
+              "x": 0.716,
+              "y": 0.375
+            },
+            "neck": {
+              "c": 0.154,
+              "x": 0.44,
+              "y": 0.03
+            },
+            "nose": {
+              "c": 0.156,
+              "x": 0.719,
+              "y": 0.144
+            }
+          },
+          "lowResEnhanced": false,
+          "metrics": {
+            "elbowAngleL": 98.6,
+            "wristHeightVsShoulderL": -0.315
+          },
+          "peopleCount": 1,
+          "t": 2
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 2.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 3
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 3.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 4
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 4.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 5.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 6
+        },
+        {
+          "avgConfidence": 0.336,
+          "joints": {
+            "leftElbow": {
+              "c": 0.361,
+              "x": 0.66,
+              "y": 0.569
+            },
+            "leftShoulder": {
+              "c": 0.397,
+              "x": 0.655,
+              "y": 0.146
+            },
+            "leftWrist": {
+              "c": 0.173,
+              "x": 0.566,
+              "y": 0.644
+            },
+            "neck": {
+              "c": 0.363,
+              "x": 0.494,
+              "y": 0.135
+            },
+            "nose": {
+              "c": 0.564,
+              "x": 0.511,
+              "y": 0.143
+            },
+            "rightElbow": {
+              "c": 0.167,
+              "x": 0.298,
+              "y": 0.391
+            },
+            "rightShoulder": {
+              "c": 0.33,
+              "x": 0.333,
+              "y": 0.124
+            }
+          },
+          "lowResEnhanced": false,
+          "metrics": {
+            "elbowAngleL": 127.9,
+            "shoulderTiltDeg": 3.9,
+            "wristHeightVsShoulderL": -0.498
+          },
+          "peopleCount": 1,
+          "t": 6.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 7
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 7.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 8
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 8.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 9
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 9.5
+        }
+      ],
+      "height": 720,
+      "lowResEnhanced": false,
+      "qualityTier": "720p HD",
+      "sampledFrames": 20,
+      "source": "sample_720p.mp4",
+      "width": 1280,
+      "label": "Volleyball 1 (720p HD)",
+      "url": "/assets/analysis/samples/sample_720p.mp4",
+      "avgConfidence": 0.513
+    },
+    {
+      "detectedFrames": 5,
+      "durationSec": 10,
+      "frames": [
+        {
+          "avgConfidence": 0.654,
+          "joints": {
+            "leftAnkle": {
+              "c": 0.144,
+              "x": 0.668,
+              "y": 0.956
+            },
+            "leftElbow": {
+              "c": 0.757,
+              "x": 0.793,
+              "y": 0.657
+            },
+            "leftHip": {
+              "c": 0.442,
+              "x": 0.749,
+              "y": 0.682
+            },
+            "leftKnee": {
+              "c": 0.699,
+              "x": 0.741,
+              "y": 0.725
+            },
+            "leftShoulder": {
+              "c": 0.786,
+              "x": 0.79,
+              "y": 0.509
+            },
+            "leftWrist": {
+              "c": 0.811,
+              "x": 0.72,
+              "y": 0.676
+            },
+            "neck": {
+              "c": 0.778,
+              "x": 0.745,
+              "y": 0.483
+            },
+            "nose": {
+              "c": 0.685,
+              "x": 0.7,
+              "y": 0.407
+            },
+            "rightAnkle": {
+              "c": 0.621,
+              "x": 0.617,
+              "y": 0.935
+            },
+            "rightElbow": {
+              "c": 0.752,
+              "x": 0.674,
+              "y": 0.558
+            },
+            "rightHip": {
+              "c": 0.555,
+              "x": 0.7,
+              "y": 0.652
+            },
+            "rightKnee": {
+              "c": 0.674,
+              "x": 0.627,
+              "y": 0.728
+            },
+            "rightShoulder": {
+              "c": 0.77,
+              "x": 0.7,
+              "y": 0.457
+            },
+            "rightWrist": {
+              "c": 0.84,
+              "x": 0.694,
+              "y": 0.632
+            },
+            "root": {
+              "c": 0.499,
+              "x": 0.725,
+              "y": 0.667
+            }
+          },
+          "lowResEnhanced": false,
+          "metrics": {
+            "elbowAngleL": 103.4,
+            "elbowAngleR": 150.4,
+            "hipHeightNorm": 0.667,
+            "kneeAngleL": 173,
+            "kneeAngleR": 138.9,
+            "shoulderTiltDeg": 30,
+            "stanceWidthRatio": 0.96,
+            "symmetryDiffDeg": 34.1,
+            "torsoLeanDeg": 6.2,
+            "wristHeightVsShoulderL": -0.167,
+            "wristHeightVsShoulderR": -0.175
+          },
+          "peopleCount": 13,
+          "t": 0
+        },
+        {
+          "avgConfidence": 0.691,
+          "joints": {
+            "leftAnkle": {
+              "c": 0.447,
+              "x": 0.783,
+              "y": 0.951
+            },
+            "leftElbow": {
+              "c": 0.817,
+              "x": 0.792,
+              "y": 0.641
+            },
+            "leftHip": {
+              "c": 0.495,
+              "x": 0.755,
+              "y": 0.664
+            },
+            "leftKnee": {
+              "c": 0.764,
+              "x": 0.74,
+              "y": 0.727
+            },
+            "leftShoulder": {
+              "c": 0.696,
+              "x": 0.789,
+              "y": 0.48
+            },
+            "leftWrist": {
+              "c": 0.797,
+              "x": 0.715,
+              "y": 0.67
+            },
+            "neck": {
+              "c": 0.729,
+              "x": 0.745,
+              "y": 0.453
+            },
+            "nose": {
+              "c": 0.644,
+              "x": 0.697,
+              "y": 0.387
+            },
+            "rightAnkle": {
+              "c": 0.708,
+              "x": 0.604,
+              "y": 0.947
+            },
+            "rightElbow": {
+              "c": 0.8,
+              "x": 0.678,
+              "y": 0.533
+            },
+            "rightHip": {
+              "c": 0.567,
+              "x": 0.703,
+              "y": 0.641
+            },
+            "rightKnee": {
+              "c": 0.772,
+              "x": 0.617,
+              "y": 0.722
+            },
+            "rightShoulder": {
+              "c": 0.762,
+              "x": 0.7,
+              "y": 0.425
+            },
+            "rightWrist": {
+              "c": 0.83,
+              "x": 0.688,
+              "y": 0.614
+            },
+            "root": {
+              "c": 0.531,
+              "x": 0.729,
+              "y": 0.652
+            }
+          },
+          "lowResEnhanced": false,
+          "metrics": {
+            "elbowAngleL": 109.6,
+            "elbowAngleR": 161.4,
+            "hipHeightNorm": 0.652,
+            "kneeAngleL": 155.7,
+            "kneeAngleR": 136.6,
+            "shoulderTiltDeg": 31.7,
+            "stanceWidthRatio": 3.149,
+            "symmetryDiffDeg": 19.1,
+            "torsoLeanDeg": 4.6,
+            "wristHeightVsShoulderL": -0.19,
+            "wristHeightVsShoulderR": -0.189
+          },
+          "peopleCount": 10,
+          "t": 0.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 1
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 1.5
+        },
+        {
+          "avgConfidence": 0.28,
+          "joints": {
+            "leftElbow": {
+              "c": 0.472,
+              "x": 0.903,
+              "y": 0.334
+            },
+            "leftShoulder": {
+              "c": 0.202,
+              "x": 0.878,
+              "y": 0.06
+            },
+            "leftWrist": {
+              "c": 0.389,
+              "x": 0.716,
+              "y": 0.375
+            },
+            "neck": {
+              "c": 0.159,
+              "x": 0.762,
+              "y": 0.168
+            },
+            "nose": {
+              "c": 0.34,
+              "x": 0.724,
+              "y": 0.14
+            },
+            "rightShoulder": {
+              "c": 0.116,
+              "x": 0.645,
+              "y": 0.277
+            }
+          },
+          "lowResEnhanced": false,
+          "metrics": {
+            "elbowAngleL": 97.2,
+            "wristHeightVsShoulderL": -0.315
+          },
+          "peopleCount": 1,
+          "t": 2
+        },
+        {
+          "avgConfidence": 0.305,
+          "joints": {
+            "leftElbow": {
+              "c": 0.374,
+              "x": 0.969,
+              "y": 0.38
+            },
+            "leftShoulder": {
+              "c": 0.339,
+              "x": 0.93,
+              "y": 0.055
+            },
+            "leftWrist": {
+              "c": 0.362,
+              "x": 0.802,
+              "y": 0.44
+            },
+            "neck": {
+              "c": 0.273,
+              "x": 0.782,
+              "y": 0.094
+            },
+            "nose": {
+              "c": 0.277,
+              "x": 0.779,
+              "y": 0.134
+            },
+            "rightShoulder": {
+              "c": 0.207,
+              "x": 0.634,
+              "y": 0.134
+            }
+          },
+          "lowResEnhanced": false,
+          "metrics": {
+            "elbowAngleL": 102.9,
+            "shoulderTiltDeg": 14.9,
+            "wristHeightVsShoulderL": -0.385
+          },
+          "peopleCount": 1,
+          "t": 2.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 3
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 3.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 4
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 4.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 5.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 6
+        },
+        {
+          "avgConfidence": 0.328,
+          "joints": {
+            "leftElbow": {
+              "c": 0.339,
+              "x": 0.661,
+              "y": 0.573
+            },
+            "leftShoulder": {
+              "c": 0.363,
+              "x": 0.653,
+              "y": 0.157
+            },
+            "leftWrist": {
+              "c": 0.156,
+              "x": 0.574,
+              "y": 0.654
+            },
+            "neck": {
+              "c": 0.261,
+              "x": 0.507,
+              "y": 0.138
+            },
+            "nose": {
+              "c": 0.69,
+              "x": 0.516,
+              "y": 0.134
+            },
+            "rightShoulder": {
+              "c": 0.16,
+              "x": 0.36,
+              "y": 0.119
+            }
+          },
+          "lowResEnhanced": false,
+          "metrics": {
+            "elbowAngleL": 131.9,
+            "shoulderTiltDeg": 7.4,
+            "wristHeightVsShoulderL": -0.497
+          },
+          "peopleCount": 1,
+          "t": 6.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 7
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 7.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 8
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 8.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 9
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": false,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 9.5
+        }
+      ],
+      "height": 480,
+      "lowResEnhanced": false,
+      "qualityTier": "480p SD",
+      "sampledFrames": 20,
+      "source": "sample_480p.mp4",
+      "width": 854,
+      "label": "Volleyball 2 (480p SD)",
+      "url": "/assets/analysis/samples/sample_480p.mp4",
+      "avgConfidence": 0.452
+    },
+    {
+      "detectedFrames": 6,
+      "durationSec": 10,
+      "frames": [
+        {
+          "avgConfidence": 0.571,
+          "joints": {
+            "leftAnkle": {
+              "c": 0.519,
+              "x": 0.398,
+              "y": 0.939
+            },
+            "leftElbow": {
+              "c": 0.589,
+              "x": 0.319,
+              "y": 0.275
+            },
+            "leftHip": {
+              "c": 0.508,
+              "x": 0.417,
+              "y": 0.447
+            },
+            "leftKnee": {
+              "c": 0.558,
+              "x": 0.408,
+              "y": 0.697
+            },
+            "leftShoulder": {
+              "c": 0.688,
+              "x": 0.386,
+              "y": 0.143
+            },
+            "leftWrist": {
+              "c": 0.652,
+              "x": 0.344,
+              "y": 0.139
+            },
+            "neck": {
+              "c": 0.738,
+              "x": 0.446,
+              "y": 0.141
+            },
+            "rightAnkle": {
+              "c": 0.347,
+              "x": 0.499,
+              "y": 0.954
+            },
+            "rightElbow": {
+              "c": 0.777,
+              "x": 0.564,
+              "y": 0.233
+            },
+            "rightHip": {
+              "c": 0.412,
+              "x": 0.488,
+              "y": 0.449
+            },
+            "rightKnee": {
+              "c": 0.704,
+              "x": 0.493,
+              "y": 0.735
+            },
+            "rightShoulder": {
+              "c": 0.788,
+              "x": 0.506,
+              "y": 0.139
+            },
+            "rightWrist": {
+              "c": 0.251,
+              "x": 0.522,
+              "y": 0.117
+            },
+            "root": {
+              "c": 0.46,
+              "x": 0.452,
+              "y": 0.448
+            }
+          },
+          "lowResEnhanced": true,
+          "metrics": {
+            "elbowAngleL": 16.5,
+            "elbowAngleR": 11.8,
+            "hipHeightNorm": 0.448,
+            "kneeAngleL": 179.7,
+            "kneeAngleR": 179.4,
+            "shoulderTiltDeg": 1.9,
+            "stanceWidthRatio": 1.438,
+            "symmetryDiffDeg": 0.3,
+            "torsoLeanDeg": 1.1,
+            "wristHeightVsShoulderL": 0.004,
+            "wristHeightVsShoulderR": 0.022
+          },
+          "peopleCount": 4,
+          "t": 0
+        },
+        {
+          "avgConfidence": 0.525,
+          "joints": {
+            "leftAnkle": {
+              "c": 0.107,
+              "x": 0.592,
+              "y": 0.952
+            },
+            "leftElbow": {
+              "c": 0.649,
+              "x": 0.793,
+              "y": 0.64
+            },
+            "leftHip": {
+              "c": 0.491,
+              "x": 0.742,
+              "y": 0.679
+            },
+            "leftKnee": {
+              "c": 0.122,
+              "x": 0.733,
+              "y": 0.737
+            },
+            "leftShoulder": {
+              "c": 0.719,
+              "x": 0.79,
+              "y": 0.474
+            },
+            "leftWrist": {
+              "c": 0.79,
+              "x": 0.715,
+              "y": 0.676
+            },
+            "neck": {
+              "c": 0.74,
+              "x": 0.744,
+              "y": 0.445
+            },
+            "nose": {
+              "c": 0.898,
+              "x": 0.707,
+              "y": 0.358
+            },
+            "rightAnkle": {
+              "c": 0.353,
+              "x": 0.599,
+              "y": 0.948
+            },
+            "rightElbow": {
+              "c": 0.386,
+              "x": 0.687,
+              "y": 0.544
+            },
+            "rightHip": {
+              "c": 0.536,
+              "x": 0.688,
+              "y": 0.642
+            },
+            "rightKnee": {
+              "c": 0.492,
+              "x": 0.609,
+              "y": 0.722
+            },
+            "rightShoulder": {
+              "c": 0.761,
+              "x": 0.698,
+              "y": 0.416
+            },
+            "rightWrist": {
+              "c": 0.318,
+              "x": 0.665,
+              "y": 0.566
+            },
+            "root": {
+              "c": 0.513,
+              "x": 0.715,
+              "y": 0.66
+            }
+          },
+          "lowResEnhanced": true,
+          "metrics": {
+            "elbowAngleL": 113.7,
+            "elbowAngleR": 139.9,
+            "hipHeightNorm": 0.66,
+            "kneeAngleR": 137.9,
+            "shoulderTiltDeg": 32.2,
+            "torsoLeanDeg": 7.7,
+            "wristHeightVsShoulderL": -0.202,
+            "wristHeightVsShoulderR": -0.15
+          },
+          "peopleCount": 5,
+          "t": 0.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": true,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 1
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": true,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 1.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": true,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 2
+        },
+        {
+          "avgConfidence": 0.323,
+          "joints": {
+            "leftElbow": {
+              "c": 0.386,
+              "x": 0.964,
+              "y": 0.367
+            },
+            "leftShoulder": {
+              "c": 0.387,
+              "x": 0.945,
+              "y": 0.071
+            },
+            "leftWrist": {
+              "c": 0.337,
+              "x": 0.804,
+              "y": 0.425
+            },
+            "neck": {
+              "c": 0.194,
+              "x": 0.472,
+              "y": 0.035
+            },
+            "nose": {
+              "c": 0.31,
+              "x": 0.768,
+              "y": 0.141
+            }
+          },
+          "lowResEnhanced": true,
+          "metrics": {
+            "elbowAngleL": 106.3,
+            "wristHeightVsShoulderL": -0.354
+          },
+          "peopleCount": 1,
+          "t": 2.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": true,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 3
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": true,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 3.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": true,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 4
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": true,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 4.5
+        },
+        {
+          "avgConfidence": 0.371,
+          "joints": {
+            "neck": {
+              "c": 0.219,
+              "x": 0.137,
+              "y": 0.295
+            },
+            "nose": {
+              "c": 0.676,
+              "x": 0.476,
+              "y": 0.546
+            },
+            "rightElbow": {
+              "c": 0.154,
+              "x": 0.254,
+              "y": 0.919
+            },
+            "rightShoulder": {
+              "c": 0.437,
+              "x": 0.275,
+              "y": 0.59
+            }
+          },
+          "lowResEnhanced": true,
+          "metrics": {},
+          "peopleCount": 2,
+          "t": 5
+        },
+        {
+          "avgConfidence": 0.395,
+          "joints": {
+            "leftShoulder": {
+              "c": 0.38,
+              "x": 0.731,
+              "y": 0.582
+            },
+            "neck": {
+              "c": 0.403,
+              "x": 0.494,
+              "y": 0.588
+            },
+            "nose": {
+              "c": 0.633,
+              "x": 0.463,
+              "y": 0.528
+            },
+            "rightElbow": {
+              "c": 0.135,
+              "x": 0.222,
+              "y": 0.957
+            },
+            "rightShoulder": {
+              "c": 0.426,
+              "x": 0.258,
+              "y": 0.595
+            }
+          },
+          "lowResEnhanced": true,
+          "metrics": {
+            "shoulderTiltDeg": 1.6
+          },
+          "peopleCount": 1,
+          "t": 5.5
+        },
+        {
+          "avgConfidence": 0.294,
+          "joints": {
+            "leftElbow": {
+              "c": 0.383,
+              "x": 0.185,
+              "y": 0.551
+            },
+            "leftShoulder": {
+              "c": 0.216,
+              "x": 0.147,
+              "y": 0.112
+            },
+            "leftWrist": {
+              "c": 0.673,
+              "x": 0.083,
+              "y": 0.715
+            },
+            "neck": {
+              "c": 0.108,
+              "x": 0.073,
+              "y": 0.056
+            },
+            "rightHip": {
+              "c": 0.108,
+              "x": 0.032,
+              "y": 0.888
+            },
+            "rightWrist": {
+              "c": 0.276,
+              "x": 0.025,
+              "y": 0.704
+            }
+          },
+          "lowResEnhanced": true,
+          "metrics": {
+            "elbowAngleL": 143.2,
+            "wristHeightVsShoulderL": -0.603
+          },
+          "peopleCount": 1,
+          "t": 6
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": true,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 6.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": true,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 7
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": true,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 7.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": true,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 8
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": true,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 8.5
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": true,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 9
+        },
+        {
+          "avgConfidence": 0,
+          "joints": {},
+          "lowResEnhanced": true,
+          "metrics": {},
+          "peopleCount": 0,
+          "t": 9.5
+        }
+      ],
+      "height": 144,
+      "lowResEnhanced": true,
+      "qualityTier": "144p-240p Grainy",
+      "sampledFrames": 20,
+      "source": "sample_144p.mp4",
+      "width": 256,
+      "label": "Volleyball 3 (144p Grainy)",
+      "url": "/assets/analysis/samples/sample_144p.mp4",
+      "avgConfidence": 0.413
+    }
+  ],
+  "frameComparison": [
+    {
+      "detectedFrames": 1,
+      "durationSec": 0,
+      "frames": [
+        {
+          "avgConfidence": 0.651,
+          "joints": {
+            "leftAnkle": {
+              "c": 0.582,
+              "x": 0.456,
+              "y": 0.824
+            },
+            "leftElbow": {
+              "c": 0.228,
+              "x": 0.507,
+              "y": 0.377
+            },
+            "leftHip": {
+              "c": 0.583,
+              "x": 0.493,
+              "y": 0.481
+            },
+            "leftKnee": {
+              "c": 0.68,
+              "x": 0.473,
+              "y": 0.664
+            },
+            "leftShoulder": {
+              "c": 0.709,
+              "x": 0.507,
+              "y": 0.242
+            },
+            "leftWrist": {
+              "c": 0.172,
+              "x": 0.512,
+              "y": 0.494
+            },
+            "neck": {
+              "c": 0.76,
+              "x": 0.492,
+              "y": 0.244
+            },
+            "nose": {
+              "c": 0.892,
+              "x": 0.516,
+              "y": 0.137
+            },
+            "rightAnkle": {
+              "c": 0.597,
+              "x": 0.466,
+              "y": 0.854
+            },
+            "rightElbow": {
+              "c": 0.892,
+              "x": 0.504,
+              "y": 0.383
+            },
+            "rightHip": {
+              "c": 0.611,
+              "x": 0.462,
+              "y": 0.479
+            },
+            "rightKnee": {
+              "c": 0.769,
+              "x": 0.476,
+              "y": 0.665
+            },
+            "rightShoulder": {
+              "c": 0.812,
+              "x": 0.478,
+              "y": 0.246
+            },
+            "rightWrist": {
+              "c": 0.879,
+              "x": 0.54,
+              "y": 0.483
+            },
+            "root": {
+              "c": 0.597,
+              "x": 0.478,
+              "y": 0.48
+            }
+          },
+          "lowResEnhanced": false,
+          "metrics": {
+            "elbowAngleL": 177.6,
+            "elbowAngleR": 170.9,
+            "hipHeightNorm": 0.48,
+            "kneeAngleL": 179.8,
+            "kneeAngleR": 172.7,
+            "shoulderTiltDeg": 7.9,
+            "stanceWidthRatio": 1.018,
+            "symmetryDiffDeg": 7.1,
+            "torsoLeanDeg": 3.4,
+            "wristHeightVsShoulderL": -0.252,
+            "wristHeightVsShoulderR": -0.237
+          },
+          "peopleCount": 4,
+          "t": 0
+        }
+      ],
+      "height": 720,
+      "lowResEnhanced": false,
+      "qualityTier": "720p HD",
+      "sampledFrames": 1,
+      "source": "v1_720p_004000.jpg",
+      "width": 1280,
+      "label": "720p HD Frame (40:00)",
+      "url": "/assets/analysis/frames/v1_720p_004000.jpg"
+    },
+    {
+      "detectedFrames": 1,
+      "durationSec": 0,
+      "frames": [
+        {
+          "avgConfidence": 0.665,
+          "joints": {
+            "leftAnkle": {
+              "c": 0.571,
+              "x": 0.456,
+              "y": 0.822
+            },
+            "leftElbow": {
+              "c": 0.323,
+              "x": 0.509,
+              "y": 0.376
+            },
+            "leftHip": {
+              "c": 0.57,
+              "x": 0.492,
+              "y": 0.473
+            },
+            "leftKnee": {
+              "c": 0.716,
+              "x": 0.477,
+              "y": 0.652
+            },
+            "leftShoulder": {
+              "c": 0.723,
+              "x": 0.506,
+              "y": 0.242
+            },
+            "leftWrist": {
+              "c": 0.185,
+              "x": 0.53,
+              "y": 0.479
+            },
+            "neck": {
+              "c": 0.77,
+              "x": 0.492,
+              "y": 0.244
+            },
+            "nose": {
+              "c": 0.893,
+              "x": 0.516,
+              "y": 0.137
+            },
+            "rightAnkle": {
+              "c": 0.615,
+              "x": 0.463,
+              "y": 0.849
+            },
+            "rightElbow": {
+              "c": 0.881,
+              "x": 0.504,
+              "y": 0.383
+            },
+            "rightHip": {
+              "c": 0.644,
+              "x": 0.463,
+              "y": 0.475
+            },
+            "rightKnee": {
+              "c": 0.794,
+              "x": 0.477,
+              "y": 0.655
+            },
+            "rightShoulder": {
+              "c": 0.817,
+              "x": 0.478,
+              "y": 0.245
+            },
+            "rightWrist": {
+              "c": 0.862,
+              "x": 0.54,
+              "y": 0.482
+            },
+            "root": {
+              "c": 0.607,
+              "x": 0.477,
+              "y": 0.474
+            }
+          },
+          "lowResEnhanced": false,
+          "metrics": {
+            "elbowAngleL": 169.8,
+            "elbowAngleR": 170.7,
+            "hipHeightNorm": 0.474,
+            "kneeAngleL": 177.7,
+            "kneeAngleR": 171.4,
+            "shoulderTiltDeg": 6.1,
+            "stanceWidthRatio": 0.96,
+            "symmetryDiffDeg": 6.3,
+            "torsoLeanDeg": 3.7,
+            "wristHeightVsShoulderL": -0.237,
+            "wristHeightVsShoulderR": -0.237
+          },
+          "peopleCount": 3,
+          "t": 0
+        }
+      ],
+      "height": 480,
+      "lowResEnhanced": false,
+      "qualityTier": "480p SD",
+      "sampledFrames": 1,
+      "source": "v2_480p_004000.jpg",
+      "width": 854,
+      "label": "480p SD Frame (40:00)",
+      "url": "/assets/analysis/frames/v2_480p_004000.jpg"
+    },
+    {
+      "detectedFrames": 1,
+      "durationSec": 0,
+      "frames": [
+        {
+          "avgConfidence": 0.583,
+          "joints": {
+            "leftAnkle": {
+              "c": 0.557,
+              "x": 0.464,
+              "y": 0.827
+            },
+            "leftElbow": {
+              "c": 0.304,
+              "x": 0.506,
+              "y": 0.373
+            },
+            "leftHip": {
+              "c": 0.394,
+              "x": 0.479,
+              "y": 0.473
+            },
+            "leftKnee": {
+              "c": 0.602,
+              "x": 0.476,
+              "y": 0.656
+            },
+            "leftShoulder": {
+              "c": 0.598,
+              "x": 0.493,
+              "y": 0.23
+            },
+            "leftWrist": {
+              "c": 0.224,
+              "x": 0.533,
+              "y": 0.475
+            },
+            "neck": {
+              "c": 0.69,
+              "x": 0.485,
+              "y": 0.234
+            },
+            "nose": {
+              "c": 0.78,
+              "x": 0.513,
+              "y": 0.143
+            },
+            "rightAnkle": {
+              "c": 0.559,
+              "x": 0.461,
+              "y": 0.842
+            },
+            "rightElbow": {
+              "c": 0.769,
+              "x": 0.502,
+              "y": 0.387
+            },
+            "rightHip": {
+              "c": 0.556,
+              "x": 0.476,
+              "y": 0.486
+            },
+            "rightKnee": {
+              "c": 0.669,
+              "x": 0.476,
+              "y": 0.662
+            },
+            "rightShoulder": {
+              "c": 0.783,
+              "x": 0.476,
+              "y": 0.238
+            },
+            "rightWrist": {
+              "c": 0.79,
+              "x": 0.539,
+              "y": 0.481
+            },
+            "root": {
+              "c": 0.475,
+              "x": 0.477,
+              "y": 0.48
+            }
+          },
+          "lowResEnhanced": true,
+          "metrics": {
+            "elbowAngleL": 170.4,
+            "elbowAngleR": 168.4,
+            "hipHeightNorm": 0.48,
+            "kneeAngleL": 176.9,
+            "kneeAngleR": 175.2,
+            "shoulderTiltDeg": 25.2,
+            "stanceWidthRatio": 0.765,
+            "symmetryDiffDeg": 1.7,
+            "torsoLeanDeg": 1.9,
+            "wristHeightVsShoulderL": -0.245,
+            "wristHeightVsShoulderR": -0.243
+          },
+          "peopleCount": 2,
+          "t": 0
+        }
+      ],
+      "height": 144,
+      "lowResEnhanced": true,
+      "qualityTier": "144p-240p Grainy",
+      "sampledFrames": 1,
+      "source": "v3_144p_004000.jpg",
+      "width": 256,
+      "label": "144p Grainy Frame (40:00)",
+      "url": "/assets/analysis/frames/v3_144p_004000.jpg"
+    }
+  ]
+}

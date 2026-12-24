@@ -1,0 +1,17 @@
+# Rust build artifacts
+rust-core/target/
+rust-core/live_state.json
+
+# Local runtime & compiled desktop outputs
+bin/
+CourtRank.app/
+.courtrank_live.*
+*.log
+*.tmp
+
+# Raw local videos & OS files
+*.mov
+*.avi
+.DS_Store
+assets/analysis/samples/*.mp4
+assets/analysis/frames/*.jpg

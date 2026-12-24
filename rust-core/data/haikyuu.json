@@ -1,0 +1,4530 @@
+{
+  "schools": [
+    {
+      "id": "karasuno",
+      "name": "Karasuno High",
+      "prefecture": "Miyagi",
+      "motto": "Fly",
+      "paletteKey": "karasuno",
+      "colors": {
+        "light": {
+          "bg": "#FFF1E8",
+          "border": "#F7C7A9",
+          "ink": "#C95117",
+          "stroke": "#E56324",
+          "fill": "rgba(229, 99, 36, 0.16)"
+        },
+        "dark": {
+          "bg": "rgba(255, 122, 40, 0.18)",
+          "border": "rgba(255, 138, 66, 0.46)",
+          "ink": "#FF944D",
+          "stroke": "#FF7E2E",
+          "fill": "rgba(255, 126, 46, 0.22)"
+        }
+      }
+    },
+    {
+      "id": "nekoma",
+      "name": "Nekoma High",
+      "prefecture": "Tokyo",
+      "motto": "Connect",
+      "paletteKey": "nekoma",
+      "colors": {
+        "light": {
+          "bg": "#FFEEF1",
+          "border": "#F9C2CB",
+          "ink": "#C4253B",
+          "stroke": "#D93248",
+          "fill": "rgba(217, 50, 72, 0.16)"
+        },
+        "dark": {
+          "bg": "rgba(255, 79, 102, 0.18)",
+          "border": "rgba(255, 79, 102, 0.46)",
+          "ink": "#FF6E82",
+          "stroke": "#FF4F66",
+          "fill": "rgba(255, 79, 102, 0.20)"
+        }
+      }
+    },
+    {
+      "id": "aobajohsai",
+      "name": "Aoba Johsai High",
+      "prefecture": "Miyagi",
+      "motto": "Rule the Court",
+      "paletteKey": "aobajohsai",
+      "colors": {
+        "light": {
+          "bg": "#E6FAF7",
+          "border": "#AEE8DF",
+          "ink": "#0F7A6F",
+          "stroke": "#138A7E",
+          "fill": "rgba(19, 138, 126, 0.16)"
+        },
+        "dark": {
+          "bg": "rgba(44, 230, 207, 0.16)",
+          "border": "rgba(44, 230, 207, 0.44)",
+          "ink": "#3DF0DA",
+          "stroke": "#2CE6CF",
+          "fill": "rgba(44, 230, 207, 0.19)"
+        }
+      }
+    },
+    {
+      "id": "shiratorizawa",
+      "name": "Shiratorizawa Academy",
+      "prefecture": "Miyagi",
+      "motto": "Irresistible Force",
+      "paletteKey": "shiratorizawa",
+      "colors": {
+        "light": {
+          "bg": "#F4ECFC",
+          "border": "#D7BFF2",
+          "ink": "#7030A0",
+          "stroke": "#7E3AF2",
+          "fill": "rgba(126, 58, 242, 0.15)"
+        },
+        "dark": {
+          "bg": "rgba(192, 132, 252, 0.18)",
+          "border": "rgba(192, 132, 252, 0.44)",
+          "ink": "#D4A5FF",
+          "stroke": "#C084FC",
+          "fill": "rgba(192, 132, 252, 0.20)"
+        }
+      }
+    },
+    {
+      "id": "fukurodani",
+      "name": "Fukurodani Academy",
+      "prefecture": "Tokyo",
+      "motto": "One Ball, Heart and Soul",
+      "paletteKey": "fukurodani",
+      "colors": {
+        "light": {
+          "bg": "#FEF6E2",
+          "border": "#F2D388",
+          "ink": "#946200",
+          "stroke": "#C98A00",
+          "fill": "rgba(201, 138, 0, 0.15)"
+        },
+        "dark": {
+          "bg": "rgba(251, 191, 36, 0.17)",
+          "border": "rgba(251, 191, 36, 0.44)",
+          "ink": "#FCD34D",
+          "stroke": "#FBBF24",
+          "fill": "rgba(251, 191, 36, 0.20)"
+        }
+      }
+    },
+    {
+      "id": "inarizaki",
+      "name": "Inarizaki High",
+      "prefecture": "Hyogo",
+      "motto": "We Don't Need Memories",
+      "paletteKey": "inarizaki",
+      "colors": {
+        "light": {
+          "bg": "#FBECEF",
+          "border": "#EBBAC4",
+          "ink": "#9E1F3A",
+          "stroke": "#BE2847",
+          "fill": "rgba(190, 40, 71, 0.15)"
+        },
+        "dark": {
+          "bg": "rgba(251, 113, 133, 0.17)",
+          "border": "rgba(251, 113, 133, 0.44)",
+          "ink": "#FDA4AF",
+          "stroke": "#FB7185",
+          "fill": "rgba(251, 113, 133, 0.20)"
+        }
+      }
+    },
+    {
+      "id": "datetech",
+      "name": "Date Tech High",
+      "prefecture": "Miyagi",
+      "motto": "Iron Wall of Date",
+      "paletteKey": "datetech",
+      "colors": {
+        "light": {
+          "bg": "#E7F6F5",
+          "border": "#A7D8D6",
+          "ink": "#146B6A",
+          "stroke": "#1B8280",
+          "fill": "rgba(27, 130, 128, 0.15)"
+        },
+        "dark": {
+          "bg": "rgba(45, 212, 191, 0.17)",
+          "border": "rgba(45, 212, 191, 0.44)",
+          "ink": "#5EEAD4",
+          "stroke": "#2DD4BF",
+          "fill": "rgba(45, 212, 191, 0.20)"
+        }
+      }
+    },
+    {
+      "id": "kamomedai",
+      "name": "Kamomedai High",
+      "prefecture": "Nagano",
+      "motto": "Habit Becomes Second Nature",
+      "colors": {
+        "light": {
+          "bg": "#EAF2FF",
+          "border": "#B4D0FC",
+          "ink": "#1D5BBF",
+          "stroke": "#2563EB",
+          "fill": "rgba(37, 99, 235, 0.15)"
+        },
+        "dark": {
+          "bg": "rgba(96, 165, 250, 0.18)",
+          "border": "rgba(96, 165, 250, 0.44)",
+          "ink": "#93C5FD",
+          "stroke": "#60A5FA",
+          "fill": "rgba(96, 165, 250, 0.20)"
+        }
+      }
+    },
+    {
+      "id": "itachiyama",
+      "name": "Itachiyama Institute",
+      "prefecture": "Tokyo",
+      "motto": "Effort",
+      "colors": {
+        "light": {
+          "bg": "#ECF9E8",
+          "border": "#B7E6AB",
+          "ink": "#2B7A1E",
+          "stroke": "#3A9A2A",
+          "fill": "rgba(58, 154, 42, 0.15)"
+        },
+        "dark": {
+          "bg": "rgba(134, 239, 172, 0.16)",
+          "border": "rgba(134, 239, 172, 0.42)",
+          "ink": "#86EFAC",
+          "stroke": "#4ADE80",
+          "fill": "rgba(74, 222, 128, 0.20)"
+        }
+      }
+    },
+    {
+      "id": "mujinazaka",
+      "name": "Mujinazaka High",
+      "prefecture": "Oita",
+      "motto": "Unwavering Resolve",
+      "colors": {
+        "light": {
+          "bg": "#EBF5F0",
+          "border": "#B5DBCA",
+          "ink": "#1F6E4F",
+          "stroke": "#2A8762",
+          "fill": "rgba(42, 135, 98, 0.15)"
+        },
+        "dark": {
+          "bg": "rgba(52, 211, 153, 0.16)",
+          "border": "rgba(52, 211, 153, 0.42)",
+          "ink": "#6EE7B7",
+          "stroke": "#34D399",
+          "fill": "rgba(52, 211, 153, 0.20)"
+        }
+      }
+    },
+    {
+      "id": "nohebi",
+      "name": "Nohebi Academy",
+      "prefecture": "Tokyo",
+      "motto": "Fair and Square",
+      "colors": {
+        "light": {
+          "bg": "#ECF7EC",
+          "border": "#B6DFB7",
+          "ink": "#236E28",
+          "stroke": "#2E8B34",
+          "fill": "rgba(46, 139, 52, 0.15)"
+        },
+        "dark": {
+          "bg": "rgba(74, 222, 128, 0.16)",
+          "border": "rgba(74, 222, 128, 0.42)",
+          "ink": "#86EFAC",
+          "stroke": "#4ADE80",
+          "fill": "rgba(74, 222, 128, 0.20)"
+        }
+      }
+    },
+    {
+      "id": "johzenji",
+      "name": "Johzenji High",
+      "prefecture": "Miyagi",
+      "motto": "Simplicity and Fortitude",
+      "colors": {
+        "light": {
+          "bg": "#FFF7DF",
+          "border": "#F3D682",
+          "ink": "#8F6400",
+          "stroke": "#D99B00",
+          "fill": "rgba(217, 155, 0, 0.16)"
+        },
+        "dark": {
+          "bg": "rgba(250, 204, 21, 0.17)",
+          "border": "rgba(250, 204, 21, 0.44)",
+          "ink": "#FDE047",
+          "stroke": "#FACC15",
+          "fill": "rgba(250, 204, 21, 0.20)"
+        }
+      }
+    },
+    {
+      "id": "wakunan",
+      "name": "Wakutani Minami High",
+      "prefecture": "Miyagi",
+      "motto": "Show Your Tenacity",
+      "colors": {
+        "light": {
+          "bg": "#FFF0F3",
+          "border": "#F7C2CE",
+          "ink": "#B83254",
+          "stroke": "#DB446B",
+          "fill": "rgba(219, 68, 107, 0.15)"
+        },
+        "dark": {
+          "bg": "rgba(244, 114, 182, 0.17)",
+          "border": "rgba(244, 114, 182, 0.44)",
+          "ink": "#F9A8D4",
+          "stroke": "#F472B6",
+          "fill": "rgba(244, 114, 182, 0.20)"
+        }
+      }
+    },
+    {
+      "id": "tsubakihara",
+      "name": "Tsubakihara Academy",
+      "prefecture": "Kanagawa",
+      "motto": "One Big Play",
+      "colors": {
+        "light": {
+          "bg": "#FCEEEF",
+          "border": "#F0BAC0",
+          "ink": "#B02A37",
+          "stroke": "#D63848",
+          "fill": "rgba(214, 56, 72, 0.15)"
+        },
+        "dark": {
+          "bg": "rgba(248, 113, 113, 0.17)",
+          "border": "rgba(248, 113, 113, 0.44)",
+          "ink": "#FCA5A5",
+          "stroke": "#F87171",
+          "fill": "rgba(248, 113, 113, 0.20)"
+        }
+      }
+    },
+    {
+      "id": "sarukawa",
+      "name": "Sarukawa Tech High",
+      "prefecture": "Ishikawa",
+      "motto": "Outlast",
+      "colors": {
+        "light": {
+          "bg": "#EDF2F9",
+          "border": "#BDD0EA",
+          "ink": "#33598E",
+          "stroke": "#4572B2",
+          "fill": "rgba(69, 114, 178, 0.15)"
+        },
+        "dark": {
+          "bg": "rgba(125, 211, 252, 0.16)",
+          "border": "rgba(125, 211, 252, 0.42)",
+          "ink": "#7DD3FC",
+          "stroke": "#38BDF8",
+          "fill": "rgba(56, 189, 248, 0.20)"
+        }
+      }
+    },
+    {
+      "id": "kakugawa",
+      "name": "Kakugawa High",
+      "prefecture": "Miyagi",
+      "motto": "Reach High",
+      "colors": {
+        "light": {
+          "bg": "#EEF0FB",
+          "border": "#C2C8F2",
+          "ink": "#3B48A8",
+          "stroke": "#4F5BD5",
+          "fill": "rgba(79, 91, 213, 0.15)"
+        },
+        "dark": {
+          "bg": "rgba(129, 140, 248, 0.17)",
+          "border": "rgba(129, 140, 248, 0.44)",
+          "ink": "#A5B4FC",
+          "stroke": "#818CF8",
+          "fill": "rgba(129, 140, 248, 0.20)"
+        }
+      }
+    },
+    {
+      "id": "shinzen",
+      "name": "Shinzen High",
+      "prefecture": "Saitama",
+      "motto": "Synchronized Combo",
+      "colors": {
+        "light": {
+          "bg": "#ECF7F1",
+          "border": "#B4DFC9",
+          "ink": "#22724B",
+          "stroke": "#2E8F60",
+          "fill": "rgba(46, 143, 96, 0.15)"
+        },
+        "dark": {
+          "bg": "rgba(110, 231, 183, 0.16)",
+          "border": "rgba(110, 231, 183, 0.42)",
+          "ink": "#6EE7B7",
+          "stroke": "#34D399",
+          "fill": "rgba(52, 211, 153, 0.20)"
+        }
+      }
+    },
+    {
+      "id": "ubugawa",
+      "name": "Ubugawa High",
+      "prefecture": "Kanagawa",
+      "motto": "Serve & Block",
+      "colors": {
+        "light": {
+          "bg": "#EAF1FC",
+          "border": "#B5CCF5",
+          "ink": "#2452B0",
+          "stroke": "#3267D6",
+          "fill": "rgba(50, 103, 214, 0.15)"
+        },
+        "dark": {
+          "bg": "rgba(96, 165, 250, 0.17)",
+          "border": "rgba(96, 165, 250, 0.44)",
+          "ink": "#93C5FD",
+          "stroke": "#60A5FA",
+          "fill": "rgba(96, 165, 250, 0.20)"
+        }
+      }
+    },
+    {
+      "id": "ohgiminami",
+      "name": "Ohgiminami High",
+      "prefecture": "Miyagi",
+      "motto": "Fight to the Last Ball",
+      "colors": {
+        "light": {
+          "bg": "#EBF6FC",
+          "border": "#B4DDF5",
+          "ink": "#14689E",
+          "stroke": "#1E82C4",
+          "fill": "rgba(30, 130, 196, 0.15)"
+        },
+        "dark": {
+          "bg": "rgba(56, 189, 248, 0.17)",
+          "border": "rgba(56, 189, 248, 0.44)",
+          "ink": "#7DD3FC",
+          "stroke": "#38BDF8",
+          "fill": "rgba(56, 189, 248, 0.20)"
+        }
+      }
+    },
+    {
+      "id": "tokonami",
+      "name": "Tokonami High",
+      "prefecture": "Miyagi",
+      "motto": "Never Quit",
+      "colors": {
+        "light": {
+          "bg": "#EFF3F7",
+          "border": "#C4D2E0",
+          "ink": "#3F5670",
+          "stroke": "#527091",
+          "fill": "rgba(82, 112, 145, 0.15)"
+        },
+        "dark": {
+          "bg": "rgba(148, 163, 184, 0.18)",
+          "border": "rgba(148, 163, 184, 0.42)",
+          "ink": "#CBD5E1",
+          "stroke": "#94A3B8",
+          "fill": "rgba(148, 163, 184, 0.20)"
+        }
+      }
+    }
+  ],
+  "players": [
+    {
+      "id": "hq-daichi",
+      "schoolId": "karasuno",
+      "name": "Daichi Sawamura",
+      "jersey": 1,
+      "position": "OPP",
+      "year": "3rd Year",
+      "height": "176.8 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Captain and defensive anchor whose steady serve-receive frees the wings.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 9,
+        "speed": 8,
+        "agility": 8,
+        "gameSense": 9
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 10,
+        "dig": 9,
+        "setting": 7,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-sugawara",
+      "schoolId": "karasuno",
+      "name": "Koshi Sugawara",
+      "jersey": 2,
+      "position": "S",
+      "year": "3rd Year",
+      "height": "174.3 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Composed vice-captain who slows the tempo and orchestrates combo plays.",
+      "physical": {
+        "power": 5,
+        "jumping": 5,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 9
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 8,
+        "setting": 9,
+        "spike": 5,
+        "block": 6
+      }
+    },
+    {
+      "id": "hq-asahi",
+      "schoolId": "karasuno",
+      "name": "Asahi Azumane",
+      "jersey": 3,
+      "position": "OH",
+      "year": "3rd Year",
+      "height": "184.7 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Powerhouse ace capable of blasting through triple blocks and firing jump serves.",
+      "physical": {
+        "power": 10,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 6,
+        "agility": 6,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 9,
+        "reception": 7,
+        "dig": 7,
+        "setting": 5,
+        "spike": 10,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-nishinoya",
+      "schoolId": "karasuno",
+      "name": "Yu Nishinoya",
+      "jersey": 4,
+      "position": "L",
+      "year": "2nd Year",
+      "height": "159.3 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Guardian Deity with fearless reflexes, rolling saves, and libero jump tosses.",
+      "physical": {
+        "power": 4,
+        "jumping": 7,
+        "stamina": 10,
+        "speed": 10,
+        "agility": 10,
+        "gameSense": 9
+      },
+      "technique": {
+        "serve": 5,
+        "reception": 10,
+        "dig": 10,
+        "setting": 8,
+        "spike": 4,
+        "block": 2
+      }
+    },
+    {
+      "id": "hq-tanaka",
+      "schoolId": "karasuno",
+      "name": "Ryunosuke Tanaka",
+      "jersey": 5,
+      "position": "OH",
+      "year": "2nd Year",
+      "height": "177.2 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Fearless second-year wing famous for sharp cross-court cuts and line shots.",
+      "physical": {
+        "power": 8,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 6
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 7,
+        "setting": 5,
+        "spike": 9,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-ennoshita",
+      "schoolId": "karasuno",
+      "name": "Chikara Ennoshita",
+      "jersey": 6,
+      "position": "OH",
+      "year": "2nd Year",
+      "height": "175.4 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Steady all-rounder who stabilizes serve-receive under high-stakes pressure.",
+      "physical": {
+        "power": 6,
+        "jumping": 6,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 8,
+        "dig": 7,
+        "setting": 6,
+        "spike": 7,
+        "block": 6
+      }
+    },
+    {
+      "id": "hq-kinoshita",
+      "schoolId": "karasuno",
+      "name": "Hisashi Kinoshita",
+      "jersey": 7,
+      "position": "OH",
+      "year": "2nd Year",
+      "height": "174.7 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Pinch-serve specialist trained in disciplined jump float placement.",
+      "physical": {
+        "power": 6,
+        "jumping": 6,
+        "stamina": 7,
+        "speed": 6,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 7,
+        "dig": 7,
+        "setting": 5,
+        "spike": 6,
+        "block": 6
+      }
+    },
+    {
+      "id": "hq-narita",
+      "schoolId": "karasuno",
+      "name": "Kazuhito Narita",
+      "jersey": 8,
+      "position": "MB",
+      "year": "2nd Year",
+      "height": "180.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Reliable backup middle blocker who blends cleanly into quick attacks.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 7,
+        "speed": 6,
+        "agility": 6,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 5,
+        "dig": 6,
+        "setting": 4,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-kageyama",
+      "schoolId": "karasuno",
+      "name": "Tobio Kageyama",
+      "jersey": 9,
+      "position": "S",
+      "year": "1st Year",
+      "height": "180.6 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Prodigy setter pairing pinpoint quick tempo with lethal jump serves and blocking.",
+      "physical": {
+        "power": 8,
+        "jumping": 8,
+        "stamina": 9,
+        "speed": 8,
+        "agility": 8,
+        "gameSense": 10
+      },
+      "technique": {
+        "serve": 10,
+        "reception": 7,
+        "dig": 8,
+        "setting": 10,
+        "spike": 8,
+        "block": 9
+      }
+    },
+    {
+      "id": "hq-hinata",
+      "schoolId": "karasuno",
+      "name": "Shoyo Hinata",
+      "jersey": 10,
+      "position": "MB",
+      "year": "1st Year",
+      "height": "162.8 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Explosive decoy speed, aerial hangtime, and rapid Nationals floor-defense growth.",
+      "physical": {
+        "power": 6,
+        "jumping": 10,
+        "stamina": 10,
+        "speed": 10,
+        "agility": 10,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 7,
+        "dig": 8,
+        "setting": 6,
+        "spike": 9,
+        "block": 6
+      }
+    },
+    {
+      "id": "hq-tsukishima",
+      "schoolId": "karasuno",
+      "name": "Kei Tsukishima",
+      "jersey": 11,
+      "position": "MB",
+      "year": "1st Year",
+      "height": "188.3 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Calculated read-blocker who funnels hitters and anchors the middle net.",
+      "physical": {
+        "power": 6,
+        "jumping": 8,
+        "stamina": 7,
+        "speed": 6,
+        "agility": 7,
+        "gameSense": 10
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 5,
+        "dig": 7,
+        "setting": 6,
+        "spike": 8,
+        "block": 10
+      }
+    },
+    {
+      "id": "hq-yamaguchi",
+      "schoolId": "karasuno",
+      "name": "Tadashi Yamaguchi",
+      "jersey": 12,
+      "position": "MB",
+      "year": "1st Year",
+      "height": "179.5 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Clutch jump-float pinch server built for long momentum-swinging runs.",
+      "physical": {
+        "power": 5,
+        "jumping": 6,
+        "stamina": 7,
+        "speed": 6,
+        "agility": 6,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 9,
+        "reception": 6,
+        "dig": 6,
+        "setting": 5,
+        "spike": 6,
+        "block": 6
+      }
+    },
+    {
+      "id": "hq-kuroo",
+      "schoolId": "nekoma",
+      "name": "Tetsuro Kuroo",
+      "jersey": 1,
+      "position": "MB",
+      "year": "3rd Year",
+      "height": "187.7 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Two-way middle captain combining elite read-blocking with smooth floor defense.",
+      "physical": {
+        "power": 8,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 10
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 8,
+        "dig": 8,
+        "setting": 6,
+        "spike": 8,
+        "block": 10
+      }
+    },
+    {
+      "id": "hq-kai",
+      "schoolId": "nekoma",
+      "name": "Nobuyuki Kai",
+      "jersey": 2,
+      "position": "OPP",
+      "year": "3rd Year",
+      "height": "176.5 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Quiet vice-captain whose calm passing and cover touches never crack.",
+      "physical": {
+        "power": 6,
+        "jumping": 6,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 9
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 9,
+        "dig": 9,
+        "setting": 7,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-yaku",
+      "schoolId": "nekoma",
+      "name": "Morisuke Yaku",
+      "jersey": 3,
+      "position": "L",
+      "year": "3rd Year",
+      "height": "165.2 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Elite libero whose positioning turns cannon spikes into effortless passes.",
+      "physical": {
+        "power": 4,
+        "jumping": 7,
+        "stamina": 9,
+        "speed": 9,
+        "agility": 10,
+        "gameSense": 10
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 10,
+        "dig": 10,
+        "setting": 8,
+        "spike": 4,
+        "block": 2
+      }
+    },
+    {
+      "id": "hq-yamamoto",
+      "schoolId": "nekoma",
+      "name": "Taketora Yamamoto",
+      "jersey": 4,
+      "position": "OH",
+      "year": "2nd Year",
+      "height": "176.7 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Fiery ace who swings aggressively while matching Nekoma’s defensive standards.",
+      "physical": {
+        "power": 8,
+        "jumping": 7,
+        "stamina": 9,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 8,
+        "dig": 8,
+        "setting": 5,
+        "spike": 8,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-kenma",
+      "schoolId": "nekoma",
+      "name": "Kenma Kozume",
+      "jersey": 5,
+      "position": "S",
+      "year": "2nd Year",
+      "height": "169.2 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Tactical mastermind who dissects opposing offenses and sets deceptive traps.",
+      "physical": {
+        "power": 4,
+        "jumping": 5,
+        "stamina": 6,
+        "speed": 6,
+        "agility": 8,
+        "gameSense": 10
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 8,
+        "dig": 8,
+        "setting": 10,
+        "spike": 5,
+        "block": 6
+      }
+    },
+    {
+      "id": "hq-fukunaga",
+      "schoolId": "nekoma",
+      "name": "Shohei Fukunaga",
+      "jersey": 6,
+      "position": "OH",
+      "year": "2nd Year",
+      "height": "178.3 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Unflappable wing spiker with uncanny angle control and soft-touch saves.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 8,
+        "dig": 9,
+        "setting": 6,
+        "spike": 8,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-inuoka",
+      "schoolId": "nekoma",
+      "name": "So Inuoka",
+      "jersey": 7,
+      "position": "OPP",
+      "year": "1st Year",
+      "height": "185.3 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Rapid-transition middle turned opposite built to chase down quick decoys.",
+      "physical": {
+        "power": 7,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 9,
+        "agility": 8,
+        "gameSense": 6
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 7,
+        "dig": 7,
+        "setting": 5,
+        "spike": 7,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-teshiro",
+      "schoolId": "nekoma",
+      "name": "Tamahiko Teshiro",
+      "jersey": 8,
+      "position": "S",
+      "year": "1st Year",
+      "height": "172.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Composed backup setter and pinch server keeping rallies alive.",
+      "physical": {
+        "power": 5,
+        "jumping": 6,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 7,
+        "setting": 8,
+        "spike": 5,
+        "block": 6
+      }
+    },
+    {
+      "id": "hq-lev",
+      "schoolId": "nekoma",
+      "name": "Lev Haiba",
+      "jersey": 11,
+      "position": "MB",
+      "year": "1st Year",
+      "height": "194.3 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Towering whip-armed middle blocker learning disciplined read timing.",
+      "physical": {
+        "power": 8,
+        "jumping": 9,
+        "stamina": 7,
+        "speed": 8,
+        "agility": 7,
+        "gameSense": 6
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 5,
+        "dig": 6,
+        "setting": 4,
+        "spike": 8,
+        "block": 9
+      }
+    },
+    {
+      "id": "hq-shibayama",
+      "schoolId": "nekoma",
+      "name": "Yuki Shibayama",
+      "jersey": 12,
+      "position": "L",
+      "year": "1st Year",
+      "height": "162.5 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Gritty understudy libero stepping up into Nekoma’s back-row standard.",
+      "physical": {
+        "power": 4,
+        "jumping": 6,
+        "stamina": 8,
+        "speed": 8,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 5,
+        "reception": 8,
+        "dig": 8,
+        "setting": 7,
+        "spike": 3,
+        "block": 2
+      }
+    },
+    {
+      "id": "hq-oikawa",
+      "schoolId": "aobajohsai",
+      "name": "Toru Oikawa",
+      "jersey": 1,
+      "position": "S",
+      "year": "3rd Year",
+      "height": "184.3 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Playmaker who draws 100% out of every hitter and drops thunderous serves.",
+      "physical": {
+        "power": 8,
+        "jumping": 8,
+        "stamina": 9,
+        "speed": 8,
+        "agility": 8,
+        "gameSense": 10
+      },
+      "technique": {
+        "serve": 10,
+        "reception": 7,
+        "dig": 8,
+        "setting": 10,
+        "spike": 8,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-matsukawa",
+      "schoolId": "aobajohsai",
+      "name": "Issei Matsukawa",
+      "jersey": 2,
+      "position": "MB",
+      "year": "3rd Year",
+      "height": "187.9 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Disciplined funnel-blocker who shuts down cross-court lanes for his libero.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 6,
+        "dig": 7,
+        "setting": 5,
+        "spike": 7,
+        "block": 9
+      }
+    },
+    {
+      "id": "hq-hanamaki",
+      "schoolId": "aobajohsai",
+      "name": "Takahiro Hanamaki",
+      "jersey": 3,
+      "position": "OH",
+      "year": "3rd Year",
+      "height": "184.7 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Versatile utility wing comfortable emergency-setting and passing tough serves.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 8,
+        "dig": 8,
+        "setting": 8,
+        "spike": 8,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-iwaizumi",
+      "schoolId": "aobajohsai",
+      "name": "Hajime Iwaizumi",
+      "jersey": 4,
+      "position": "OH",
+      "year": "3rd Year",
+      "height": "179.3 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Explosive ace whose heavy swings and clutch digs anchor Aoba Johsai.",
+      "physical": {
+        "power": 9,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 8,
+        "dig": 9,
+        "setting": 6,
+        "spike": 9,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-yahaba",
+      "schoolId": "aobajohsai",
+      "name": "Shigeru Yahaba",
+      "jersey": 6,
+      "position": "S",
+      "year": "2nd Year",
+      "height": "181.9 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Aggressive backup setter and pinch server stepping into Oikawa’s shoes.",
+      "physical": {
+        "power": 6,
+        "jumping": 7,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 6,
+        "dig": 7,
+        "setting": 8,
+        "spike": 6,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-watari",
+      "schoolId": "aobajohsai",
+      "name": "Shinji Watari",
+      "jersey": 7,
+      "position": "L",
+      "year": "2nd Year",
+      "height": "171.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Former setter turned libero known for athletic back-row jump sets.",
+      "physical": {
+        "power": 5,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 8,
+        "agility": 9,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 5,
+        "reception": 8,
+        "dig": 9,
+        "setting": 9,
+        "spike": 4,
+        "block": 2
+      }
+    },
+    {
+      "id": "hq-kindaichi",
+      "schoolId": "aobajohsai",
+      "name": "Yutaro Kindaichi",
+      "jersey": 12,
+      "position": "MB",
+      "year": "1st Year",
+      "height": "189.2 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "High-reaching middle who punishes seams off Oikawa’s high C-quicks.",
+      "physical": {
+        "power": 8,
+        "jumping": 8,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 6,
+        "gameSense": 6
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 5,
+        "dig": 6,
+        "setting": 4,
+        "spike": 8,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-kunimi",
+      "schoolId": "aobajohsai",
+      "name": "Akira Kunimi",
+      "jersey": 13,
+      "position": "OPP",
+      "year": "1st Year",
+      "height": "182.8 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Energy-conserving tactician who turns fresh Set 3 legs into late-match points.",
+      "physical": {
+        "power": 6,
+        "jumping": 6,
+        "stamina": 6,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 9
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 8,
+        "setting": 7,
+        "spike": 8,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-kyotani",
+      "schoolId": "aobajohsai",
+      "name": "Kentaro Kyotani",
+      "jersey": 16,
+      "position": "OPP",
+      "year": "2nd Year",
+      "height": "178.8 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Wild \"Mad Dog\" opposite firing ferocious inner-cross angles and jump serves.",
+      "physical": {
+        "power": 10,
+        "jumping": 9,
+        "stamina": 8,
+        "speed": 8,
+        "agility": 8,
+        "gameSense": 6
+      },
+      "technique": {
+        "serve": 9,
+        "reception": 6,
+        "dig": 7,
+        "setting": 5,
+        "spike": 9,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-ushijima",
+      "schoolId": "shiratorizawa",
+      "name": "Wakatoshi Ushijima",
+      "jersey": 1,
+      "position": "OPP",
+      "year": "3rd Year",
+      "height": "189.5 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Top-3 national left-handed cannon whose spin overpowers blocks and platforms.",
+      "physical": {
+        "power": 10,
+        "jumping": 9,
+        "stamina": 10,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 10,
+        "reception": 7,
+        "dig": 8,
+        "setting": 6,
+        "spike": 10,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-soekawa",
+      "schoolId": "shiratorizawa",
+      "name": "Jin Soekawa",
+      "jersey": 2,
+      "position": "S",
+      "year": "3rd Year",
+      "height": "181.5 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Steady vice-captain setter offering tactical composure off the bench.",
+      "physical": {
+        "power": 6,
+        "jumping": 6,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 7,
+        "setting": 8,
+        "spike": 6,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-semi",
+      "schoolId": "shiratorizawa",
+      "name": "Eita Semi",
+      "jersey": 3,
+      "position": "S",
+      "year": "3rd Year",
+      "height": "179.5 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Powerful jump-serving setter who forces opponents out of system immediately.",
+      "physical": {
+        "power": 8,
+        "jumping": 7,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 9,
+        "reception": 6,
+        "dig": 7,
+        "setting": 8,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-ohira",
+      "schoolId": "shiratorizawa",
+      "name": "Reon Ohira",
+      "jersey": 4,
+      "position": "OH",
+      "year": "3rd Year",
+      "height": "182.7 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Balanced power wing providing heavy spikes alongside veteran serve-receive.",
+      "physical": {
+        "power": 9,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 9,
+        "dig": 8,
+        "setting": 6,
+        "spike": 9,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-tendo",
+      "schoolId": "shiratorizawa",
+      "name": "Satori Tendo",
+      "jersey": 5,
+      "position": "MB",
+      "year": "3rd Year",
+      "height": "187.7 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Unorthodox Guess Monster whose instincts and reach produce solo stuff blocks.",
+      "physical": {
+        "power": 7,
+        "jumping": 8,
+        "stamina": 7,
+        "speed": 8,
+        "agility": 9,
+        "gameSense": 9
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 5,
+        "dig": 6,
+        "setting": 5,
+        "spike": 8,
+        "block": 10
+      }
+    },
+    {
+      "id": "hq-yunohama",
+      "schoolId": "shiratorizawa",
+      "name": "Yamato Yunohama",
+      "jersey": 7,
+      "position": "OH",
+      "year": "3rd Year",
+      "height": "177.8 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Pinch server with sharp line placement under Washijo’s fundamentals.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 7,
+        "dig": 7,
+        "setting": 5,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-goshiki",
+      "schoolId": "shiratorizawa",
+      "name": "Tsutomu Goshiki",
+      "jersey": 8,
+      "position": "OH",
+      "year": "1st Year",
+      "height": "181.5 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Next-ace prodigy famous for razor-sharp line shots and relentless ambition.",
+      "physical": {
+        "power": 8,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 8,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 7,
+        "dig": 7,
+        "setting": 5,
+        "spike": 9,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-shirabu",
+      "schoolId": "shiratorizawa",
+      "name": "Kenjiro Shirabu",
+      "jersey": 10,
+      "position": "S",
+      "year": "2nd Year",
+      "height": "174.8 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Selfless conductor who delivers high, stable sets to maximize Ushijima.",
+      "physical": {
+        "power": 6,
+        "jumping": 6,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 7,
+        "setting": 9,
+        "spike": 6,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-kawanishi",
+      "schoolId": "shiratorizawa",
+      "name": "Taichi Kawanishi",
+      "jersey": 12,
+      "position": "MB",
+      "year": "2nd Year",
+      "height": "188.3 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Disciplined read-blocker who stabilizes the net opposite Tendo’s gambles.",
+      "physical": {
+        "power": 7,
+        "jumping": 8,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 5,
+        "dig": 6,
+        "setting": 5,
+        "spike": 7,
+        "block": 9
+      }
+    },
+    {
+      "id": "hq-yamagata",
+      "schoolId": "shiratorizawa",
+      "name": "Hayato Yamagata",
+      "jersey": 14,
+      "position": "L",
+      "year": "3rd Year",
+      "height": "174.3 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Athletic libero trusted to cover wide court seams against aggressive serves.",
+      "physical": {
+        "power": 5,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 9,
+        "agility": 9,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 5,
+        "reception": 9,
+        "dig": 9,
+        "setting": 7,
+        "spike": 4,
+        "block": 2
+      }
+    },
+    {
+      "id": "hq-washio",
+      "schoolId": "fukurodani",
+      "name": "Tatsuki Washio",
+      "jersey": 2,
+      "position": "MB",
+      "year": "3rd Year",
+      "height": "187.8 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Quiet powerhouse middle dropping heavy jump serves and airtight net defense.",
+      "physical": {
+        "power": 9,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 6,
+        "dig": 6,
+        "setting": 5,
+        "spike": 8,
+        "block": 9
+      }
+    },
+    {
+      "id": "hq-sarukui",
+      "schoolId": "fukurodani",
+      "name": "Yamato Sarukui",
+      "jersey": 3,
+      "position": "OH",
+      "year": "3rd Year",
+      "height": "181.5 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Dependable two-way outside hitter balancing Fukurodani’s serve-receive.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 8,
+        "dig": 8,
+        "setting": 6,
+        "spike": 8,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-bokuto",
+      "schoolId": "fukurodani",
+      "name": "Kotaro Bokuto",
+      "jersey": 4,
+      "position": "OH",
+      "year": "3rd Year",
+      "height": "185.3 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Top-5 ace with unstoppable inner crosses, razor line shots, and electric hype.",
+      "physical": {
+        "power": 10,
+        "jumping": 9,
+        "stamina": 9,
+        "speed": 8,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 9,
+        "reception": 8,
+        "dig": 8,
+        "setting": 6,
+        "spike": 10,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-akaashi",
+      "schoolId": "fukurodani",
+      "name": "Keiji Akaashi",
+      "jersey": 5,
+      "position": "S",
+      "year": "2nd Year",
+      "height": "182.3 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Ice-calm vice-captain who reads the match flow and manages Bokuto’s rhythm.",
+      "physical": {
+        "power": 6,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 9
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 7,
+        "dig": 8,
+        "setting": 9,
+        "spike": 7,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-konoha",
+      "schoolId": "fukurodani",
+      "name": "Akinori Konoha",
+      "jersey": 7,
+      "position": "OPP",
+      "year": "3rd Year",
+      "height": "178.8 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Mr. Dexterity—fluent in emergency setting, passing, and smart tooling shots.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 8,
+        "agility": 8,
+        "gameSense": 9
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 8,
+        "dig": 8,
+        "setting": 8,
+        "spike": 8,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-komi",
+      "schoolId": "fukurodani",
+      "name": "Haruki Komi",
+      "jersey": 11,
+      "position": "L",
+      "year": "3rd Year",
+      "height": "170.0 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Vocal, springy libero who keeps Fukurodani relaxed in long rallies.",
+      "physical": {
+        "power": 5,
+        "jumping": 7,
+        "stamina": 9,
+        "speed": 9,
+        "agility": 9,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 5,
+        "reception": 9,
+        "dig": 9,
+        "setting": 7,
+        "spike": 4,
+        "block": 2
+      }
+    },
+    {
+      "id": "hq-onaga",
+      "schoolId": "fukurodani",
+      "name": "Wataru Onaga",
+      "jersey": 12,
+      "position": "MB",
+      "year": "1st Year",
+      "height": "191.3 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Tall first-year middle anchoring block height alongside Washio.",
+      "physical": {
+        "power": 7,
+        "jumping": 8,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 6,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 5,
+        "dig": 6,
+        "setting": 4,
+        "spike": 7,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-kita",
+      "schoolId": "inarizaki",
+      "name": "Shinsuke Kita",
+      "jersey": 1,
+      "position": "OH",
+      "year": "3rd Year",
+      "height": "175.2 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Captain of consistency whose mechanical precision calms the entire court.",
+      "physical": {
+        "power": 5,
+        "jumping": 6,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 9
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 10,
+        "dig": 9,
+        "setting": 7,
+        "spike": 6,
+        "block": 6
+      }
+    },
+    {
+      "id": "hq-omimi",
+      "schoolId": "inarizaki",
+      "name": "Ren Omimi",
+      "jersey": 2,
+      "position": "MB",
+      "year": "3rd Year",
+      "height": "191.5 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Disciplined tall middle blocker anchoring Inarizaki’s front-row wall.",
+      "physical": {
+        "power": 8,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 5,
+        "dig": 6,
+        "setting": 4,
+        "spike": 8,
+        "block": 9
+      }
+    },
+    {
+      "id": "hq-aran",
+      "schoolId": "inarizaki",
+      "name": "Aran Ojiro",
+      "jersey": 4,
+      "position": "OH",
+      "year": "3rd Year",
+      "height": "184.7 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Top-5 national ace with soaring reach that clears double blocks cleanly.",
+      "physical": {
+        "power": 10,
+        "jumping": 9,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 9,
+        "reception": 8,
+        "dig": 7,
+        "setting": 6,
+        "spike": 10,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-ginjima",
+      "schoolId": "inarizaki",
+      "name": "Hitoshi Ginjima",
+      "jersey": 5,
+      "position": "OH",
+      "year": "2nd Year",
+      "height": "180.3 cm",
+      "statSource": "Position Estimated",
+      "tagline": "High-motor wing hitter thriving on fast out-of-system transition swings.",
+      "physical": {
+        "power": 8,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 8,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 8,
+        "dig": 8,
+        "setting": 5,
+        "spike": 8,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-atsumu",
+      "schoolId": "inarizaki",
+      "name": "Atsumu Miya",
+      "jersey": 7,
+      "position": "S",
+      "year": "2nd Year",
+      "height": "183.6 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "No. 1 high school setter wielding dual jump/float serves and fearless tempo.",
+      "physical": {
+        "power": 8,
+        "jumping": 8,
+        "stamina": 9,
+        "speed": 8,
+        "agility": 9,
+        "gameSense": 10
+      },
+      "technique": {
+        "serve": 10,
+        "reception": 8,
+        "dig": 8,
+        "setting": 10,
+        "spike": 8,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-riseki",
+      "schoolId": "inarizaki",
+      "name": "Heisuke Riseki",
+      "jersey": 9,
+      "position": "OH",
+      "year": "1st Year",
+      "height": "185.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Promising first-year pinch server learning poise on the Nationals stage.",
+      "physical": {
+        "power": 7,
+        "jumping": 8,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 6,
+        "dig": 6,
+        "setting": 5,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-suna",
+      "schoolId": "inarizaki",
+      "name": "Rintaro Suna",
+      "jersey": 10,
+      "position": "MB",
+      "year": "2nd Year",
+      "height": "185.7 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Core-twisting middle who bends mid-air around blockers to hit wide seams.",
+      "physical": {
+        "power": 7,
+        "jumping": 8,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 9,
+        "gameSense": 9
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 6,
+        "dig": 7,
+        "setting": 5,
+        "spike": 9,
+        "block": 9
+      }
+    },
+    {
+      "id": "hq-osamu",
+      "schoolId": "inarizaki",
+      "name": "Osamu Miya",
+      "jersey": 11,
+      "position": "OPP",
+      "year": "2nd Year",
+      "height": "183.8 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Twin opposite matching Atsumu’s quick sets and pulling off minus-tempo tosses.",
+      "physical": {
+        "power": 8,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 8,
+        "agility": 8,
+        "gameSense": 9
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 8,
+        "dig": 8,
+        "setting": 9,
+        "spike": 9,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-akagi",
+      "schoolId": "inarizaki",
+      "name": "Michinari Akagi",
+      "jersey": 15,
+      "position": "L",
+      "year": "3rd Year",
+      "height": "174.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Acrobatic libero who pulls off mid-air kick saves and keeps chaotic plays alive.",
+      "physical": {
+        "power": 5,
+        "jumping": 7,
+        "stamina": 9,
+        "speed": 9,
+        "agility": 10,
+        "gameSense": 9
+      },
+      "technique": {
+        "serve": 5,
+        "reception": 9,
+        "dig": 10,
+        "setting": 8,
+        "spike": 4,
+        "block": 2
+      }
+    },
+    {
+      "id": "hq-aone",
+      "schoolId": "datetech",
+      "name": "Takanobu Aone",
+      "jersey": 1,
+      "position": "MB",
+      "year": "2nd Year",
+      "height": "191.8 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Pillar of the Iron Wall with daunting block reach and newfound jump serves.",
+      "physical": {
+        "power": 10,
+        "jumping": 9,
+        "stamina": 8,
+        "speed": 8,
+        "agility": 7,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 5,
+        "dig": 6,
+        "setting": 4,
+        "spike": 8,
+        "block": 10
+      }
+    },
+    {
+      "id": "hq-futakuchi",
+      "schoolId": "datetech",
+      "name": "Kenji Futakuchi",
+      "jersey": 2,
+      "position": "OH",
+      "year": "2nd Year",
+      "height": "184.2 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Spring High captain combining sharp read-blocking with heavy outside swings.",
+      "physical": {
+        "power": 8,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 7,
+        "dig": 7,
+        "setting": 6,
+        "spike": 8,
+        "block": 9
+      }
+    },
+    {
+      "id": "hq-obara",
+      "schoolId": "datetech",
+      "name": "Yutaka Obara",
+      "jersey": 3,
+      "position": "OH",
+      "year": "2nd Year",
+      "height": "186.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Steady blocking wing reinforcing Date Tech’s three-man front wall.",
+      "physical": {
+        "power": 7,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 7,
+        "setting": 5,
+        "spike": 7,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-koganegawa",
+      "schoolId": "datetech",
+      "name": "Kanji Koganegawa",
+      "jersey": 7,
+      "position": "S",
+      "year": "1st Year",
+      "height": "191.5 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Giant first-year setter adding huge block height and raw rapid growth.",
+      "physical": {
+        "power": 8,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 6,
+        "gameSense": 6
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 5,
+        "dig": 6,
+        "setting": 7,
+        "spike": 7,
+        "block": 9
+      }
+    },
+    {
+      "id": "hq-onagawa",
+      "schoolId": "datetech",
+      "name": "Taro Onagawa",
+      "jersey": 11,
+      "position": "OPP",
+      "year": "2nd Year",
+      "height": "175.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Agile opposite supporting Date Tech’s block coverage and back-row defense.",
+      "physical": {
+        "power": 6,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 8,
+        "agility": 8,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 8,
+        "setting": 6,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-fukiage",
+      "schoolId": "datetech",
+      "name": "Jingo Fukiage",
+      "jersey": 12,
+      "position": "MB",
+      "year": "1st Year",
+      "height": "186.3 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Tall first-year middle learning Date Tech’s synchronized bunch-read system.",
+      "physical": {
+        "power": 7,
+        "jumping": 8,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 6,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 5,
+        "dig": 6,
+        "setting": 4,
+        "spike": 7,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-sakunami",
+      "schoolId": "datetech",
+      "name": "Kosuke Sakunami",
+      "jersey": 13,
+      "position": "L",
+      "year": "1st Year",
+      "height": "164.1 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Nimble young libero trusting the Iron Wall to funnel attacks straight to him.",
+      "physical": {
+        "power": 4,
+        "jumping": 6,
+        "stamina": 8,
+        "speed": 9,
+        "agility": 9,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 5,
+        "reception": 8,
+        "dig": 9,
+        "setting": 7,
+        "spike": 3,
+        "block": 2
+      }
+    },
+    {
+      "id": "hq-moniwa",
+      "schoolId": "datetech",
+      "name": "Kaname Moniwa",
+      "jersey": 2,
+      "position": "S",
+      "year": "3rd Year",
+      "height": "176.3 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Interhigh captain whose calm leadership bound Date Tech’s third-year core.",
+      "physical": {
+        "power": 6,
+        "jumping": 6,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 8,
+        "setting": 8,
+        "spike": 6,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-kamasaki",
+      "schoolId": "datetech",
+      "name": "Yasushi Kamasaki",
+      "jersey": 1,
+      "position": "MB",
+      "year": "3rd Year",
+      "height": "186.8 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Fierce Interhigh middle anchor and jump-serving veteran.",
+      "physical": {
+        "power": 9,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 5,
+        "dig": 6,
+        "setting": 4,
+        "spike": 8,
+        "block": 9
+      }
+    },
+    {
+      "id": "hq-suwa",
+      "schoolId": "kamomedai",
+      "name": "Aikichi Suwa",
+      "jersey": 1,
+      "position": "S",
+      "year": "3rd Year",
+      "height": "177.8 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Cool-headed captain setter executing Kamomedai’s disciplined bunch-read system.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 9
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 7,
+        "dig": 8,
+        "setting": 9,
+        "spike": 7,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-nozawa",
+      "schoolId": "kamomedai",
+      "name": "Izuru Nozawa",
+      "jersey": 4,
+      "position": "OH",
+      "year": "3rd Year",
+      "height": "181.8 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Steady two-way wing spiker holding seams and delivering crisp passes.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 9,
+        "dig": 8,
+        "setting": 6,
+        "spike": 8,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-hoshiumi",
+      "schoolId": "kamomedai",
+      "name": "Korai Hoshiumi",
+      "jersey": 5,
+      "position": "OH",
+      "year": "2nd Year",
+      "height": "169.2 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Modern Little Giant—elite vertical leap, block wipes, jump setting, and serves.",
+      "physical": {
+        "power": 8,
+        "jumping": 10,
+        "stamina": 9,
+        "speed": 9,
+        "agility": 9,
+        "gameSense": 9
+      },
+      "technique": {
+        "serve": 9,
+        "reception": 9,
+        "dig": 9,
+        "setting": 8,
+        "spike": 10,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-bessho",
+      "schoolId": "kamomedai",
+      "name": "Kazuyoshi Bessho",
+      "jersey": 8,
+      "position": "MB",
+      "year": "1st Year",
+      "height": "186.7 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Sharp-reading first-year middle executing Kamomedai’s synchronized blocks.",
+      "physical": {
+        "power": 7,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 5,
+        "dig": 6,
+        "setting": 5,
+        "spike": 7,
+        "block": 9
+      }
+    },
+    {
+      "id": "hq-hakuba",
+      "schoolId": "kamomedai",
+      "name": "Gao Hakuba",
+      "jersey": 10,
+      "position": "OPP",
+      "year": "1st Year",
+      "height": "203.0 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Two-meter-plus opposite towering over pin blockers at the net.",
+      "physical": {
+        "power": 9,
+        "jumping": 8,
+        "stamina": 7,
+        "speed": 6,
+        "agility": 6,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 5,
+        "dig": 6,
+        "setting": 4,
+        "spike": 9,
+        "block": 9
+      }
+    },
+    {
+      "id": "hq-kanbayashi",
+      "schoolId": "kamomedai",
+      "name": "Keiichiro Kanbayashi",
+      "jersey": 13,
+      "position": "L",
+      "year": "3rd Year",
+      "height": "173.8 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Composed Nationals libero reading around Kamomedai’s impenetrable wall.",
+      "physical": {
+        "power": 5,
+        "jumping": 7,
+        "stamina": 9,
+        "speed": 9,
+        "agility": 9,
+        "gameSense": 9
+      },
+      "technique": {
+        "serve": 5,
+        "reception": 9,
+        "dig": 9,
+        "setting": 7,
+        "spike": 4,
+        "block": 2
+      }
+    },
+    {
+      "id": "hq-hirugami",
+      "schoolId": "kamomedai",
+      "name": "Sachiro Hirugami",
+      "jersey": 15,
+      "position": "MB",
+      "year": "2nd Year",
+      "height": "190.4 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Immovable blocker famous for patient late-read timing and zero wasted jumps.",
+      "physical": {
+        "power": 8,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 10
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 6,
+        "dig": 7,
+        "setting": 5,
+        "spike": 8,
+        "block": 10
+      }
+    },
+    {
+      "id": "hq-iizuna",
+      "schoolId": "itachiyama",
+      "name": "Tsukasa Iizuna",
+      "jersey": 1,
+      "position": "S",
+      "year": "3rd Year",
+      "height": "181.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "National-champion captain and junior-high best setter orchestrating Tokyo’s #1.",
+      "physical": {
+        "power": 7,
+        "jumping": 8,
+        "stamina": 9,
+        "speed": 8,
+        "agility": 9,
+        "gameSense": 10
+      },
+      "technique": {
+        "serve": 9,
+        "reception": 8,
+        "dig": 8,
+        "setting": 10,
+        "spike": 7,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-sakusa",
+      "schoolId": "itachiyama",
+      "name": "Kiyoomi Sakusa",
+      "jersey": 10,
+      "position": "OH",
+      "year": "2nd Year",
+      "height": "189.0 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Top-3 ace using hyper-flexible wrists for wicked spin, line shots, and serve-receive.",
+      "physical": {
+        "power": 8,
+        "jumping": 9,
+        "stamina": 8,
+        "speed": 8,
+        "agility": 9,
+        "gameSense": 9
+      },
+      "technique": {
+        "serve": 9,
+        "reception": 10,
+        "dig": 9,
+        "setting": 7,
+        "spike": 10,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-komori",
+      "schoolId": "itachiyama",
+      "name": "Motoya Komori",
+      "jersey": 13,
+      "position": "L",
+      "year": "2nd Year",
+      "height": "180.0 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "No. 1 high school libero blending tall range with elite emergency setting.",
+      "physical": {
+        "power": 5,
+        "jumping": 8,
+        "stamina": 9,
+        "speed": 9,
+        "agility": 10,
+        "gameSense": 10
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 10,
+        "dig": 10,
+        "setting": 9,
+        "spike": 5,
+        "block": 3
+      }
+    },
+    {
+      "id": "hq-kiryu",
+      "schoolId": "mujinazaka",
+      "name": "Wakatsu Kiryu",
+      "jersey": 1,
+      "position": "OH",
+      "year": "3rd Year",
+      "height": "188.3 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Top-3 ace who crushes imperfect out-of-system sets from any position.",
+      "physical": {
+        "power": 10,
+        "jumping": 9,
+        "stamina": 9,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 9,
+        "reception": 8,
+        "dig": 8,
+        "setting": 6,
+        "spike": 10,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-mami",
+      "schoolId": "mujinazaka",
+      "name": "Nozomu Mami",
+      "jersey": 2,
+      "position": "MB",
+      "year": "3rd Year",
+      "height": "190.4 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Formidable twin-tower middle shutting down quick attacks through the center.",
+      "physical": {
+        "power": 8,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 5,
+        "dig": 6,
+        "setting": 4,
+        "spike": 8,
+        "block": 9
+      }
+    },
+    {
+      "id": "hq-unnan",
+      "schoolId": "mujinazaka",
+      "name": "Keisuke Unnan",
+      "jersey": 4,
+      "position": "MB",
+      "year": "3rd Year",
+      "height": "190.3 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Partner twin-tower middle matching Mami’s height and synchronized seams.",
+      "physical": {
+        "power": 8,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 5,
+        "dig": 6,
+        "setting": 4,
+        "spike": 8,
+        "block": 9
+      }
+    },
+    {
+      "id": "hq-ezota",
+      "schoolId": "mujinazaka",
+      "name": "Naoharu Ezota",
+      "jersey": 7,
+      "position": "OPP",
+      "year": "2nd Year",
+      "height": "182.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Solid right-side attacker supporting Kiryu and blocking pin hitters.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 7,
+        "setting": 6,
+        "spike": 8,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-usuri",
+      "schoolId": "mujinazaka",
+      "name": "Michiru Usuri",
+      "jersey": 9,
+      "position": "S",
+      "year": "2nd Year",
+      "height": "182.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Observant tactical setter who targets opposing weaknesses with sly placement.",
+      "physical": {
+        "power": 6,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 9
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 7,
+        "dig": 7,
+        "setting": 9,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-hondo",
+      "schoolId": "mujinazaka",
+      "name": "Subaru Hondo",
+      "jersey": 10,
+      "position": "OH",
+      "year": "2nd Year",
+      "height": "179.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Reliable secondary wing hitter handling serve-receive and cover plays.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 8,
+        "dig": 8,
+        "setting": 6,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-bishin",
+      "schoolId": "mujinazaka",
+      "name": "Haruma Bishin",
+      "jersey": 13,
+      "position": "L",
+      "year": "2nd Year",
+      "height": "172.0 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Fearless libero patrolling the backcourt behind Mujinazaka’s twin towers.",
+      "physical": {
+        "power": 5,
+        "jumping": 7,
+        "stamina": 9,
+        "speed": 9,
+        "agility": 9,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 5,
+        "reception": 9,
+        "dig": 9,
+        "setting": 7,
+        "spike": 4,
+        "block": 2
+      }
+    },
+    {
+      "id": "hq-daisho",
+      "schoolId": "nohebi",
+      "name": "Suguru Daisho",
+      "jersey": 1,
+      "position": "OH",
+      "year": "3rd Year",
+      "height": "178.6 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Clever Tokyo captain specializing in smart block-outs, feints, and court IQ.",
+      "physical": {
+        "power": 6,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 9
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 8,
+        "dig": 8,
+        "setting": 7,
+        "spike": 8,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-takachiho",
+      "schoolId": "nohebi",
+      "name": "Yoshiya Takachiho",
+      "jersey": 2,
+      "position": "OPP",
+      "year": "3rd Year",
+      "height": "175.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Crafty opposite supporting Nohebi’s persistent defensive net coverage.",
+      "physical": {
+        "power": 6,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 8,
+        "setting": 6,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-numai",
+      "schoolId": "nohebi",
+      "name": "Kazuma Numai",
+      "jersey": 4,
+      "position": "OH",
+      "year": "3rd Year",
+      "height": "178.8 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Heavy-hitting ace and fierce jump server returning at full strength.",
+      "physical": {
+        "power": 8,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 9,
+        "reception": 7,
+        "dig": 7,
+        "setting": 5,
+        "spike": 8,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-hiroo",
+      "schoolId": "nohebi",
+      "name": "Koji Hiroo",
+      "jersey": 5,
+      "position": "MB",
+      "year": "3rd Year",
+      "height": "185.5 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Persistent middle blocker closing seams and annoying opposing setters.",
+      "physical": {
+        "power": 7,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 5,
+        "dig": 6,
+        "setting": 5,
+        "spike": 7,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-sakishima",
+      "schoolId": "nohebi",
+      "name": "Isumi Sakishima",
+      "jersey": 7,
+      "position": "S",
+      "year": "3rd Year",
+      "height": "174.3 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Calm setter orchestrating sly deceptive dumps and smart pin releases.",
+      "physical": {
+        "power": 6,
+        "jumping": 6,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 7,
+        "setting": 8,
+        "spike": 6,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-akama",
+      "schoolId": "nohebi",
+      "name": "So Akama",
+      "jersey": 8,
+      "position": "L",
+      "year": "2nd Year",
+      "height": "172.3 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Slippery libero extending long defensive rallies against Tokyo rivals.",
+      "physical": {
+        "power": 4,
+        "jumping": 7,
+        "stamina": 9,
+        "speed": 8,
+        "agility": 9,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 5,
+        "reception": 8,
+        "dig": 9,
+        "setting": 7,
+        "spike": 4,
+        "block": 2
+      }
+    },
+    {
+      "id": "hq-seguro",
+      "schoolId": "nohebi",
+      "name": "Akihiko Seguro",
+      "jersey": 10,
+      "position": "MB",
+      "year": "2nd Year",
+      "height": "186.7 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Tall middle blocker pairing with Hiroo to contest center quicks.",
+      "physical": {
+        "power": 7,
+        "jumping": 8,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 5,
+        "dig": 6,
+        "setting": 4,
+        "spike": 7,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-kuguri",
+      "schoolId": "nohebi",
+      "name": "Naoyasu Kuguri",
+      "jersey": 12,
+      "position": "OH",
+      "year": "1st Year",
+      "height": "180.6 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Deceptive rookie wing whose uniform swing hides sharp cut-back spikes.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 8,
+        "dig": 8,
+        "setting": 6,
+        "spike": 8,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-terushima",
+      "schoolId": "johzenji",
+      "name": "Yuji Terushima",
+      "jersey": 1,
+      "position": "OH",
+      "year": "2nd Year",
+      "height": "177.2 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Wild, acrobatic captain turning chaotic scrambled balls into surprise attacks.",
+      "physical": {
+        "power": 7,
+        "jumping": 8,
+        "stamina": 9,
+        "speed": 8,
+        "agility": 9,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 7,
+        "dig": 7,
+        "setting": 7,
+        "spike": 8,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-bobata",
+      "schoolId": "johzenji",
+      "name": "Kazuma Bobata",
+      "jersey": 2,
+      "position": "MB",
+      "year": "2nd Year",
+      "height": "185.9 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Athletic middle thriving on spontaneous synchronized attacks from anywhere.",
+      "physical": {
+        "power": 7,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 6
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 6,
+        "dig": 6,
+        "setting": 5,
+        "spike": 7,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-futamata",
+      "schoolId": "johzenji",
+      "name": "Takeharu Futamata",
+      "jersey": 3,
+      "position": "S",
+      "year": "2nd Year",
+      "height": "178.5 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Playful setter fearless about diving into improvised five-man attacks.",
+      "physical": {
+        "power": 6,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 8,
+        "agility": 8,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 8,
+        "setting": 8,
+        "spike": 6,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-higashiyama",
+      "schoolId": "johzenji",
+      "name": "Katsumichi Higashiyama",
+      "jersey": 4,
+      "position": "OH",
+      "year": "2nd Year",
+      "height": "175.5 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Energetic wing spiker comfortable swinging out of wild transition setups.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 8,
+        "agility": 8,
+        "gameSense": 6
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 7,
+        "setting": 6,
+        "spike": 7,
+        "block": 6
+      }
+    },
+    {
+      "id": "hq-numajiri",
+      "schoolId": "johzenji",
+      "name": "Rintaro Numajiri",
+      "jersey": 7,
+      "position": "OPP",
+      "year": "2nd Year",
+      "height": "176.8 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Freewheeling right-side attacker joining Johzenji’s back-row blitzes.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 6
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 6,
+        "dig": 7,
+        "setting": 6,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-izaka",
+      "schoolId": "johzenji",
+      "name": "Nobuyoshi Izaka",
+      "jersey": 9,
+      "position": "MB",
+      "year": "2nd Year",
+      "height": "186.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Long-limbed middle contributing chaotic energy at the net.",
+      "physical": {
+        "power": 7,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 6
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 5,
+        "dig": 6,
+        "setting": 4,
+        "spike": 7,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-tsuchiyu",
+      "schoolId": "johzenji",
+      "name": "Arata Tsuchiyu",
+      "jersey": 11,
+      "position": "L",
+      "year": "2nd Year",
+      "height": "168.5 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Scrappy libero keeping impossible ricochets alive during Johzenji scrambles.",
+      "physical": {
+        "power": 4,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 8,
+        "agility": 9,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 5,
+        "reception": 7,
+        "dig": 8,
+        "setting": 7,
+        "spike": 4,
+        "block": 2
+      }
+    },
+    {
+      "id": "hq-nakashima",
+      "schoolId": "wakunan",
+      "name": "Takeru Nakashima",
+      "jersey": 1,
+      "position": "OH",
+      "year": "3rd Year",
+      "height": "173.4 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Master of tooling the block—Miyagi’s closest heir to the original Little Giant.",
+      "physical": {
+        "power": 6,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 8,
+        "agility": 9,
+        "gameSense": 9
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 8,
+        "dig": 8,
+        "setting": 7,
+        "spike": 9,
+        "block": 6
+      }
+    },
+    {
+      "id": "hq-kawatabi",
+      "schoolId": "wakunan",
+      "name": "Shunki Kawatabi",
+      "jersey": 2,
+      "position": "OPP",
+      "year": "3rd Year",
+      "height": "174.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Springy right-side spiker backing up Nakashima’s high-tempo offense.",
+      "physical": {
+        "power": 7,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 8,
+        "agility": 8,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 8,
+        "setting": 6,
+        "spike": 8,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-shiroishi",
+      "schoolId": "wakunan",
+      "name": "Yuki Shiroishi",
+      "jersey": 4,
+      "position": "OH",
+      "year": "3rd Year",
+      "height": "177.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Steady passing wing anchored in Wakunan’s tenacious floor defense.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 8,
+        "dig": 8,
+        "setting": 6,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-hanayama",
+      "schoolId": "wakunan",
+      "name": "Kazumasa Hanayama",
+      "jersey": 5,
+      "position": "S",
+      "year": "3rd Year",
+      "height": "176.6 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Reliable setter keeping Wakunan’s balanced multi-hitter tempo crisp.",
+      "physical": {
+        "power": 6,
+        "jumping": 6,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 8,
+        "setting": 8,
+        "spike": 6,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-naruko",
+      "schoolId": "wakunan",
+      "name": "Teppei Naruko",
+      "jersey": 8,
+      "position": "MB",
+      "year": "3rd Year",
+      "height": "184.7 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Hardworking middle blocker holding down the center wall.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 5,
+        "dig": 6,
+        "setting": 4,
+        "spike": 7,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-matsushima",
+      "schoolId": "wakunan",
+      "name": "Toru Matsushima",
+      "jersey": 10,
+      "position": "MB",
+      "year": "1st Year",
+      "height": "186.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Tall first-year middle offering fresh vertical presence at the net.",
+      "physical": {
+        "power": 7,
+        "jumping": 8,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 6,
+        "gameSense": 6
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 5,
+        "dig": 6,
+        "setting": 4,
+        "spike": 7,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-akiu",
+      "schoolId": "wakunan",
+      "name": "Kazuki Akiu",
+      "jersey": 11,
+      "position": "L",
+      "year": "2nd Year",
+      "height": "172.5 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Tenacious libero extending long defensive rallies against Miyagi elites.",
+      "physical": {
+        "power": 4,
+        "jumping": 7,
+        "stamina": 9,
+        "speed": 8,
+        "agility": 9,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 5,
+        "reception": 8,
+        "dig": 9,
+        "setting": 7,
+        "spike": 4,
+        "block": 2
+      }
+    },
+    {
+      "id": "hq-maruyama",
+      "schoolId": "tsubakihara",
+      "name": "Kazuki Maruyama",
+      "jersey": 1,
+      "position": "OH",
+      "year": "3rd Year",
+      "height": "177.8 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Balanced wing spiker trusted for serve-receive and clean shot variety.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 8,
+        "dig": 8,
+        "setting": 6,
+        "spike": 8,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-echigo",
+      "schoolId": "tsubakihara",
+      "name": "Sakae Echigo",
+      "jersey": 2,
+      "position": "S",
+      "year": "3rd Year",
+      "height": "183.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Tall captain setter keeping Nationals poise across tight opening sets.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 7,
+        "dig": 7,
+        "setting": 8,
+        "spike": 7,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-tsukioka",
+      "schoolId": "tsubakihara",
+      "name": "Chiharu Tsukioka",
+      "jersey": 3,
+      "position": "OH",
+      "year": "3rd Year",
+      "height": "179.4 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Steady outside hitter rounding out Tsubakihara’s disciplined defense.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 8,
+        "dig": 8,
+        "setting": 6,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-teradomari",
+      "schoolId": "tsubakihara",
+      "name": "Motoki Teradomari",
+      "jersey": 4,
+      "position": "OH",
+      "year": "3rd Year",
+      "height": "190.5 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Towering Nationals ace firing heavy high-angle swings over blockers.",
+      "physical": {
+        "power": 9,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 7,
+        "dig": 7,
+        "setting": 5,
+        "spike": 9,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-iwamuro",
+      "schoolId": "tsubakihara",
+      "name": "Daiki Iwamuro",
+      "jersey": 6,
+      "position": "MB",
+      "year": "2nd Year",
+      "height": "185.8 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Disciplined middle blocker contesting center quicks at Nationals.",
+      "physical": {
+        "power": 7,
+        "jumping": 8,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 5,
+        "dig": 6,
+        "setting": 4,
+        "spike": 7,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-himekawa",
+      "schoolId": "tsubakihara",
+      "name": "Aoi Himekawa",
+      "jersey": 8,
+      "position": "OH",
+      "year": "1st Year",
+      "height": "173.2 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Specialist ceiling-serve pinch server breaking opposing receive rhythms.",
+      "physical": {
+        "power": 5,
+        "jumping": 6,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 9,
+        "reception": 7,
+        "dig": 7,
+        "setting": 6,
+        "spike": 6,
+        "block": 6
+      }
+    },
+    {
+      "id": "hq-atema",
+      "schoolId": "tsubakihara",
+      "name": "Yoshitomo Atema",
+      "jersey": 12,
+      "position": "L",
+      "year": "2nd Year",
+      "height": "169.8 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Composed Nationals libero handling high-velocity jump serves.",
+      "physical": {
+        "power": 4,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 8,
+        "agility": 9,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 5,
+        "reception": 8,
+        "dig": 9,
+        "setting": 7,
+        "spike": 4,
+        "block": 2
+      }
+    },
+    {
+      "id": "hq-shiramine",
+      "schoolId": "sarukawa",
+      "name": "Itaru Shiramine",
+      "jersey": 1,
+      "position": "S",
+      "year": "3rd Year",
+      "height": "175.4 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Gritty captain setter trained in exhausting Nekoma-style ball retention.",
+      "physical": {
+        "power": 6,
+        "jumping": 6,
+        "stamina": 9,
+        "speed": 8,
+        "agility": 8,
+        "gameSense": 9
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 8,
+        "setting": 8,
+        "spike": 6,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-wakura",
+      "schoolId": "sarukawa",
+      "name": "Hisahiko Wakura",
+      "jersey": 3,
+      "position": "MB",
+      "year": "3rd Year",
+      "height": "185.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Tough middle blocker guiding attacks straight into Sarukawa’s floor traps.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 9,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 6,
+        "dig": 7,
+        "setting": 5,
+        "spike": 7,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-kanazawa",
+      "schoolId": "sarukawa",
+      "name": "Iori Kanazawa",
+      "jersey": 4,
+      "position": "OH",
+      "year": "3rd Year",
+      "height": "180.5 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Relentless wing spiker built for marathon 30-second rallies.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 9,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 8,
+        "dig": 9,
+        "setting": 6,
+        "spike": 8,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-shiga",
+      "schoolId": "sarukawa",
+      "name": "Tomonari Shiga",
+      "jersey": 8,
+      "position": "MB",
+      "year": "2nd Year",
+      "height": "183.7 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Persistent middle supporting Sarukawa’s disciplined cover system.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 6,
+        "dig": 7,
+        "setting": 4,
+        "spike": 7,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-wajima",
+      "schoolId": "sarukawa",
+      "name": "Tomokazu Wajima",
+      "jersey": 9,
+      "position": "OPP",
+      "year": "2nd Year",
+      "height": "177.8 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Durable opposite keeping ball-control standards high in long sets.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 9,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 8,
+        "dig": 8,
+        "setting": 6,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-fukatani",
+      "schoolId": "sarukawa",
+      "name": "Kenro Fukatani",
+      "jersey": 10,
+      "position": "OH",
+      "year": "2nd Year",
+      "height": "178.0 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Hardworking wing focused on sharp tip coverage and error-free swings.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 9,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 8,
+        "dig": 8,
+        "setting": 6,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-yamashiro",
+      "schoolId": "sarukawa",
+      "name": "Soji Yamashiro",
+      "jersey": 12,
+      "position": "L",
+      "year": "2nd Year",
+      "height": "169.5 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Tireless libero anchoring Sarukawa’s floor-defense philosophy.",
+      "physical": {
+        "power": 4,
+        "jumping": 7,
+        "stamina": 9,
+        "speed": 8,
+        "agility": 9,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 5,
+        "reception": 9,
+        "dig": 9,
+        "setting": 7,
+        "spike": 4,
+        "block": 2
+      }
+    },
+    {
+      "id": "hq-nurukawa",
+      "schoolId": "kakugawa",
+      "name": "Yoshiaki Nurukawa",
+      "jersey": 1,
+      "position": "MB",
+      "year": "2nd Year",
+      "height": "182.3 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Disciplined captain middle anchoring Kakugawa around their two-meter ace.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 5,
+        "dig": 6,
+        "setting": 5,
+        "spike": 7,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-makado",
+      "schoolId": "kakugawa",
+      "name": "Eiji Makado",
+      "jersey": 3,
+      "position": "MB",
+      "year": "2nd Year",
+      "height": "180.1 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Hardworking middle covering seams and supporting Hyakuzawa.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 5,
+        "dig": 6,
+        "setting": 4,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-asamushi",
+      "schoolId": "kakugawa",
+      "name": "Kaito Asamushi",
+      "jersey": 4,
+      "position": "OH",
+      "year": "2nd Year",
+      "height": "178.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Steady passing wing taking on heavy serve-receive load.",
+      "physical": {
+        "power": 6,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 8,
+        "dig": 7,
+        "setting": 6,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-komaki-y",
+      "schoolId": "kakugawa",
+      "name": "Yuzuru Komaki",
+      "jersey": 5,
+      "position": "S",
+      "year": "2nd Year",
+      "height": "172.3 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Captain-minded setter feeding high, hittable balls to Hyakuzawa.",
+      "physical": {
+        "power": 5,
+        "jumping": 6,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 7,
+        "setting": 8,
+        "spike": 6,
+        "block": 6
+      }
+    },
+    {
+      "id": "hq-inagaki",
+      "schoolId": "kakugawa",
+      "name": "Isao Inagaki",
+      "jersey": 7,
+      "position": "OPP",
+      "year": "2nd Year",
+      "height": "176.4 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Supportive right-side hitter focused on defense and transition cover.",
+      "physical": {
+        "power": 6,
+        "jumping": 6,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 7,
+        "dig": 7,
+        "setting": 6,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-hyakuzawa",
+      "schoolId": "kakugawa",
+      "name": "Yudai Hyakuzawa",
+      "jersey": 9,
+      "position": "OH",
+      "year": "1st Year",
+      "height": "201.2 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "201 cm first-year tower hitting over blocks on pure height alone.",
+      "physical": {
+        "power": 9,
+        "jumping": 8,
+        "stamina": 7,
+        "speed": 6,
+        "agility": 5,
+        "gameSense": 6
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 4,
+        "dig": 5,
+        "setting": 4,
+        "spike": 9,
+        "block": 9
+      }
+    },
+    {
+      "id": "hq-minamida",
+      "schoolId": "kakugawa",
+      "name": "Taishi Minamida",
+      "jersey": 12,
+      "position": "L",
+      "year": "2nd Year",
+      "height": "161.8 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Agile libero picking up tips dropped underneath Kakugawa’s tall wall.",
+      "physical": {
+        "power": 4,
+        "jumping": 6,
+        "stamina": 8,
+        "speed": 8,
+        "agility": 8,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 5,
+        "reception": 8,
+        "dig": 8,
+        "setting": 7,
+        "spike": 3,
+        "block": 2
+      }
+    },
+    {
+      "id": "hq-ogano",
+      "schoolId": "shinzen",
+      "name": "Daiki Ogano",
+      "jersey": 1,
+      "position": "OH",
+      "year": "3rd Year",
+      "height": "179.5 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Captain leading Shinzen’s multi-hitter synchronized combination attacks.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 8,
+        "dig": 8,
+        "setting": 6,
+        "spike": 8,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-naguri",
+      "schoolId": "shinzen",
+      "name": "Shota Naguri",
+      "jersey": 3,
+      "position": "S",
+      "year": "3rd Year",
+      "height": "176.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Tempo setter orchestrating Shinzen’s deceptive four-person approaches.",
+      "physical": {
+        "power": 6,
+        "jumping": 6,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 7,
+        "setting": 8,
+        "spike": 6,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-shimafu",
+      "schoolId": "shinzen",
+      "name": "Noriaki Shimafu",
+      "jersey": 6,
+      "position": "OH",
+      "year": "2nd Year",
+      "height": "178.1 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Fast-approaching wing blending cleanly into synchronized combo plays.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 7,
+        "speed": 8,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 7,
+        "setting": 6,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-chigaya",
+      "schoolId": "shinzen",
+      "name": "Eikichi Chigaya",
+      "jersey": 7,
+      "position": "MB",
+      "year": "1st Year",
+      "height": "193.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Left-handed 193 cm National Youth Camp middle blocker.",
+      "physical": {
+        "power": 8,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 5,
+        "dig": 6,
+        "setting": 5,
+        "spike": 8,
+        "block": 9
+      }
+    },
+    {
+      "id": "hq-kodama",
+      "schoolId": "shinzen",
+      "name": "Masaru Kodama",
+      "jersey": 8,
+      "position": "OPP",
+      "year": "2nd Year",
+      "height": "177.4 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Quick-hitting opposite creating traffic for blockers in transition.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 7,
+        "setting": 6,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-yoshikawa",
+      "schoolId": "shinzen",
+      "name": "Kazutaka Yoshikawa",
+      "jersey": 12,
+      "position": "L",
+      "year": "2nd Year",
+      "height": "169.0 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Steady camp libero feeding fast first balls into Shinzen’s combos.",
+      "physical": {
+        "power": 4,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 8,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 5,
+        "reception": 8,
+        "dig": 8,
+        "setting": 7,
+        "spike": 4,
+        "block": 2
+      }
+    },
+    {
+      "id": "hq-gora",
+      "schoolId": "ubugawa",
+      "name": "Masaki Gora",
+      "jersey": 1,
+      "position": "OH",
+      "year": "3rd Year",
+      "height": "185.4 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Captain leading Ubugawa’s aggressive jump-serve and high-block identity.",
+      "physical": {
+        "power": 9,
+        "jumping": 8,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 9,
+        "reception": 7,
+        "dig": 7,
+        "setting": 5,
+        "spike": 8,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-ashiya",
+      "schoolId": "ubugawa",
+      "name": "Yohei Ashiya",
+      "jersey": 2,
+      "position": "MB",
+      "year": "3rd Year",
+      "height": "186.1 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Powerful middle blocker anchoring Ubugawa’s front-row press.",
+      "physical": {
+        "power": 8,
+        "jumping": 8,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 5,
+        "dig": 6,
+        "setting": 4,
+        "spike": 8,
+        "block": 8
+      }
+    },
+    {
+      "id": "hq-nanasawa",
+      "schoolId": "ubugawa",
+      "name": "Kengo Nanasawa",
+      "jersey": 4,
+      "position": "OPP",
+      "year": "3rd Year",
+      "height": "181.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Aggressive right-side server and heavy swing option.",
+      "physical": {
+        "power": 8,
+        "jumping": 7,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 6,
+        "dig": 7,
+        "setting": 5,
+        "spike": 8,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-sengoku",
+      "schoolId": "ubugawa",
+      "name": "Shingo Sengoku",
+      "jersey": 5,
+      "position": "S",
+      "year": "2nd Year",
+      "height": "177.0 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Setter coordinating high-ball pins after Ubugawa’s serve pressure.",
+      "physical": {
+        "power": 6,
+        "jumping": 7,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 7,
+        "setting": 8,
+        "spike": 6,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-isehara",
+      "schoolId": "ubugawa",
+      "name": "Yuji Isehara",
+      "jersey": 7,
+      "position": "OH",
+      "year": "2nd Year",
+      "height": "179.0 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Hard-swinging wing supporting Ubugawa’s serve-first mentality.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 8,
+        "reception": 7,
+        "dig": 7,
+        "setting": 5,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-nakagawa",
+      "schoolId": "ubugawa",
+      "name": "Toshimi Nakagawa",
+      "jersey": 12,
+      "position": "L",
+      "year": "2nd Year",
+      "height": "170.5 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Reliable camp libero anchoring back-row coverage.",
+      "physical": {
+        "power": 4,
+        "jumping": 7,
+        "stamina": 8,
+        "speed": 8,
+        "agility": 8,
+        "gameSense": 8
+      },
+      "technique": {
+        "serve": 5,
+        "reception": 8,
+        "dig": 8,
+        "setting": 7,
+        "spike": 4,
+        "block": 2
+      }
+    },
+    {
+      "id": "hq-towada",
+      "schoolId": "ohgiminami",
+      "name": "Yoshiki Towada",
+      "jersey": 1,
+      "position": "OH",
+      "year": "2nd Year",
+      "height": "182.1 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Hot-blooded captain rallying Ohgiminami to fight through every set.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 6
+      },
+      "technique": {
+        "serve": 7,
+        "reception": 7,
+        "dig": 7,
+        "setting": 5,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-karamatsu",
+      "schoolId": "ohgiminami",
+      "name": "Takumi Karamatsu",
+      "jersey": 2,
+      "position": "OPP",
+      "year": "2nd Year",
+      "height": "176.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Persistent right-side hitter keeping rallies alive.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 6
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 6,
+        "dig": 7,
+        "setting": 5,
+        "spike": 7,
+        "block": 6
+      }
+    },
+    {
+      "id": "hq-tazawa",
+      "schoolId": "ohgiminami",
+      "name": "Yuki Tazawa",
+      "jersey": 4,
+      "position": "OH",
+      "year": "2nd Year",
+      "height": "178.4 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Energetic wing spiker bringing grit to Ohgiminami’s offense.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 6
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 7,
+        "dig": 7,
+        "setting": 5,
+        "spike": 7,
+        "block": 6
+      }
+    },
+    {
+      "id": "hq-moritake",
+      "schoolId": "ohgiminami",
+      "name": "Ayumu Moritake",
+      "jersey": 5,
+      "position": "MB",
+      "year": "2nd Year",
+      "height": "185.0 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Center blocker stepping up into starting varsity duties.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 7,
+        "speed": 6,
+        "agility": 6,
+        "gameSense": 6
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 5,
+        "dig": 6,
+        "setting": 4,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-oyasu",
+      "schoolId": "ohgiminami",
+      "name": "Soma Oyasu",
+      "jersey": 7,
+      "position": "MB",
+      "year": "2nd Year",
+      "height": "183.4 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Middle blocker hustling laterally to contest pin swings.",
+      "physical": {
+        "power": 6,
+        "jumping": 7,
+        "stamina": 7,
+        "speed": 6,
+        "agility": 6,
+        "gameSense": 6
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 5,
+        "dig": 6,
+        "setting": 4,
+        "spike": 6,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-natsuse",
+      "schoolId": "ohgiminami",
+      "name": "Ibuki Natsuse",
+      "jersey": 11,
+      "position": "S",
+      "year": "1st Year",
+      "height": "174.1 cm",
+      "statSource": "Position Estimated",
+      "tagline": "First-year setter gaining fast match composure.",
+      "physical": {
+        "power": 5,
+        "jumping": 6,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 6,
+        "dig": 7,
+        "setting": 7,
+        "spike": 5,
+        "block": 6
+      }
+    },
+    {
+      "id": "hq-yokote",
+      "schoolId": "ohgiminami",
+      "name": "Shun Yokote",
+      "jersey": 12,
+      "position": "L",
+      "year": "2nd Year",
+      "height": "166.4 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Determined libero fighting to keep every shank off the floor.",
+      "physical": {
+        "power": 4,
+        "jumping": 6,
+        "stamina": 8,
+        "speed": 8,
+        "agility": 8,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 5,
+        "reception": 7,
+        "dig": 8,
+        "setting": 7,
+        "spike": 3,
+        "block": 2
+      }
+    },
+    {
+      "id": "hq-komaki-h",
+      "schoolId": "tokonami",
+      "name": "Hikaru Komaki",
+      "jersey": 1,
+      "position": "MB",
+      "year": "3rd Year",
+      "height": "181.5 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Captain holding Tokonami together with unwavering determination.",
+      "physical": {
+        "power": 7,
+        "jumping": 7,
+        "stamina": 7,
+        "speed": 6,
+        "agility": 6,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 5,
+        "dig": 6,
+        "setting": 4,
+        "spike": 7,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-ikejiri",
+      "schoolId": "tokonami",
+      "name": "Hayato Ikejiri",
+      "jersey": 2,
+      "position": "OH",
+      "year": "3rd Year",
+      "height": "177.2 cm",
+      "statSource": "Canon Adapted",
+      "tagline": "Heart-and-soul wing fighting for every last point in his final tournament.",
+      "physical": {
+        "power": 6,
+        "jumping": 6,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 7,
+        "dig": 7,
+        "setting": 6,
+        "spike": 7,
+        "block": 6
+      }
+    },
+    {
+      "id": "hq-chaya",
+      "schoolId": "tokonami",
+      "name": "Kazuma Chaya",
+      "jersey": 3,
+      "position": "MB",
+      "year": "3rd Year",
+      "height": "180.4 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Third-year middle contesting net plays with pure hustle.",
+      "physical": {
+        "power": 6,
+        "jumping": 7,
+        "stamina": 7,
+        "speed": 6,
+        "agility": 6,
+        "gameSense": 6
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 5,
+        "dig": 6,
+        "setting": 4,
+        "spike": 6,
+        "block": 7
+      }
+    },
+    {
+      "id": "hq-tamagawa",
+      "schoolId": "tokonami",
+      "name": "Hiroki Tamagawa",
+      "jersey": 4,
+      "position": "OPP",
+      "year": "3rd Year",
+      "height": "175.8 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Opposite hitter pushing Tokonami through tough Miyagi qualifiers.",
+      "physical": {
+        "power": 6,
+        "jumping": 6,
+        "stamina": 7,
+        "speed": 6,
+        "agility": 7,
+        "gameSense": 6
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 6,
+        "dig": 7,
+        "setting": 5,
+        "spike": 7,
+        "block": 6
+      }
+    },
+    {
+      "id": "hq-haga",
+      "schoolId": "tokonami",
+      "name": "Yoshiharu Haga",
+      "jersey": 5,
+      "position": "S",
+      "year": "2nd Year",
+      "height": "173.4 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Setter feeding steady high sets for Tokonami’s third-year seniors.",
+      "physical": {
+        "power": 5,
+        "jumping": 6,
+        "stamina": 7,
+        "speed": 7,
+        "agility": 7,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 6,
+        "reception": 6,
+        "dig": 7,
+        "setting": 7,
+        "spike": 5,
+        "block": 6
+      }
+    },
+    {
+      "id": "hq-shibuya",
+      "schoolId": "tokonami",
+      "name": "Rikuto Shibuya",
+      "jersey": 12,
+      "position": "L",
+      "year": "2nd Year",
+      "height": "167.2 cm",
+      "statSource": "Position Estimated",
+      "tagline": "Scrappy libero diving for everything in Tokonami’s back row.",
+      "physical": {
+        "power": 4,
+        "jumping": 6,
+        "stamina": 8,
+        "speed": 7,
+        "agility": 8,
+        "gameSense": 7
+      },
+      "technique": {
+        "serve": 5,
+        "reception": 7,
+        "dig": 8,
+        "setting": 6,
+        "spike": 3,
+        "block": 2
+      }
+    }
+  ]
+}

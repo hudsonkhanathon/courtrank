@@ -1,0 +1,1929 @@
+[
+  {
+    "id": 1,
+    "category": "Serve",
+    "skill": "serve",
+    "title": "Controlled Forward Low Toss",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftWrist",
+      "leftShoulder",
+      "rightShoulder",
+      "leftHip"
+    ],
+    "metric": "Toss peak <= 0.5m above max reach and forward of shoulder-hip vertical line.",
+    "tip": "Lift the ball smoothly in front of your hitting shoulder with a relaxed, non-spinning release.",
+    "source": "USA Volleyball CAP Level 1 Manual"
+  },
+  {
+    "id": 2,
+    "category": "Serve",
+    "skill": "serve",
+    "title": "Behind-Head Off-Line Toss",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "nose",
+      "leftWrist",
+      "rightShoulder",
+      "rightHip"
+    ],
+    "metric": "Toss release or apex projects behind the vertical shoulder-hip axis (< 0 deg forward).",
+    "tip": "Keep your tossing arm aligned with your target lane so you never arch backward to chase the ball.",
+    "source": "FIVB Coaches Manual"
+  },
+  {
+    "id": 3,
+    "category": "Serve",
+    "skill": "serve",
+    "title": "Bow-and-Arrow High Draw",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "rightElbow",
+      "rightWrist"
+    ],
+    "metric": "Hitting elbow >= shoulder height with elbow flexion 70-110 deg at peak draw.",
+    "tip": "Pull your hitting elbow high and back while pointing your non-hitting arm toward the ball.",
+    "source": "USA Volleyball CAP Level 2 Manual"
+  },
+  {
+    "id": 4,
+    "category": "Serve",
+    "skill": "serve",
+    "title": "Dropped Hitting Elbow Draw",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "rightElbow",
+      "rightHip"
+    ],
+    "metric": "Drawing elbow drops > 15 deg below the shoulder line prior to forward acceleration.",
+    "tip": "Keep your drawing elbow above shoulder height so you whip over the top instead of pushing.",
+    "source": "Carl McGown - Gold Medal Squared"
+  },
+  {
+    "id": 5,
+    "category": "Serve",
+    "skill": "serve",
+    "title": "Hip-Shoulder Rotational Separation",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftHip",
+      "rightHip"
+    ],
+    "metric": "Shoulder line lags hip line by 15-35 deg at onset of forward arm swing.",
+    "tip": "Open your hips slightly toward the target first to coil your torso before firing the shoulder.",
+    "source": "FIVB Coaches Manual"
+  },
+  {
+    "id": 6,
+    "category": "Serve",
+    "skill": "serve",
+    "title": "High Extended Contact Point",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "rightShoulder",
+      "rightElbow",
+      "rightWrist",
+      "rightHip"
+    ],
+    "metric": "Hitting elbow angle >= 160 deg with wrist at peak vertical elevation at ball contact.",
+    "tip": "Reach tall to strike the center of the ball at the highest point above your hitting shoulder.",
+    "source": "USA Volleyball CAP Level 1 Manual"
+  },
+  {
+    "id": 7,
+    "category": "Serve",
+    "skill": "serve",
+    "title": "Bent-Arm Low Ball Contact",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "rightShoulder",
+      "rightElbow",
+      "rightWrist",
+      "nose"
+    ],
+    "metric": "Hitting elbow angle < 140 deg or contact wrist height < 1.15x nose height.",
+    "tip": "Extend fully through your shoulder and elbow at contact to maximize net clearance and pace.",
+    "source": "Karch Kiraly - Volleyball Coaching Bible"
+  },
+  {
+    "id": 8,
+    "category": "Serve",
+    "skill": "serve",
+    "title": "Firm Float Wrist Stability",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "rightElbow",
+      "rightWrist",
+      "rightShoulder"
+    ],
+    "metric": "Wrist flexion angle changes < 10 deg across contact with hand stopping ahead of shoulder.",
+    "tip": "Lock your wrist firm and punch straight through the back center of the ball with a short stop.",
+    "source": "Hugh McCutcheon - Championship Volleyball"
+  },
+  {
+    "id": 9,
+    "category": "Serve",
+    "skill": "serve",
+    "title": "Forward Follow-Through Weight Transfer",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Hip midpoint shifts forward over lead ankle at contact while torso stays within 10 deg of vertical.",
+    "tip": "Step smoothly into your target line so your body weight drives forward through contact.",
+    "source": "USA Volleyball CAP Level 2 Manual"
+  },
+  {
+    "id": 10,
+    "category": "Serve",
+    "skill": "serve",
+    "title": "Off-Balance Lateral Fall-Away",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftHip",
+      "rightHip",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Torso lateral lean > 18 deg from vertical or trailing foot crosses front foot prematurely.",
+    "tip": "Stay tall over your base through contact instead of falling sideways away from your swing.",
+    "source": "Carl McGown - Gold Medal Squared"
+  },
+  {
+    "id": 11,
+    "category": "Serve Receive",
+    "skill": "serve_receive",
+    "title": "Athletic Wide Low Base",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Ankle width >= 1.25x hip width with knee flexion angles between 115 and 145 deg.",
+    "tip": "Sink your hips low with a wide, balanced stance so you can explode in any direction.",
+    "source": "USA Volleyball CAP Level 1 Manual"
+  },
+  {
+    "id": 12,
+    "category": "Serve Receive",
+    "skill": "serve_receive",
+    "title": "Narrow Upright Stiff Stance",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Ankle width < 1.0x hip width or knee angles > 160 deg at server contact.",
+    "tip": "Widen your feet past shoulder width and bend your knees before the server strikes the ball.",
+    "source": "FIVB Coaches Manual"
+  },
+  {
+    "id": 13,
+    "category": "Serve Receive",
+    "skill": "serve_receive",
+    "title": "Timed Pre-Contact Split Step",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Symmetric hip drop (5-12% height) and ankle widening just as server contacts the ball.",
+    "tip": "Time a small hop-land split step with the server's hand contact to unweight and react faster.",
+    "source": "Hugh McCutcheon - Championship Volleyball"
+  },
+  {
+    "id": 14,
+    "category": "Serve Receive",
+    "skill": "serve_receive",
+    "title": "Early Angled Platform Formation",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftWrist",
+      "rightWrist",
+      "leftHip",
+      "rightHip"
+    ],
+    "metric": "Wrists join prior to contact with torso-to-forearm angle set steadily between 40 and 65 deg.",
+    "tip": "Present a quiet, early platform angled toward your setter rather than building it at the last instant.",
+    "source": "Carl McGown - Gold Medal Squared"
+  },
+  {
+    "id": 15,
+    "category": "Serve Receive",
+    "skill": "serve_receive",
+    "title": "Fully Locked Straight Elbows",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "leftElbow",
+      "leftWrist",
+      "rightShoulder",
+      "rightElbow",
+      "rightWrist"
+    ],
+    "metric": "Both elbow angles >= 170 deg from platform lock through ball rebound.",
+    "tip": "Press your thumbs down and lock both elbows completely straight to create a flat rebound surface.",
+    "source": "USA Volleyball CAP Level 1 Manual"
+  },
+  {
+    "id": 16,
+    "category": "Serve Receive",
+    "skill": "serve_receive",
+    "title": "Bent Elbows Swinging Platform",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "leftElbow",
+      "leftWrist",
+      "rightShoulder",
+      "rightElbow",
+      "rightWrist"
+    ],
+    "metric": "Either elbow angle < 155 deg or shoulder-arm angle sweeps > 25 deg upward during contact.",
+    "tip": "Absorb pace with your legs and keep your arms quiet instead of swinging upward at the ball.",
+    "source": "Karch Kiraly - Volleyball Coaching Bible"
+  },
+  {
+    "id": 17,
+    "category": "Serve Receive",
+    "skill": "serve_receive",
+    "title": "Shrugged Shoulders Tight Neck",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "leftEar",
+      "rightEar",
+      "leftShoulder",
+      "rightShoulder"
+    ],
+    "metric": "Vertical ear-to-shoulder distance decreases > 25% compared to neutral ready stance.",
+    "tip": "Drop your shoulders away from your ears and push them forward to keep your platform relaxed.",
+    "source": "Carl McGown - Gold Medal Squared"
+  },
+  {
+    "id": 18,
+    "category": "Serve Receive",
+    "skill": "serve_receive",
+    "title": "Centered Midline Ball Contact",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftHip",
+      "rightHip",
+      "leftWrist",
+      "rightWrist"
+    ],
+    "metric": "Joined wrists stay horizontally between left and right hip landmarks at ball contact.",
+    "tip": "Move your feet early to beat the ball to the spot so you pass cleanly inside your midline.",
+    "source": "USA Volleyball CAP Level 2 Manual"
+  },
+  {
+    "id": 19,
+    "category": "Serve Receive",
+    "skill": "serve_receive",
+    "title": "Late Reach Outside Body",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "leftHip",
+      "rightHip",
+      "leftShoulder",
+      "rightShoulder",
+      "leftWrist",
+      "rightWrist"
+    ],
+    "metric": "Joined wrists drift > 0.3x shoulder width outside the hip line at ball contact.",
+    "tip": "Take an extra adjustment step with your feet instead of lunging your arms out to the side.",
+    "source": "FIVB Coaches Manual"
+  },
+  {
+    "id": 20,
+    "category": "Serve Receive",
+    "skill": "serve_receive",
+    "title": "Eye Tracking Weight Transfer",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "nose",
+      "leftEye",
+      "rightEye",
+      "leftHip",
+      "rightHip",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Head pitches downward toward platform at contact while hip center shifts smoothly toward target.",
+    "tip": "Watch the ball all the way onto your forearms while stepping your back foot through toward target.",
+    "source": "Hugh McCutcheon - Championship Volleyball"
+  },
+  {
+    "id": 21,
+    "category": "Setting",
+    "skill": "setting",
+    "title": "Right-Left Finish Footwork",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Right ankle 0.15-0.30 torso lengths ahead of left ankle at contact with knees flexed 140-160 deg",
+    "tip": "Step left then right toward your target just before contact to create a balanced setting base.",
+    "source": "USA Volleyball CAP Level I Manual"
+  },
+  {
+    "id": 22,
+    "category": "Setting",
+    "skill": "setting",
+    "title": "Forehead Triangle Hand Window",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "nose",
+      "leftShoulder",
+      "rightShoulder",
+      "leftElbow",
+      "rightElbow",
+      "leftWrist",
+      "rightWrist"
+    ],
+    "metric": "Wrists 0.15-0.25 torso lengths above nose with symmetric wrist-to-nose horizontal offsets",
+    "tip": "Form a soft hand window directly above your forehead so you track the ball through your thumbs.",
+    "source": "FIVB Coaches Manual"
+  },
+  {
+    "id": 23,
+    "category": "Setting",
+    "skill": "setting",
+    "title": "Balanced Elbow Extension Symmetry",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftElbow",
+      "rightElbow",
+      "leftWrist",
+      "rightWrist"
+    ],
+    "metric": "Left and right elbow angles within 10 deg of each other (100-130 deg at contact)",
+    "tip": "Keep both elbows slightly forward and extend them evenly through the ball toward your target.",
+    "source": "The Volleyball Coaching Bible"
+  },
+  {
+    "id": 24,
+    "category": "Setting",
+    "skill": "setting",
+    "title": "Flexed to Extended Wrist Release",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftElbow",
+      "rightElbow",
+      "leftWrist",
+      "rightWrist"
+    ],
+    "metric": "Wrists extend along forearm line at release with left-right wrist height offset < 0.05 torso lengths",
+    "tip": "Shape your hands early and extend cleanly through thumbs and index fingers toward the target.",
+    "source": "Gold Medal Squared (Carl McGown)"
+  },
+  {
+    "id": 25,
+    "category": "Setting",
+    "skill": "setting",
+    "title": "Squared Hips to Target",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "root",
+      "leftHip",
+      "rightHip"
+    ],
+    "metric": "Hip line perpendicular to target direction within 15 deg and torso within 10 deg of vertical",
+    "tip": "Rotate your hips and shoulders squarely toward the left antenna before initiating hand contact.",
+    "source": "USA Volleyball CAP Level II Manual"
+  },
+  {
+    "id": 26,
+    "category": "Setting",
+    "skill": "setting",
+    "title": "Vertical Jump Set Midline Stability",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "nose",
+      "neck",
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Root horizontal drift < 0.12 torso lengths from takeoff to apex contact with vertical trunk",
+    "tip": "Jump straight up beneath the ball and release at the peak without drifting sideways or backward.",
+    "source": "FIVB Coaches Manual"
+  },
+  {
+    "id": 27,
+    "category": "Setting",
+    "skill": "setting",
+    "title": "Reaching Behind Head at Contact",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "nose",
+      "neck",
+      "leftElbow",
+      "rightElbow",
+      "leftWrist",
+      "rightWrist"
+    ],
+    "metric": "Wrists positioned behind nose horizontal coordinate relative to facing direction with neck tilt > 20 deg",
+    "tip": "Beat the ball with your feet so you contact cleanly in front of your forehead rather than overhead.",
+    "source": "The Volleyball Coaching Bible"
+  },
+  {
+    "id": 28,
+    "category": "Setting",
+    "skill": "setting",
+    "title": "Late Unsettled Footwork on Contact",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "root",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Ankle horizontal speed > 0.30 torso lengths/s at contact or stride width > 0.65 torso lengths",
+    "tip": "Arrive under the ball a split second early and pause your feet before beginning upward extension.",
+    "source": "USA Volleyball CAP Level I Manual"
+  },
+  {
+    "id": 29,
+    "category": "Setting",
+    "skill": "setting",
+    "title": "Asymmetric Elbow Flare and Drop",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftElbow",
+      "rightElbow",
+      "leftWrist",
+      "rightWrist"
+    ],
+    "metric": "Left-right elbow angle difference > 18 deg or elbow height offset > 0.12 torso lengths",
+    "tip": "Raise both elbows to equal height in front of your shoulders to prevent side-spin on the set.",
+    "source": "Volleyball Skills & Drills (AVCA)"
+  },
+  {
+    "id": 30,
+    "category": "Setting",
+    "skill": "setting",
+    "title": "Back Arch Lean on Contact",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "nose",
+      "neck",
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee"
+    ],
+    "metric": "Torso backward lean > 18 deg from vertical with knee angle > 170 deg during upward push",
+    "tip": "Generate power from flexed knees and ankles rather than arching your upper back backward.",
+    "source": "Science of Coaching Volleyball (Carl McGown)"
+  },
+  {
+    "id": 31,
+    "category": "Transition",
+    "skill": "transition",
+    "title": "Early Hip Open to Ball",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Hip line rotates 60-90 deg open toward court center within 0.25 s of block landing",
+    "tip": "Pivot off your inside foot as you land to open your hips toward the setter and track the pass.",
+    "source": "USA Volleyball CAP Level II Manual"
+  },
+  {
+    "id": 32,
+    "category": "Transition",
+    "skill": "transition",
+    "title": "Deep Off Block Transition Drop",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Root travels 0.8-1.5 torso lengths off net with knee flexion 125-145 deg at transition end",
+    "tip": "Drop quickly off the net behind the attack line so you have full runway space to approach.",
+    "source": "FIVB Coaches Manual"
+  },
+  {
+    "id": 33,
+    "category": "Transition",
+    "skill": "transition",
+    "title": "Balanced Low Neutral Ready Stance",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "neck",
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Knee angles 120-140 deg, torso lean 20-35 deg forward, ankle spacing 0.35-0.50 torso lengths",
+    "tip": "Stay low with weight on the balls of your feet so you can explode immediately on read.",
+    "source": "USA Volleyball CAP Level I Manual"
+  },
+  {
+    "id": 34,
+    "category": "Transition",
+    "skill": "transition",
+    "title": "Explosive Crossover Step Drive",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Lead ankle crosses hip midline > 0.40 torso lengths per stride with rapid root acceleration",
+    "tip": "Drive your outside knee aggressively across your body to clear the net faster than backpedaling.",
+    "source": "Gold Medal Squared (Carl McGown)"
+  },
+  {
+    "id": 35,
+    "category": "Transition",
+    "skill": "transition",
+    "title": "Split-Step Braking Before Contact",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Root speed drops < 0.25 torso lengths/s with both ankles planted 0.35-0.55 torso lengths apart pre-contact",
+    "tip": "Brake cleanly into a balanced split-step just before opponent contact so you can react in any direction.",
+    "source": "The Volleyball Coaching Bible"
+  },
+  {
+    "id": 36,
+    "category": "Transition",
+    "skill": "transition",
+    "title": "Level Head Tracking During Drop",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "nose",
+      "neck",
+      "leftShoulder",
+      "rightShoulder",
+      "root"
+    ],
+    "metric": "Nose vertical bob < 0.08 torso lengths per stride while facing within 20 deg of setter",
+    "tip": "Keep your head and eyes level on the ball while your feet work rapidly underneath you.",
+    "source": "Volleyball Skills & Drills (AVCA)"
+  },
+  {
+    "id": 37,
+    "category": "Transition",
+    "skill": "transition",
+    "title": "Trailing Into Hitter Approach Lane",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "nose",
+      "leftShoulder",
+      "rightShoulder",
+      "root",
+      "leftHip",
+      "rightHip"
+    ],
+    "metric": "Hip line remains < 20 deg open to net while root drifts laterally into adjacent hitter corridor",
+    "tip": "Open early and clear directly to your lane instead of backing blindly into a teammate's path.",
+    "source": "USA Volleyball CAP Level II Manual"
+  },
+  {
+    "id": 38,
+    "category": "Transition",
+    "skill": "transition",
+    "title": "Flat-Footed Upright Transition Waiting",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Knee angles > 165 deg and torso lean < 10 deg with zero ankle displacement for > 0.5 s",
+    "tip": "Sink into an athletic stance on the balls of your feet instead of standing tall and watching.",
+    "source": "USA Volleyball CAP Level I Manual"
+  },
+  {
+    "id": 39,
+    "category": "Transition",
+    "skill": "transition",
+    "title": "Square Backpedaling Without Hip Turn",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Root moves away from net while shoulder and hip lines stay within 25 deg of net orientation",
+    "tip": "Turn and run with a crossover step instead of backpedaling squarely, which cuts speed and vision.",
+    "source": "FIVB Coaches Manual"
+  },
+  {
+    "id": 40,
+    "category": "Transition",
+    "skill": "transition",
+    "title": "Late Braking Past Transition Spot",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "nose",
+      "root",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Root continues moving toward net without pause, placing nose past optimal takeoff zone",
+    "tip": "Stop early outside your approach runway so you never overrun the ball or get trapped under the set.",
+    "source": "The Volleyball Coaching Bible"
+  },
+  {
+    "id": 41,
+    "category": "Approach",
+    "skill": "spike",
+    "title": "Slow-to-Fast Approach Step Rhythm",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Horizontal root and ankle velocity increases progressively across the 3-step or 4-step sequence, peaking on the penultimate step.",
+    "tip": "Start your first approach step controlled and accelerate smoothly into an explosive final two-step plant.",
+    "source": "USA Volleyball CAP Level I Manual"
+  },
+  {
+    "id": 42,
+    "category": "Approach",
+    "skill": "spike",
+    "title": "Long Explosive Penultimate Stride",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Ankle-to-ankle stride distance on the penultimate step exceeds 1.1x hip height while root height lowers.",
+    "tip": "Drive hard off your prior step to lengthen the penultimate stride and drop your hips before takeoff.",
+    "source": "Science of Coaching Volleyball"
+  },
+  {
+    "id": 43,
+    "category": "Approach",
+    "skill": "spike",
+    "title": "Full Double Arm Back-Swing",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftElbow",
+      "rightElbow",
+      "leftWrist",
+      "rightWrist",
+      "root"
+    ],
+    "metric": "Both elbows and wrists swing behind the root vertical line with shoulder extension >= 45 deg behind torso.",
+    "tip": "Sweep both straight arms fully behind your hips on the penultimate step to load upward jump momentum.",
+    "source": "FIVB Coaches Manual"
+  },
+  {
+    "id": 44,
+    "category": "Approach",
+    "skill": "spike",
+    "title": "Angled Block-Foot Braking Plant",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Lead block-foot ankle lands ahead of knee with tibia angled 15-30 deg backward relative to vertical.",
+    "tip": "Plant your block foot firmly heel-to-toe in front of your hips to convert horizontal speed into vertical lift.",
+    "source": "USA Volleyball CAP Level II Manual"
+  },
+  {
+    "id": 45,
+    "category": "Approach",
+    "skill": "spike",
+    "title": "Optimal Hip-Load Squat Depth",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Knee flexion reaches 95-115 deg and hip flexion 80-100 deg at the lowest plant frame.",
+    "tip": "Sink into an athletic quarter-to-half squat at your plant without collapsing your chest toward your knees.",
+    "source": "The Art of Coaching Volleyball"
+  },
+  {
+    "id": 46,
+    "category": "Approach",
+    "skill": "spike",
+    "title": "Full Ankle Plantarflexion Takeoff",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle",
+      "leftShoulder",
+      "rightShoulder"
+    ],
+    "metric": "Ankle angle extends >= 135 deg at toe-off synchronously with upward shoulder elevation.",
+    "tip": "Push forcefully through the balls of both feet until your ankles fully extend as your arms drive upward.",
+    "source": "Science of Coaching Volleyball"
+  },
+  {
+    "id": 47,
+    "category": "Approach",
+    "skill": "spike",
+    "title": "Excessive Forward Broad-Jump Drift",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Horizontal root displacement from takeoff to peak exceeds 0.6x standing height, drifting toward the net.",
+    "tip": "Brake harder with your closing block foot so your jump goes straight up instead of drifting into the net.",
+    "source": "Karch Kiraly's Championship Volleyball"
+  },
+  {
+    "id": 48,
+    "category": "Approach",
+    "skill": "spike",
+    "title": "Premature Jump Before Arm Load",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftElbow",
+      "rightElbow",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Ankles leave floor before wrists pass hip level upward, decoupling arm swing from leg drive.",
+    "tip": "Wait for the set to peak and sync your upward arm drive with leg extension before leaving the floor.",
+    "source": "USA Volleyball CAP Level I Manual"
+  },
+  {
+    "id": 49,
+    "category": "Approach",
+    "skill": "spike",
+    "title": "Choppy Short Penultimate Step",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Penultimate ankle-to-ankle distance is < 0.8x hip height with minimal vertical root drop.",
+    "tip": "Open up your second-to-last step so you build horizontal speed and sink cleanly into your jump.",
+    "source": "FIVB Coaches Manual"
+  },
+  {
+    "id": 50,
+    "category": "Approach",
+    "skill": "spike",
+    "title": "Shallow Arm Back-Swing Load",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftElbow",
+      "rightElbow",
+      "leftWrist",
+      "rightWrist",
+      "root"
+    ],
+    "metric": "Wrists fail to clear behind the root vertical line (< 20 deg shoulder extension) during plant.",
+    "tip": "Reach both arms farther behind your hips during your penultimate step to add vertical jump power.",
+    "source": "The Art of Coaching Volleyball"
+  },
+  {
+    "id": 51,
+    "category": "Attack",
+    "skill": "spike",
+    "title": "High Elbow Bow-and-Arrow Draw",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftElbow",
+      "rightElbow",
+      "leftWrist",
+      "rightWrist"
+    ],
+    "metric": "At peak draw, hitting elbow stays at or above shoulder height with elbow flexion 75-105 deg.",
+    "tip": "Pull your hitting elbow high and back like drawing a bow before whipping your forearm forward.",
+    "source": "USA Volleyball CAP Level II Manual"
+  },
+  {
+    "id": 52,
+    "category": "Attack",
+    "skill": "spike",
+    "title": "Non-Hitting Guide Arm Pull-Down",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftElbow",
+      "rightElbow",
+      "leftWrist",
+      "rightWrist",
+      "root"
+    ],
+    "metric": "Non-hitting wrist drops rapidly from above shoulder height toward the torso midline as hitting arm accelerates.",
+    "tip": "Track the ball with your guide hand, then tuck that arm firmly into your ribs to initiate your swing.",
+    "source": "Karch Kiraly's Championship Volleyball"
+  },
+  {
+    "id": 53,
+    "category": "Attack",
+    "skill": "spike",
+    "title": "Sequential Hip-to-Shoulder Trunk Torque",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftHip",
+      "rightHip",
+      "root"
+    ],
+    "metric": "Hip line rotates toward net before shoulder line follows, creating >= 20 deg hip-shoulder separation.",
+    "tip": "Open your shoulders to the setter at takeoff, then snap your hips and chest through sequentially to generate power.",
+    "source": "Science of Coaching Volleyball"
+  },
+  {
+    "id": 54,
+    "category": "Attack",
+    "skill": "spike",
+    "title": "Contact Ahead of Hitting Shoulder",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftWrist",
+      "rightWrist",
+      "leftHip",
+      "rightHip",
+      "root"
+    ],
+    "metric": "At ball contact, hitting wrist sits horizontally 10-25 cm forward of the hitting shoulder-to-hip axis.",
+    "tip": "Keep your approach behind the ball so you strike it slightly in front of your hitting shoulder.",
+    "source": "FIVB Coaches Manual"
+  },
+  {
+    "id": 55,
+    "category": "Attack",
+    "skill": "spike",
+    "title": "Straight Attacking Elbow at Peak",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftElbow",
+      "rightElbow",
+      "leftWrist",
+      "rightWrist"
+    ],
+    "metric": "Hitting elbow angle extends to 165-180 deg at the highest wrist contact point.",
+    "tip": "Reach as high as possible with a long, straight hitting arm to contact the ball at your peak.",
+    "source": "USA Volleyball CAP Level I Manual"
+  },
+  {
+    "id": 56,
+    "category": "Attack",
+    "skill": "spike",
+    "title": "Balanced Two-Foot Soft Landing",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Both ankles contact floor within 0.05 s of each other with symmetric knee flexion >= 110 deg.",
+    "tip": "Land softly on the balls of both feet with bent knees to protect your joints and stay ready.",
+    "source": "USA Volleyball CAP Level I Manual"
+  },
+  {
+    "id": 57,
+    "category": "Attack",
+    "skill": "spike",
+    "title": "Dropping Under the Ball",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftWrist",
+      "rightWrist",
+      "root",
+      "leftHip",
+      "rightHip"
+    ],
+    "metric": "At contact, hitting wrist lies vertically over or behind the shoulder-hip axis (<= 0 cm forward).",
+    "tip": "Adjust your final two steps backward so the set stays in front of your hitting shoulder at contact.",
+    "source": "The Art of Coaching Volleyball"
+  },
+  {
+    "id": 58,
+    "category": "Attack",
+    "skill": "spike",
+    "title": "Stiff Wrist Without Topspin Snap",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "leftElbow",
+      "rightElbow",
+      "leftWrist",
+      "rightWrist"
+    ],
+    "metric": "Wrist remains rigid inline with forearm post-contact without rapid downward flexion relative to elbow.",
+    "tip": "Keep your hand relaxed and snap your wrist briskly over the top of the ball to create sharp downward topspin.",
+    "source": "Karch Kiraly's Championship Volleyball"
+  },
+  {
+    "id": 59,
+    "category": "Attack",
+    "skill": "spike",
+    "title": "Low Dropped Hitting Elbow Draw",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftElbow",
+      "rightElbow",
+      "leftWrist",
+      "rightWrist"
+    ],
+    "metric": "During arm draw, hitting elbow drops more than 10 deg below the shoulder line.",
+    "tip": "Keep your hitting elbow lifted at or above shoulder height during your draw to preserve reach and power.",
+    "source": "Coaching Volleyball: Building a Winning Team"
+  },
+  {
+    "id": 60,
+    "category": "Attack",
+    "skill": "spike",
+    "title": "Flat Arm-Only Swing Without Torque",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftHip",
+      "rightHip",
+      "root"
+    ],
+    "metric": "Shoulder-to-hip alignment stays nearly parallel (< 10 deg separation) throughout arm acceleration.",
+    "tip": "Rotate your torso open at takeoff so your core and shoulder rotation power the swing instead of just your arm.",
+    "source": "Science of Coaching Volleyball"
+  },
+  {
+    "id": 61,
+    "category": "Blocking",
+    "skill": "block",
+    "title": "Hands Loaded High at Shoulders",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftElbow",
+      "rightElbow",
+      "leftWrist",
+      "rightWrist"
+    ],
+    "metric": "wrists at or above shoulder height with elbows bent 70-100 deg before jump",
+    "tip": "Keep your hands loaded high in front of your shoulders so they press straight over the net without winding up.",
+    "source": "USA Volleyball CAP Level I Manual"
+  },
+  {
+    "id": 62,
+    "category": "Blocking",
+    "skill": "block",
+    "title": "Balanced Shuffle and Crossover Footwork",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "hips stay within 5 deg vertical shift while trailing ankle drives past lead ankle on wide crossover",
+    "tip": "Use quick shuffle steps for short adjustments and a dynamic crossover step to close long distances cleanly.",
+    "source": "FIVB Coaches Manual"
+  },
+  {
+    "id": 63,
+    "category": "Blocking",
+    "skill": "block",
+    "title": "Synchronized Vertical Jump Timing",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle",
+      "leftWrist",
+      "rightWrist"
+    ],
+    "metric": "knee flexion 110-125 deg at load extending vertically with horizontal hip drift under 10% torso height",
+    "tip": "Jump straight up slightly after the hitter leaves the floor so your peak block height matches contact.",
+    "source": "The Volleyball Coaching Bible (AVCA)"
+  },
+  {
+    "id": 64,
+    "category": "Blocking",
+    "skill": "block",
+    "title": "Eye-On-Hitter Visual Tracking",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "nose",
+      "neck",
+      "leftShoulder",
+      "rightShoulder",
+      "root"
+    ],
+    "metric": "nose-to-neck vector aligns toward hitter shoulder while torso stays square to net within 15 deg",
+    "tip": "Track the hitter's approach angle and hitting shoulder rather than staring solely at the ball.",
+    "source": "The Volleyball Coaching Bible, Vol. II (Hugh McCutcheon)"
+  },
+  {
+    "id": 65,
+    "category": "Blocking",
+    "skill": "block",
+    "title": "Full Arm Penetration Over Net",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftElbow",
+      "rightElbow",
+      "leftWrist",
+      "rightWrist",
+      "root"
+    ],
+    "metric": "shoulder-elbow-wrist angle 165-180 deg with arms angled 15-25 deg forward past hip vertical line",
+    "tip": "Press your arms and shoulders aggressively across the plane of the net to take away the hitter's sharp angles.",
+    "source": "USA Volleyball CAP Level II Manual"
+  },
+  {
+    "id": 66,
+    "category": "Blocking",
+    "skill": "block",
+    "title": "Thumbs-Up Fingers Spread Handwall",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftElbow",
+      "rightElbow",
+      "leftWrist",
+      "rightWrist"
+    ],
+    "metric": "wrist spacing <= 1.2x shoulder width with parallel forearms and wrists tilted 10-20 deg inward",
+    "tip": "Spread your fingers wide with thumbs pointing up and hands slightly angled inward to deflect balls back into the opponent's court.",
+    "source": "FIVB Coaches Manual"
+  },
+  {
+    "id": 67,
+    "category": "Blocking",
+    "skill": "block",
+    "title": "Dropping Elbows Before Jump",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftElbow",
+      "rightElbow",
+      "leftWrist",
+      "rightWrist",
+      "root"
+    ],
+    "metric": "wrists drop below elbow and hip height before takeoff with elbow flexion > 130 deg",
+    "tip": "Eliminate the downward arm swing before jumping so you do not lose time or touch the net on the way up.",
+    "source": "USA Volleyball CAP Level I Manual"
+  },
+  {
+    "id": 68,
+    "category": "Blocking",
+    "skill": "block",
+    "title": "Swinging Arms Sideways Reaching",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftElbow",
+      "rightElbow",
+      "leftWrist",
+      "rightWrist"
+    ],
+    "metric": "wrist horizontal span > 1.5x shoulder width with asymmetric left-right elbow angles > 20 deg",
+    "tip": "Move your feet to get in front of the hitter instead of lunging and swiping sideways with your arms.",
+    "source": "The Volleyball Coaching Bible (AVCA)"
+  },
+  {
+    "id": 69,
+    "category": "Blocking",
+    "skill": "block",
+    "title": "Broad-Jumping Forward Into Net",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "horizontal ankle-to-hip displacement > 25% of standing height between takeoff and landing",
+    "tip": "Stop your lateral and forward momentum with a strong plant step so you jump straight vertically rather than drifting into the net.",
+    "source": "Volleyball Skills & Drills (AVCA)"
+  },
+  {
+    "id": 70,
+    "category": "Blocking",
+    "skill": "block",
+    "title": "Wide Wrist Gap Between Hands",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftWrist",
+      "rightWrist"
+    ],
+    "metric": "inter-wrist horizontal distance > 1.4x shoulder width at peak block extension",
+    "tip": "Keep your hands tight enough that a volleyball cannot pass between them when pressing over the net.",
+    "source": "FIVB Coaches Manual"
+  },
+  {
+    "id": 71,
+    "category": "Net Play",
+    "skill": "net_play",
+    "title": "Closing the Double-Block Seam",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftWrist",
+      "rightWrist",
+      "leftHip",
+      "rightHip",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "inside shoulder and ankle align within 0.3x torso height of pin blocker while torso stays square to net",
+    "tip": "Drive your inside hip and shoulder tight against your teammate to seal the seam without colliding midair.",
+    "source": "USA Volleyball CAP Level II Manual"
+  },
+  {
+    "id": 72,
+    "category": "Net Play",
+    "skill": "net_play",
+    "title": "Balanced Two-Foot Net Landing",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle",
+      "root"
+    ],
+    "metric": "both ankles contact within 0.1s with symmetric knee flexion 120-140 deg and hip tilt under 8 deg",
+    "tip": "Absorb your landing evenly on both feet with soft knees to protect your joints and stay ready to transition.",
+    "source": "FIVB Coaches Manual"
+  },
+  {
+    "id": 73,
+    "category": "Net Play",
+    "skill": "net_play",
+    "title": "Quick Pivot Transition Off Net",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "neck",
+      "leftShoulder",
+      "rightShoulder",
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "torso rotates 120-180 deg away from net within 0.5s of landing as outside ankle steps back into court",
+    "tip": "Open up and pivot off the net immediately upon landing so you are available for a quick transition approach.",
+    "source": "The Volleyball Coaching Bible, Vol. II (Hugh McCutcheon)"
+  },
+  {
+    "id": 74,
+    "category": "Net Play",
+    "skill": "net_play",
+    "title": "Staying Clear of Centerline",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle",
+      "root"
+    ],
+    "metric": "lead ankle and foot remain behind net vertical plane with knee-over-ankle angle < 15 deg forward",
+    "tip": "Control your momentum on approach and landing so your feet never cross completely under the net into the opponent's space.",
+    "source": "USA Volleyball CAP Level I Manual"
+  },
+  {
+    "id": 75,
+    "category": "Net Play",
+    "skill": "net_play",
+    "title": "Low Compact Hitter Coverage Posture",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "neck",
+      "leftShoulder",
+      "rightShoulder",
+      "leftElbow",
+      "rightElbow",
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee"
+    ],
+    "metric": "knee flexion 95-115 deg with torso pitched 30-45 deg forward and elbows tucked ahead of hips",
+    "tip": "Drop low and stay balanced behind your attacker with hands out front to dig sharp block deflections.",
+    "source": "The Volleyball Coaching Bible (AVCA)"
+  },
+  {
+    "id": 76,
+    "category": "Net Play",
+    "skill": "net_play",
+    "title": "High-Elbow Joust Press Strength",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftElbow",
+      "rightElbow",
+      "leftWrist",
+      "rightWrist",
+      "root"
+    ],
+    "metric": "elbows held >= 150 deg near shoulder plane with wrists stacked tight and torso braced vertically",
+    "tip": "Keep your elbows locked high and press straight through the center of the ball with both hands on a tight joust.",
+    "source": "Volleyball Systems & Strategies (AVCA)"
+  },
+  {
+    "id": 77,
+    "category": "Net Play",
+    "skill": "net_play",
+    "title": "Uncontrolled Net-Touch Deceleration",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "neck",
+      "leftShoulder",
+      "rightShoulder",
+      "leftElbow",
+      "rightElbow",
+      "leftWrist",
+      "rightWrist",
+      "root"
+    ],
+    "metric": "torso leans > 20 deg past vertical after jump or trailing wrist drops through net plane during recoil",
+    "tip": "Pull your hands straight back down toward your chest before turning off the net to avoid costly net-touch violations.",
+    "source": "USA Volleyball CAP Level I Manual"
+  },
+  {
+    "id": 78,
+    "category": "Net Play",
+    "skill": "net_play",
+    "title": "Floating Drift Under Tight Ball",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "root horizontal velocity > 15% of standing height per second past takeoff toward net plane",
+    "tip": "Brake cleanly behind your takeoff spot instead of drifting under the ball and risking a centerline or landing collision.",
+    "source": "FIVB Coaches Manual"
+  },
+  {
+    "id": 79,
+    "category": "Net Play",
+    "skill": "net_play",
+    "title": "Open Seam Between Adjacent Blockers",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftWrist",
+      "rightWrist",
+      "root"
+    ],
+    "metric": "lateral gap between inside wrist and adjacent blocker plane > 1.0x ball diameter at peak height",
+    "tip": "Commit to closing all the way to your teammate's shoulder rather than stopping short and leaving a seam for the hitter.",
+    "source": "USA Volleyball CAP Level II Manual"
+  },
+  {
+    "id": 80,
+    "category": "Net Play",
+    "skill": "net_play",
+    "title": "Stiff Single-Foot Off-Balance Landing",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle",
+      "root"
+    ],
+    "metric": "one ankle strikes > 0.15s earlier with knee flexion > 155 deg and lateral pelvic tilt > 12 deg",
+    "tip": "Keep your core engaged midair so you land squarely on two feet rather than crashing onto one stiff leg.",
+    "source": "Volleyball Skills & Drills (AVCA)"
+  },
+  {
+    "id": 81,
+    "category": "Defense",
+    "skill": "defense",
+    "title": "Wide Perimeter Read Stance",
+    "polarity": "good",
+    "weight": 2,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Ankle width 1.3-1.7x shoulder width with knee flexion 105-125 deg.",
+    "tip": "Hold a wide, balanced base outside your shoulders so you can push explosively in any direction.",
+    "source": "USA Volleyball CAP Level I Manual"
+  },
+  {
+    "id": 82,
+    "category": "Defense",
+    "skill": "defense",
+    "title": "Weight on Balls of Feet",
+    "polarity": "good",
+    "weight": 2,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Shoulder and knee X-midpoints sit anterior to ankle X-midpoint; ankle dorsiflexion <75 deg.",
+    "tip": "Keep your nose ahead of your toes with light heels so your first step fires immediately.",
+    "source": "Karch Kiraly's Championship Volleyball"
+  },
+  {
+    "id": 83,
+    "category": "Defense",
+    "skill": "dig",
+    "title": "Low Center of Gravity",
+    "polarity": "good",
+    "weight": 2,
+    "joints": [
+      "neck",
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Root-to-ankle height <0.55x standing height with hip and knee angles 90-115 deg.",
+    "tip": "Sink your hips below ball trajectory early to dig upward without standing out of your stance.",
+    "source": "FIVB Coaches Manual"
+  },
+  {
+    "id": 84,
+    "category": "Defense",
+    "skill": "dig",
+    "title": "Arms Neutral Outside Knees",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftElbow",
+      "rightElbow",
+      "leftWrist",
+      "rightWrist",
+      "leftKnee",
+      "rightKnee"
+    ],
+    "metric": "Elbows and wrists stay outside knee X-span before contact with elbow angle 130-160 deg.",
+    "tip": "Keep hands loose outside your knees until the hitter swings so your platform forms cleanly in front.",
+    "source": "The Art of Coaching Volleyball"
+  },
+  {
+    "id": 85,
+    "category": "Defense",
+    "skill": "defense",
+    "title": "Stillness at Hitter Contact",
+    "polarity": "good",
+    "weight": 2,
+    "joints": [
+      "nose",
+      "neck",
+      "root",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Root and nose displacement <0.05 body-heights/frame within +/-3 frames of hitter contact.",
+    "tip": "Arrive at your read spot early and pause completely at attacker contact to prevent false steps.",
+    "source": "USA Volleyball CAP Level II Manual"
+  },
+  {
+    "id": 86,
+    "category": "Defense",
+    "skill": "dig",
+    "title": "Forward Pursuit Angle",
+    "polarity": "good",
+    "weight": 2,
+    "joints": [
+      "neck",
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Torso leans 25-40 deg forward from vertical as root moves toward ball landing zone.",
+    "tip": "Drive your chest and hips forward through the ball rather than lunging sideways past the play.",
+    "source": "Volleyball Systems & Strategies (USA Volleyball)"
+  },
+  {
+    "id": 87,
+    "category": "Defense",
+    "skill": "dig",
+    "title": "Lunging Upright Into Contact",
+    "polarity": "bad",
+    "weight": 2,
+    "joints": [
+      "nose",
+      "neck",
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Torso angle <15 deg from vertical while ankle stride exceeds 1.6x shoulder width.",
+    "tip": "Drop your back knee and hinge forward at the hips instead of popping your chest upright on wide digs.",
+    "source": "The Art of Coaching Volleyball"
+  },
+  {
+    "id": 88,
+    "category": "Defense",
+    "skill": "defense",
+    "title": "Heels Locked Defensive Stance",
+    "polarity": "bad",
+    "weight": 2,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Shoulder midpoint sits behind hip-ankle vertical line with knee flexion >150 deg.",
+    "tip": "Shift your chest over your knees and unlock your ankles so you are never trapped flat-footed.",
+    "source": "Coaching Volleyball Technical & Tactical Skills (ASEP)"
+  },
+  {
+    "id": 89,
+    "category": "Defense",
+    "skill": "dig",
+    "title": "Uncontrolled Overextended Dig Platform",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "neck",
+      "leftShoulder",
+      "rightShoulder",
+      "leftElbow",
+      "rightElbow",
+      "leftWrist",
+      "rightWrist",
+      "root"
+    ],
+    "metric": "Wrists rise above shoulder Y-level or elbow flexion shifts >25 deg during platform contact.",
+    "tip": "Lock a quiet, extended platform from the shoulders and absorb pace with your legs instead of swinging.",
+    "source": "FIVB Coaches Manual"
+  },
+  {
+    "id": 90,
+    "category": "Defense",
+    "skill": "defense",
+    "title": "Drifting Through Hitter Swing",
+    "polarity": "bad",
+    "weight": 2,
+    "joints": [
+      "nose",
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Horizontal root travel >0.12 body-heights during +/-3 frames of attacker contact.",
+    "tip": "Finish your defensive footwork before the attacker contacts the ball so your eyes and base stay quiet.",
+    "source": "USA Volleyball CAP Level II Manual"
+  },
+  {
+    "id": 91,
+    "category": "Rally IQ",
+    "skill": "transition",
+    "title": "Quick Post-Contact Recovery Step",
+    "polarity": "good",
+    "weight": 2,
+    "joints": [
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Root accelerates toward transition lane within 0.35s post-contact via immediate split-step.",
+    "tip": "Immediately push off your dig or cover spot back into an athletic ready stance for the next play.",
+    "source": "USA Volleyball CAP Level II Manual"
+  },
+  {
+    "id": 92,
+    "category": "Rally IQ",
+    "skill": "rally",
+    "title": "Spine Posture Stability",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "nose",
+      "neck",
+      "leftShoulder",
+      "rightShoulder",
+      "root",
+      "leftHip",
+      "rightHip"
+    ],
+    "metric": "Neck-to-root vector keeps <10 deg flexion variance across consecutive rally transitions.",
+    "tip": "Keep your core braced and chest tall between contacts so your platform and approach stay repeatable.",
+    "source": "Championship Behaviors (Hugh McCutcheon)"
+  },
+  {
+    "id": 93,
+    "category": "Rally IQ",
+    "skill": "rally",
+    "title": "Bilateral Balance Symmetry",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Left-right shoulder and hip Y-levels differ <0.04 body-heights with root centered over ankles.",
+    "tip": "Distribute weight evenly across both feet during read steps so you can break equally left or right.",
+    "source": "FIVB Coaches Manual"
+  },
+  {
+    "id": 94,
+    "category": "Rally IQ",
+    "skill": "rally",
+    "title": "Square Torso-to-Hip Alignment",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "neck",
+      "leftShoulder",
+      "rightShoulder",
+      "root",
+      "leftHip",
+      "rightHip"
+    ],
+    "metric": "Shoulder axis stays within 10 deg of hip axis orientation during read and transition phases.",
+    "tip": "Square your hips and shoulders together toward the ball source so force transfers cleanly through midline.",
+    "source": "USA Volleyball CAP Level I Manual"
+  },
+  {
+    "id": 95,
+    "category": "Rally IQ",
+    "skill": "transition",
+    "title": "Rapid Transition Bounce",
+    "polarity": "good",
+    "weight": 2,
+    "joints": [
+      "root",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Root dips 0.05-0.12 body-heights and rebounds within 0.25s when switching rally roles.",
+    "tip": "Use a quick, rhythmic hop as the ball crosses the net to reload your ankles for approach or defense.",
+    "source": "The Art of Coaching Volleyball"
+  },
+  {
+    "id": 96,
+    "category": "Rally IQ",
+    "skill": "rally",
+    "title": "Head Tracking Continuity",
+    "polarity": "good",
+    "weight": 1,
+    "joints": [
+      "nose",
+      "neck",
+      "leftShoulder",
+      "rightShoulder"
+    ],
+    "metric": "Nose orientation tracks within +/-20 deg of ball trajectory across pass-set-hit phases.",
+    "tip": "Keep your eyes and chin smoothly tracking from pass to setter to hitter without dropping your gaze.",
+    "source": "Karch Kiraly's Championship Volleyball"
+  },
+  {
+    "id": 97,
+    "category": "Rally IQ",
+    "skill": "spacing",
+    "title": "Teammate Silhouette Spacing Overlap",
+    "polarity": "bad",
+    "weight": 2,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "root",
+      "leftHip",
+      "rightHip"
+    ],
+    "metric": "Horizontal root separation from nearest teammate <1.5x shoulder width with overlapping torso spans.",
+    "tip": "Open clear passing and defensive lanes by holding at least two shoulder-widths from nearby teammates.",
+    "source": "Volleyball Systems & Strategies (USA Volleyball)"
+  },
+  {
+    "id": 98,
+    "category": "Rally IQ",
+    "skill": "rally",
+    "title": "Fatigued Thoracolumbar Slouching",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "nose",
+      "neck",
+      "leftShoulder",
+      "rightShoulder",
+      "root",
+      "leftHip",
+      "rightHip"
+    ],
+    "metric": "Neck drops anterior to root vertical with upper-back flexion >35 deg during read phases.",
+    "tip": "Reset your breath, lift your sternum, and set your shoulder blades back between long rallies.",
+    "source": "Championship Behaviors (Hugh McCutcheon)"
+  },
+  {
+    "id": 99,
+    "category": "Rally IQ",
+    "skill": "transition",
+    "title": "Stagnant Post-Contact Freeze",
+    "polarity": "bad",
+    "weight": 2,
+    "joints": [
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee",
+      "leftAnkle",
+      "rightAnkle"
+    ],
+    "metric": "Root horizontal velocity remains <0.1 body-heights/sec for >0.6s after contact completion.",
+    "tip": "Never admire your pass or dig; rebound immediately out of contact into your offensive or coverage lane.",
+    "source": "The Art of Coaching Volleyball"
+  },
+  {
+    "id": 100,
+    "category": "Rally IQ",
+    "skill": "rally",
+    "title": "Asymmetric Torso-Hip Twist",
+    "polarity": "bad",
+    "weight": 1,
+    "joints": [
+      "leftShoulder",
+      "rightShoulder",
+      "root",
+      "leftHip",
+      "rightHip",
+      "leftKnee",
+      "rightKnee"
+    ],
+    "metric": "Projected shoulder-to-hip width ratio shifts >25% with >0.08 body-height lateral hip tilt.",
+    "tip": "Move your feet to face the target instead of twisting your upper body off an unbalanced hip.",
+    "source": "Coaching Volleyball Technical & Tactical Skills (ASEP)"
+  }
+]
