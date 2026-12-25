@@ -1,0 +1,2082 @@
+[
+  {
+    "id": "serve-01",
+    "name": "Toss Window Holds",
+    "skill": "serve",
+    "level": "beginner",
+    "players": { "min": 1, "max": 16 },
+    "minutes": 8,
+    "equipment": ["volleyballs"],
+    "setup": "Each player stands on the end line with a ball and enough space to toss without hitting a neighbor.",
+    "steps": [
+      "Hold the ball in the non-hitting hand at about waist height.",
+      "Toss the ball a short distance above the hitting shoulder and let it drop into the same hand.",
+      "Repeat until the toss lands in a consistent window in front of the hitting shoulder.",
+      "Finish five clean tosses in a row before adding a swing without contact."
+    ],
+    "coachingCues": [
+      "Toss with a quiet hand, not a flick of the wrist.",
+      "Keep the toss in front so the hitting arm can reach up and through."
+    ],
+    "commonMistakes": [
+      "Tossing the ball behind the head.",
+      "Tossing so high that the player drifts under it."
+    ],
+    "makeEasier": "Toss from a kneeling position so the player can focus only on hand path.",
+    "makeHarder": "Add a full arm swing and freeze at contact height without hitting the ball."
+  },
+  {
+    "id": "serve-02",
+    "name": "Underhand Line Serves",
+    "skill": "serve",
+    "level": "beginner",
+    "players": { "min": 2, "max": 16 },
+    "minutes": 10,
+    "equipment": ["volleyballs", "court"],
+    "setup": "Servers stand behind the end line. A partner or target player stands in the opposite court.",
+    "steps": [
+      "Start with feet staggered and the ball held in front of the body.",
+      "Step forward and swing the hitting arm from back to front like a pendulum.",
+      "Contact the lower half of the ball and send it over the net into the court.",
+      "Rotate after five serves so every player gets turns serving and tracking."
+    ],
+    "coachingCues": [
+      "Step toward the target as the arm swings.",
+      "Watch the ball all the way to contact."
+    ],
+    "commonMistakes": [
+      "Slapping the ball with a bent wrist.",
+      "Standing square and losing the forward step."
+    ],
+    "makeEasier": "Serve from inside the court, closer to the net.",
+    "makeHarder": "Call a left, middle, or right target before each serve."
+  },
+  {
+    "id": "serve-03",
+    "name": "Standing Float Contact",
+    "skill": "serve",
+    "level": "beginner",
+    "players": { "min": 2, "max": 14 },
+    "minutes": 12,
+    "equipment": ["volleyballs", "court"],
+    "setup": "Players serve from behind the end line to partners in the opposite court.",
+    "steps": [
+      "Use the practiced toss window.",
+      "Contact the middle of the ball with a firm, flat hand.",
+      "Stop the hand soon after contact so the ball floats rather than spinning hard.",
+      "Aim for the deep half of the court and count successful serves out of ten."
+    ],
+    "coachingCues": [
+      "Hit through the center of the ball.",
+      "Finish tall; do not collapse the hitting shoulder."
+    ],
+    "commonMistakes": [
+      "Brushing the side of the ball and creating unwanted spin.",
+      "Reaching down on the ball and driving it into the net."
+    ],
+    "makeEasier": "Allow serves from the attack line until contact is consistent.",
+    "makeHarder": "Require the serve to land past the attack line."
+  },
+  {
+    "id": "serve-04",
+    "name": "Serve and Switch Lanes",
+    "skill": "serve",
+    "level": "beginner",
+    "players": { "min": 6, "max": 18 },
+    "minutes": 12,
+    "equipment": ["volleyballs", "court"],
+    "setup": "Split the court into three serving lanes. Servers line up behind each lane. Passers wait on the other side.",
+    "steps": [
+      "The first server in each lane serves one ball.",
+      "After the serve, the server jogs to the passing side and becomes a passer.",
+      "The passer who played the ball rotates to the serving line.",
+      "Keep one ball moving in each lane so waiting time stays short."
+    ],
+    "coachingCues": [
+      "Call the lane before serving.",
+      "Move immediately after contact so the next player can step in."
+    ],
+    "commonMistakes": [
+      "Watching the serve instead of rotating.",
+      "Serving before the passer is ready."
+    ],
+    "makeEasier": "Use one lane only and walk the rotation.",
+    "makeHarder": "Award a point only if the serve lands in the called lane."
+  },
+  {
+    "id": "serve-05",
+    "name": "Short and Deep Targets",
+    "skill": "serve",
+    "level": "club",
+    "players": { "min": 4, "max": 16 },
+    "minutes": 14,
+    "equipment": ["volleyballs", "court", "flat markers"],
+    "setup": "Place markers for a short zone near the attack line and a deep zone near the end line on the receiving side.",
+    "steps": [
+      "The coach or a partner calls short or deep before the toss.",
+      "The server uses the same toss and contact, changing only the finish and aim.",
+      "A successful serve lands in the called zone and stays in bounds.",
+      "Servers stay until they hit two called targets, then rotate."
+    ],
+    "coachingCues": [
+      "Keep the toss the same even when the target changes.",
+      "For a short serve, finish the hand sooner; for a deep serve, finish through the ball."
+    ],
+    "commonMistakes": [
+      "Changing the toss when the target changes.",
+      "Aiming short by hitting the ball weakly into the net."
+    ],
+    "makeEasier": "Use only the deep target for a full round.",
+    "makeHarder": "Add left and right halves so each call names both depth and side."
+  },
+  {
+    "id": "serve-06",
+    "name": "Jump Float Approach",
+    "skill": "serve",
+    "level": "club",
+    "players": { "min": 3, "max": 12 },
+    "minutes": 14,
+    "equipment": ["volleyballs", "court"],
+    "setup": "Servers start several steps behind the end line with room for a short approach.",
+    "steps": [
+      "Take a controlled two- or three-step approach toward the end line.",
+      "Toss during the last steps so the ball is in front at takeoff.",
+      "Jump, contact the ball with a firm hand, and land on both feet inside the court.",
+      "Reset fully before the next attempt."
+    ],
+    "coachingCues": [
+      "Jump up, not into the court.",
+      "Land balanced before turning to watch the serve."
+    ],
+    "commonMistakes": [
+      "Crossing the end line before contact.",
+      "Tossing too far forward and reaching on the way down."
+    ],
+    "makeEasier": "Practice the approach and toss with no jump.",
+    "makeHarder": "Require the serve to clear the net and land past the attack line."
+  },
+  {
+    "id": "serve-07",
+    "name": "Serve After a Pass",
+    "skill": "serve",
+    "level": "club",
+    "players": { "min": 6, "max": 14 },
+    "minutes": 15,
+    "equipment": ["volleyballs", "court"],
+    "setup": "One player starts as a passer on the receiving side. After playing a free ball, that player runs around to serve.",
+    "steps": [
+      "A coach or teammate tosses a free ball to the passer.",
+      "The passer plays the ball to a target, then sprints to the serving line.",
+      "The player serves within a few seconds of arriving, using the same routine as a calm serve.",
+      "Rotate so each player experiences the pass-to-serve change."
+    ],
+    "coachingCues": [
+      "Breathe once and restart the serving routine.",
+      "Do not rush the toss just because the run felt hurried."
+    ],
+    "commonMistakes": [
+      "Serving before the feet are set.",
+      "Dropping the toss after the sprint."
+    ],
+    "makeEasier": "Walk to the serving line instead of sprinting.",
+    "makeHarder": "Require the serve to go to a called zone after the run."
+  },
+  {
+    "id": "serve-08",
+    "name": "Topspin Window Serves",
+    "skill": "serve",
+    "level": "varsity",
+    "players": { "min": 3, "max": 12 },
+    "minutes": 15,
+    "equipment": ["volleyballs", "court"],
+    "setup": "Servers work from the end line. A target area is marked deep in the opposite court.",
+    "steps": [
+      "Toss slightly higher and a bit more in front than a float serve.",
+      "Contact the ball with an open hand and snap the wrist over the top.",
+      "Send the ball on a downward path into the deep target.",
+      "Track misses: net, long, or wide, and adjust one thing at a time."
+    ],
+    "coachingCues": [
+      "Brush up the back of the ball, then close over it.",
+      "Keep the hitting shoulder high through contact."
+    ],
+    "commonMistakes": [
+      "Hitting the ball flat and sending it long.",
+      "Tossing too low and contacting on the way down."
+    ],
+    "makeEasier": "Serve topspin from inside the end line.",
+    "makeHarder": "Alternate float and topspin on coach call without changing the pre-serve routine."
+  },
+  {
+    "id": "serve-09",
+    "name": "Pressure Serve Series",
+    "skill": "serve",
+    "level": "varsity",
+    "players": { "min": 6, "max": 14 },
+    "minutes": 16,
+    "equipment": ["volleyballs", "court", "score sheet"],
+    "setup": "One server faces a full serve-receive group. The rest of the team tracks score.",
+    "steps": [
+      "The server must make three legal serves in a row to finish the series.",
+      "A miss resets the count to zero.",
+      "After a completed series, a new server steps in.",
+      "Passers play every ball so the server sees a real receive shape."
+    ],
+    "coachingCues": [
+      "Use the same routine on serve three as on serve one.",
+      "Pick a target before the toss, not during the swing."
+    ],
+    "commonMistakes": [
+      "Changing mechanics after a miss.",
+      "Serving only to the weakest passer without a plan."
+    ],
+    "makeEasier": "Require two legal serves in a row.",
+    "makeHarder": "The three serves must land in two different called zones."
+  },
+  {
+    "id": "serve-10",
+    "name": "Seam Serve Challenge",
+    "skill": "serve",
+    "level": "varsity",
+    "players": { "min": 6, "max": 14 },
+    "minutes": 15,
+    "equipment": ["volleyballs", "court"],
+    "setup": "A three-person receive unit sets up. Servers aim at the seams between passers rather than at a single player.",
+    "steps": [
+      "The receive unit holds a base position.",
+      "The server picks a seam and serves to that space.",
+      "A serve scores if it lands in the seam or forces a late call between passers.",
+      "Rotate servers after five attempts and rotate the receive unit after a full round."
+    ],
+    "coachingCues": [
+      "Look at the space, then trust the swing.",
+      "Keep the serve legal first; a seam miss that goes out does not score."
+    ],
+    "commonMistakes": [
+      "Aiming so close to the sideline that the serve goes out.",
+      "Telegraphing the target by staring at one passer."
+    ],
+    "makeEasier": "Use two passers and one wide seam.",
+    "makeHarder": "The receive unit may shift one step after the toss, so the server must hold the target late."
+  },
+  {
+    "id": "receive-01",
+    "name": "Ready Position Freeze",
+    "skill": "receive",
+    "level": "beginner",
+    "players": { "min": 2, "max": 18 },
+    "minutes": 8,
+    "equipment": ["none required"],
+    "setup": "Players spread out on one half of the court with space to move.",
+    "steps": [
+      "Start tall, then drop into a receive stance with knees bent and weight on the balls of the feet.",
+      "Hold the platform in front of the body.",
+      "On a clap, freeze. On the next clap, shuffle two steps and freeze again.",
+      "Check that the chest stays quiet and the platform stays in front."
+    ],
+    "coachingCues": [
+      "Bend the knees more than the waist.",
+      "Keep the hands together before the ball arrives."
+    ],
+    "commonMistakes": [
+      "Standing upright until the last moment.",
+      "Letting the platform swing across the body."
+    ],
+    "makeEasier": "Hold the stance without moving.",
+    "makeHarder": "Add a short drop step before the freeze."
+  },
+  {
+    "id": "receive-02",
+    "name": "Self Toss Platform Pass",
+    "skill": "receive",
+    "level": "beginner",
+    "players": { "min": 1, "max": 16 },
+    "minutes": 10,
+    "equipment": ["volleyballs"],
+    "setup": "Each player has a ball and space to pass to self.",
+    "steps": [
+      "Toss the ball a short distance in front of the body.",
+      "Move the feet so the ball arrives at the midline.",
+      "Pass the ball upward with a firm platform and catch it.",
+      "Repeat, aiming for a quiet platform and a high, catchable pass."
+    ],
+    "coachingCues": [
+      "Move the feet first, then form the platform.",
+      "Angle the platform toward the target, not toward the floor."
+    ],
+    "commonMistakes": [
+      "Swinging the arms like a hit.",
+      "Passing the ball off the wrists instead of the forearms."
+    ],
+    "makeEasier": "Catch a tossed ball on the platform without sending it back up.",
+    "makeHarder": "Pass to self three times before catching."
+  },
+  {
+    "id": "receive-03",
+    "name": "Partner Toss and Pass",
+    "skill": "receive",
+    "level": "beginner",
+    "players": { "min": 2, "max": 16 },
+    "minutes": 12,
+    "equipment": ["volleyballs"],
+    "setup": "Partners stand several meters apart. One tosses, the other passes back.",
+    "steps": [
+      "The tosser sends an easy underhand toss to the passer.",
+      "The passer moves behind the ball and passes it back to the tosser's hands.",
+      "After ten passes, partners switch roles.",
+      "Keep the tosses high enough that the passer has time to move."
+    ],
+    "coachingCues": [
+      "Call the ball early.",
+      "Finish with the platform facing the partner."
+    ],
+    "commonMistakes": [
+      "Reaching with the arms while the feet stay still.",
+      "Passing before the feet stop."
+    ],
+    "makeEasier": "Toss directly to the passer's midline.",
+    "makeHarder": "Toss one step to the left or right so the passer must shuffle."
+  },
+  {
+    "id": "receive-04",
+    "name": "Three-Person Pass Circle",
+    "skill": "receive",
+    "level": "beginner",
+    "players": { "min": 3, "max": 18 },
+    "minutes": 12,
+    "equipment": ["volleyballs"],
+    "setup": "Groups of three form a triangle. One player starts with the ball.",
+    "steps": [
+      "Player A tosses to Player B.",
+      "Player B passes to Player C.",
+      "Player C catches and starts the next round.",
+      "Rotate the starting player so everyone tosses, passes, and catches."
+    ],
+    "coachingCues": [
+      "Square the hips to the next target before contact.",
+      "Use a medium pass height so the next player can read it."
+    ],
+    "commonMistakes": [
+      "Passing while still turned toward the previous player.",
+      "Sending a low, fast ball that the next player cannot handle."
+    ],
+    "makeEasier": "Allow a catch between each pass.",
+    "makeHarder": "Keep the ball alive with passes only for five contacts."
+  },
+  {
+    "id": "receive-05",
+    "name": "Seam Call Passing",
+    "skill": "receive",
+    "level": "club",
+    "players": { "min": 4, "max": 14 },
+    "minutes": 14,
+    "equipment": ["volleyballs", "court"],
+    "setup": "Two or three passers stand in serve-receive positions. A coach or server sends balls toward the seams.",
+    "steps": [
+      "Passers start in base.",
+      "The ball is served or tossed toward a seam.",
+      "The passer who can play the ball forward calls it; the other player holds or covers.",
+      "The pass goes to a setter target near the net."
+    ],
+    "coachingCues": [
+      "Call loud and early.",
+      "If you do not call it, stay out of the play and cover."
+    ],
+    "commonMistakes": [
+      "Both passers stopping and watching the ball drop.",
+      "Calling late after already moving away."
+    ],
+    "makeEasier": "Use tossed balls and pre-assign the seam.",
+    "makeHarder": "Use live serves and score only passes that reach the setter target."
+  },
+  {
+    "id": "receive-06",
+    "name": "Deep Serve Drop Step",
+    "skill": "receive",
+    "level": "club",
+    "players": { "min": 3, "max": 12 },
+    "minutes": 14,
+    "equipment": ["volleyballs", "court"],
+    "setup": "Passers start in a normal receive spot. Servers or tossers send balls deep toward the end line.",
+    "steps": [
+      "Read the deep ball early.",
+      "Drop step and turn the hips so the passer can move backward without crossing the feet.",
+      "Pass the ball forward to the setter target.",
+      "Recover to base after each ball."
+    ],
+    "coachingCues": [
+      "Open the hips first, then run.",
+      "Keep the platform in front even when moving back."
+    ],
+    "commonMistakes": [
+      "Backpedaling with a high chest and late platform.",
+      "Letting the ball drop behind the body."
+    ],
+    "makeEasier": "Toss deep balls with a high arc.",
+    "makeHarder": "Mix short and deep serves so the passer cannot guess."
+  },
+  {
+    "id": "receive-07",
+    "name": "Pass to the Setter Window",
+    "skill": "receive",
+    "level": "club",
+    "players": { "min": 5, "max": 14 },
+    "minutes": 15,
+    "equipment": ["volleyballs", "court", "hoop or floor marker"],
+    "setup": "Place a target at the setter's usual spot. Passers receive serves and try to deliver the ball into that window.",
+    "steps": [
+      "A server starts each ball.",
+      "The passer plays the serve toward the setter target.",
+      "A setter or coach scores the pass as in the window, playable, or out of system.",
+      "Passers rotate after five serves."
+    ],
+    "coachingCues": [
+      "Pass to a spot, not just over the net of your own court.",
+      "Hold the platform through contact so the ball stays off the net."
+    ],
+    "commonMistakes": [
+      "Passing too tight to the net.",
+      "Passing high but far off the setter's path."
+    ],
+    "makeEasier": "Use a larger target area.",
+    "makeHarder": "Count only passes the setter can take with two hands above the forehead."
+  },
+  {
+    "id": "receive-08",
+    "name": "Jump Serve Receive Reads",
+    "skill": "receive",
+    "level": "varsity",
+    "players": { "min": 6, "max": 14 },
+    "minutes": 16,
+    "equipment": ["volleyballs", "court"],
+    "setup": "A jump server works against a full receive unit. Passers start a step deeper than for a standing serve.",
+    "steps": [
+      "Passers read the server's toss and shoulder.",
+      "On contact, they move to the ball with a low platform.",
+      "The first goal is a playable pass; the second goal is the setter window.",
+      "After each serve, passers reset depth based on the next server."
+    ],
+    "coachingCues": [
+      "Watch the server, then the ball.",
+      "Take the ball early if it is dropping in front; give ground if it is driven deep."
+    ],
+    "commonMistakes": [
+      "Standing too close and getting jammed.",
+      "Swinging at a hard serve instead of absorbing it."
+    ],
+    "makeEasier": "Use a standing float until passers read depth well.",
+    "makeHarder": "Mix jump float and jump topspin without announcing the type."
+  },
+  {
+    "id": "receive-09",
+    "name": "Out-of-System Rescue Pass",
+    "skill": "receive",
+    "level": "varsity",
+    "players": { "min": 5, "max": 12 },
+    "minutes": 14,
+    "equipment": ["volleyballs", "court"],
+    "setup": "A coach serves or hits balls that pull passers off their ideal spot. A setter waits to take the second ball.",
+    "steps": [
+      "The first contact is intentionally difficult.",
+      "The passer still tries to send a high ball to a reachable area for the setter.",
+      "The setter takes the second ball and delivers a hittable set.",
+      "Score the rally only if the second contact is attackable."
+    ],
+    "coachingCues": [
+      "When the pass is imperfect, give the setter height and time.",
+      "Do not try a perfect pass from a bad body position."
+    ],
+    "commonMistakes": [
+      "Forcing a low pass toward the usual setter spot.",
+      "Stopping after a poor first contact."
+    ],
+    "makeEasier": "Allow the setter to take the ball anywhere in the front court.",
+    "makeHarder": "Require the setter to stay near the usual release point."
+  },
+  {
+    "id": "receive-10",
+    "name": "Serve Receive Sideout Game",
+    "skill": "receive",
+    "level": "varsity",
+    "players": { "min": 8, "max": 14 },
+    "minutes": 18,
+    "equipment": ["volleyballs", "court", "scoreboard"],
+    "setup": "A serving team plays against a receiving team. Only the receiving team can score.",
+    "steps": [
+      "Each rally starts with a serve.",
+      "The receiving team earns a point only by winning the rally after a legal serve.",
+      "Play to a set number, then switch serving and receiving roles.",
+      "Track how many points came from a first-ball sideout."
+    ],
+    "coachingCues": [
+      "Win the serve first, then run the offense.",
+      "Talk before every serve."
+    ],
+    "commonMistakes": [
+      "Rushing the attack after a shaky pass.",
+      "Going silent on seam balls."
+    ],
+    "makeEasier": "Give the receiving team a point for any three-contact rally they keep alive.",
+    "makeHarder": "A point counts only if the first pass is in the setter window."
+  },
+  {
+    "id": "set-01",
+    "name": "Hand Shape Window",
+    "skill": "set",
+    "level": "beginner",
+    "players": { "min": 1, "max": 18 },
+    "minutes": 8,
+    "equipment": ["volleyballs"],
+    "setup": "Players stand with space around them, each holding a ball.",
+    "steps": [
+      "Form a window with the hands above the forehead, thumbs and index fingers making a triangle.",
+      "Place the ball in the window without letting it rest on the palms.",
+      "Press the ball up a short distance and catch it in the same shape.",
+      "Repeat until the ball leaves the hands evenly."
+    ],
+    "coachingCues": [
+      "Keep the elbows out and the wrists firm but relaxed.",
+      "Contact the ball above the forehead, not in front of the chest."
+    ],
+    "commonMistakes": [
+      "Catching the ball with flat palms.",
+      "Letting one hand push harder than the other."
+    ],
+    "makeEasier": "Hold the shape without tossing the ball.",
+    "makeHarder": "Set the ball to self three times before catching."
+  },
+  {
+    "id": "set-02",
+    "name": "Self Set Ladder",
+    "skill": "set",
+    "level": "beginner",
+    "players": { "min": 1, "max": 16 },
+    "minutes": 10,
+    "equipment": ["volleyballs"],
+    "setup": "Each player has a ball and a clear vertical space.",
+    "steps": [
+      "Set the ball to self at a low height and catch it.",
+      "Set the ball a little higher and catch it.",
+      "Continue until the player can control three heights.",
+      "Keep the feet under the body so the set stays vertical."
+    ],
+    "coachingCues": [
+      "Extend the legs and arms together.",
+      "Watch the ball into the hands."
+    ],
+    "commonMistakes": [
+      "Setting the ball behind the head.",
+      "Slapping the ball with stiff arms."
+    ],
+    "makeEasier": "Catch every self set.",
+    "makeHarder": "Keep five self sets alive without a catch."
+  },
+  {
+    "id": "set-03",
+    "name": "Partner Front Sets",
+    "skill": "set",
+    "level": "beginner",
+    "players": { "min": 2, "max": 16 },
+    "minutes": 12,
+    "equipment": ["volleyballs"],
+    "setup": "Partners face each other about four meters apart.",
+    "steps": [
+      "One partner tosses a high ball.",
+      "The other player moves under it and sets it back to the partner's hands.",
+      "After ten sets, switch roles.",
+      "Keep the sets high enough for the partner to move and catch or set again."
+    ],
+    "coachingCues": [
+      "Get the feet to the ball before the hands go up.",
+      "Finish with both hands pointing toward the target."
+    ],
+    "commonMistakes": [
+      "Setting while drifting backward.",
+      "Sending a low, fast set that the partner cannot handle."
+    ],
+    "makeEasier": "Stand closer together.",
+    "makeHarder": "Both partners set without catching."
+  },
+  {
+    "id": "set-04",
+    "name": "Back Set Introduction",
+    "skill": "set",
+    "level": "beginner",
+    "players": { "min": 2, "max": 12 },
+    "minutes": 12,
+    "equipment": ["volleyballs"],
+    "setup": "The setter stands with a partner behind them and another partner in front to toss.",
+    "steps": [
+      "The front partner tosses a high ball to the setter.",
+      "The setter contacts the ball above the forehead and sends it backward to the rear partner.",
+      "The rear partner catches the ball and returns it to the tosser.",
+      "Rotate roles after a short round."
+    ],
+    "coachingCues": [
+      "Keep the hips facing the tosser; move the ball with the hands and wrists.",
+      "Release the ball slightly behind the head, not from the lower back."
+    ],
+    "commonMistakes": [
+      "Turning the whole body before contact.",
+      "Pushing the ball with a late, uneven hand."
+    ],
+    "makeEasier": "Catch the back set every time.",
+    "makeHarder": "The rear partner sets the ball back to the front partner."
+  },
+  {
+    "id": "set-05",
+    "name": "Setter Release Footwork",
+    "skill": "set",
+    "level": "club",
+    "players": { "min": 3, "max": 12 },
+    "minutes": 12,
+    "equipment": ["volleyballs", "court"],
+    "setup": "The setter starts in a serve position, then releases to the target near the net after the serve or a coach clap.",
+    "steps": [
+      "Start in the assigned serve or receive spot.",
+      "On the signal, open the hips and move to the setter target.",
+      "Arrive early, stop, and show the hands before the ball arrives.",
+      "A partner tosses a ball for the setter to deliver to an outside target."
+    ],
+    "coachingCues": [
+      "Release as soon as the ball is served.",
+      "Stop the feet before setting."
+    ],
+    "commonMistakes": [
+      "Watching the pass and leaving late.",
+      "Setting while still running."
+    ],
+    "makeEasier": "Walk the release path.",
+    "makeHarder": "Add a live pass so the setter must adjust the last two steps."
+  },
+  {
+    "id": "set-06",
+    "name": "High Ball Location Sets",
+    "skill": "set",
+    "level": "club",
+    "players": { "min": 4, "max": 12 },
+    "minutes": 14,
+    "equipment": ["volleyballs", "court"],
+    "setup": "A passer or coach delivers balls to the setter. Hitters wait at left and right antenna areas without jumping at first.",
+    "steps": [
+      "The setter takes the pass and calls the target.",
+      "Deliver a high outside set that the hitter can catch at the attack line.",
+      "Repeat to the opposite pin.",
+      "Score a set that arrives high enough and close enough for a controlled approach."
+    ],
+    "coachingCues": [
+      "Give the hitter a ball they can see in front of the hitting shoulder.",
+      "Keep the set off the net."
+    ],
+    "commonMistakes": [
+      "Setting too tight and pulling the hitter into the net.",
+      "Setting too far inside so the hitter has no angle."
+    ],
+    "makeEasier": "Use tossed balls instead of passes.",
+    "makeHarder": "The hitter must approach and catch the set at the top of a jump without hitting."
+  },
+  {
+    "id": "set-07",
+    "name": "Jump Set Timing",
+    "skill": "set",
+    "level": "club",
+    "players": { "min": 3, "max": 12 },
+    "minutes": 14,
+    "equipment": ["volleyballs", "court"],
+    "setup": "The setter works near the net. A partner tosses or passes balls high enough to jump.",
+    "steps": [
+      "The setter reads the ball and loads to jump.",
+      "Jump and contact the ball at the highest comfortable point.",
+      "Deliver a front set to a target.",
+      "Land on both feet and recover to the next ball."
+    ],
+    "coachingCues": [
+      "Jump straight up.",
+      "Set at the top, not on the way down."
+    ],
+    "commonMistakes": [
+      "Jumping forward into the net.",
+      "Waiting so long that the set happens while falling."
+    ],
+    "makeEasier": "Practice the jump and catch with no set.",
+    "makeHarder": "Mix front and back jump sets on a partner's call."
+  },
+  {
+    "id": "set-08",
+    "name": "Quick Set Tempo",
+    "skill": "set",
+    "level": "varsity",
+    "players": { "min": 4, "max": 12 },
+    "minutes": 15,
+    "equipment": ["volleyballs", "court"],
+    "setup": "A middle hitter approaches as the setter receives a pass. The set is a short, quick ball in front of the setter.",
+    "steps": [
+      "The middle starts the approach as the pass travels.",
+      "The setter delivers a quick set that meets the hitter above the net.",
+      "The hitter catches or tips the ball to a target.",
+      "Reset and repeat, keeping the tempo the same."
+    ],
+    "coachingCues": [
+      "The setter shows the ball early so the middle can time the jump.",
+      "Keep the quick set off the net and high enough to attack."
+    ],
+    "commonMistakes": [
+      "Setting the quick ball too low.",
+      "The middle jumping before the setter has the pass."
+    ],
+    "makeEasier": "Use a slightly higher and slower quick set.",
+    "makeHarder": "Add an outside hitter so the setter must hold the middle until the last moment."
+  },
+  {
+    "id": "set-09",
+    "name": "Setter Second-Ball Decision",
+    "skill": "set",
+    "level": "varsity",
+    "players": { "min": 5, "max": 12 },
+    "minutes": 15,
+    "equipment": ["volleyballs", "court"],
+    "setup": "The setter receives a pass near the net. Blockers on the other side show either a set-ready or dump-ready look.",
+    "steps": [
+      "The setter takes the pass and reads the other side.",
+      "If the block is late or the dump lane is open, the setter may tip or dump.",
+      "If the hitters are ready and the block is set, the setter delivers an attackable ball.",
+      "Score only legal decisions that stay in play."
+    ],
+    "coachingCues": [
+      "Look over the net after the hands are ready.",
+      "A dump is a choice, not a panic move."
+    ],
+    "commonMistakes": [
+      "Dumping every time the setter is near the net.",
+      "Telegraphing the dump by staring at the open space."
+    ],
+    "makeEasier": "The coach calls set or dump before the pass.",
+    "makeHarder": "The setter must decide after seeing a live block."
+  },
+  {
+    "id": "set-10",
+    "name": "Out-of-System Setting",
+    "skill": "set",
+    "level": "varsity",
+    "players": { "min": 5, "max": 12 },
+    "minutes": 16,
+    "equipment": ["volleyballs", "court"],
+    "setup": "Passes are delivered off the net or deep in the court. The setter must chase and still give a hitter a chance.",
+    "steps": [
+      "A coach or passer sends an imperfect pass.",
+      "The setter moves, squares up as well as possible, and delivers a high set to the most available hitter.",
+      "The hitter attacks or catches based on the quality of the set.",
+      "Score a point when the hitter gets a swing they can control."
+    ],
+    "coachingCues": [
+      "Height buys time when the setter is late.",
+      "Set the hitter who can see the ball, not always the preferred pin."
+    ],
+    "commonMistakes": [
+      "Trying a low, fast set from a bad pass.",
+      "Setting while facing away from the chosen hitter."
+    ],
+    "makeEasier": "Keep the imperfect pass on the setter's side of the court.",
+    "makeHarder": "Add a live block so the setter must also choose the safer pin."
+  },
+  {
+    "id": "attack-01",
+    "name": "Approach Footwork Walkthrough",
+    "skill": "attack",
+    "level": "beginner",
+    "players": { "min": 1, "max": 16 },
+    "minutes": 10,
+    "equipment": ["court"],
+    "setup": "Hitters line up at the left or right pin with room for a full approach.",
+    "steps": [
+      "Walk through the approach: a short first step, a longer second step, and a closing step into a two-foot jump.",
+      "Swing the arms back on the last steps and up on the jump.",
+      "Land on both feet and hold the landing.",
+      "Repeat until the last two steps feel even and balanced."
+    ],
+    "coachingCues": [
+      "The last step closes the feet; it does not cross them.",
+      "Land quietly with knees bent."
+    ],
+    "commonMistakes": [
+      "Taking off from one foot only.",
+      "Drifting under the net on the approach."
+    ],
+    "makeEasier": "Practice only the last two steps and the jump.",
+    "makeHarder": "Add a full approach from farther off the net at a controlled pace."
+  },
+  {
+    "id": "attack-02",
+    "name": "Standing Arm Swing",
+    "skill": "attack",
+    "level": "beginner",
+    "players": { "min": 2, "max": 16 },
+    "minutes": 10,
+    "equipment": ["volleyballs"],
+    "setup": "Partners stand a few meters apart. One tosses, the other hits with a standing swing.",
+    "steps": [
+      "The hitter draws the hitting elbow back and keeps the non-hitting arm up.",
+      "The partner tosses the ball to the hitting shoulder.",
+      "The hitter contacts the ball with an open hand and snaps the wrist.",
+      "Switch roles after ten swings."
+    ],
+    "coachingCues": [
+      "Reach high to the ball.",
+      "Contact the top half of the ball so it travels down."
+    ],
+    "commonMistakes": [
+      "Hitting with a closed fist or stiff wrist.",
+      "Dropping the non-hitting arm and losing balance."
+    ],
+    "makeEasier": "Hit a self-tossed ball into the floor nearby.",
+    "makeHarder": "Hit the ball over a net or line to a partner."
+  },
+  {
+    "id": "attack-03",
+    "name": "Toss and Three-Step Hit",
+    "skill": "attack",
+    "level": "beginner",
+    "players": { "min": 3, "max": 12 },
+    "minutes": 12,
+    "equipment": ["volleyballs", "court"],
+    "setup": "A tosser stands near the net. The hitter starts an approach from off the net.",
+    "steps": [
+      "The tosser sends a high ball near the antenna.",
+      "The hitter times the approach so the jump meets the ball.",
+      "The hitter swings and sends the ball into the opposite court.",
+      "Rotate tosser and hitter after a short round."
+    ],
+    "coachingCues": [
+      "Start the approach as the toss reaches its peak.",
+      "Keep the hitting shoulder open to the court."
+    ],
+    "commonMistakes": [
+      "Starting too early and waiting under the ball.",
+      "Reaching across the body to hit."
+    ],
+    "makeEasier": "Use a standing hit from a tossed ball.",
+    "makeHarder": "Require the hit to land past the attack line."
+  },
+  {
+    "id": "attack-04",
+    "name": "Line and Angle Targets",
+    "skill": "attack",
+    "level": "beginner",
+    "players": { "min": 4, "max": 14 },
+    "minutes": 14,
+    "equipment": ["volleyballs", "court", "flat markers"],
+    "setup": "Mark a line target and an angle target on the opposite court. Hitters attack tossed or set balls.",
+    "steps": [
+      "The coach calls line or angle before the toss.",
+      "The hitter approaches and aims for the called target.",
+      "A hit scores if it lands in the target and stays in.",
+      "Hitters rotate after five swings."
+    ],
+    "coachingCues": [
+      "Turn the hand and shoulder toward the target.",
+      "See the court, then swing."
+    ],
+    "commonMistakes": [
+      "Hitting every ball to the same spot.",
+      "Aiming so close to the line that the ball goes out."
+    ],
+    "makeEasier": "Use large target zones.",
+    "makeHarder": "The target is called after the toss, so the hitter must adjust late."
+  },
+  {
+    "id": "attack-05",
+    "name": "Approach Off a Live Set",
+    "skill": "attack",
+    "level": "club",
+    "players": { "min": 4, "max": 12 },
+    "minutes": 15,
+    "equipment": ["volleyballs", "court"],
+    "setup": "A passer, setter, and hitter work together. The hitter waits for the set before starting the full approach.",
+    "steps": [
+      "The passer delivers a ball to the setter.",
+      "The setter sets the pin.",
+      "The hitter reads the set height and starts the approach.",
+      "The hitter attacks and recovers to a defensive spot."
+    ],
+    "coachingCues": [
+      "Watch the setter's hands, not only the ball.",
+      "Match the approach speed to the set."
+    ],
+    "commonMistakes": [
+      "Starting the approach before the set is released.",
+      "Stopping the approach when the set is a little inside."
+    ],
+    "makeEasier": "Use a tossed set with a consistent height.",
+    "makeHarder": "Mix high and slightly faster sets so the hitter must adjust tempo."
+  },
+  {
+    "id": "attack-06",
+    "name": "Roll Shot Placement",
+    "skill": "attack",
+    "level": "club",
+    "players": { "min": 4, "max": 12 },
+    "minutes": 14,
+    "equipment": ["volleyballs", "court"],
+    "setup": "Hitters attack against a defense that leaves a short zone open. The goal is a controlled off-speed shot, not a full swing.",
+    "steps": [
+      "The hitter approaches with a normal swing fake.",
+      "At contact, the hitter uses a softer hand and places a roll shot into the open short zone.",
+      "Defenders try to play the ball, but the first goal is placement.",
+      "Rotate hitters after five shots."
+    ],
+    "coachingCues": [
+      "Keep the same approach so the shot is hard to read.",
+      "Guide the ball; do not slap it."
+    ],
+    "commonMistakes": [
+      "Slowing the whole approach and revealing the shot.",
+      "Hitting the roll shot into the net."
+    ],
+    "makeEasier": "No defenders; hit to a marked short zone.",
+    "makeHarder": "A defender may close the short zone late, so the hitter must choose swing or shot."
+  },
+  {
+    "id": "attack-07",
+    "name": "Hit Around a Shadow Block",
+    "skill": "attack",
+    "level": "club",
+    "players": { "min": 4, "max": 12 },
+    "minutes": 15,
+    "equipment": ["volleyballs", "court"],
+    "setup": "One or two players stand at the net as a shadow block with hands up. They do not jump into the hitter's path.",
+    "steps": [
+      "The hitter approaches against the shadow block.",
+      "The hitter chooses line or angle based on the open space.",
+      "The block stays still so the hitter can learn to see the court.",
+      "After a round, the shadow block can shift one step before the set."
+    ],
+    "coachingCues": [
+      "Look past the hands to the open court.",
+      "Hit to space, not into the blocker's chest."
+    ],
+    "commonMistakes": [
+      "Staring at the block and losing the target.",
+      "Swinging without adjusting the hand angle."
+    ],
+    "makeEasier": "Use one shadow blocker only.",
+    "makeHarder": "The shadow block jumps with hands, still without contacting the hitter."
+  },
+  {
+    "id": "attack-08",
+    "name": "Tool the High Hands",
+    "skill": "attack",
+    "level": "varsity",
+    "players": { "min": 5, "max": 12 },
+    "minutes": 15,
+    "equipment": ["volleyballs", "court"],
+    "setup": "A live block jumps at the pin. The hitter practices using the block's hands to send the ball out of bounds.",
+    "steps": [
+      "The setter delivers a hittable pin set.",
+      "The block jumps with legal hand position.",
+      "The hitter aims for the outside or top of the block so the ball deflects out.",
+      "Score a tool only when the ball contacts the block and lands out or cannot be played."
+    ],
+    "coachingCues": [
+      "See the block's outside hand.",
+      "A tool is a controlled swing, not a wild miss."
+    ],
+    "commonMistakes": [
+      "Hitting into the middle of a closed block.",
+      "Reaching so far outside that the swing loses power and control."
+    ],
+    "makeEasier": "Use a standing block with hands high.",
+    "makeHarder": "The block can shade line or angle, so the hitter must choose the tool side late."
+  },
+  {
+    "id": "attack-09",
+    "name": "Back Row Approach Path",
+    "skill": "attack",
+    "level": "varsity",
+    "players": { "min": 4, "max": 12 },
+    "minutes": 15,
+    "equipment": ["volleyballs", "court"],
+    "setup": "A back-row hitter starts behind the attack line. The setter delivers a higher back-row set.",
+    "steps": [
+      "The hitter waits behind the attack line.",
+      "On the set, the hitter approaches and jumps from behind the line.",
+      "The hitter attacks and lands without stepping on or over the attack line at takeoff.",
+      "Defenders play the ball if it stays in."
+    ],
+    "coachingCues": [
+      "Take off behind the line.",
+      "Use a slightly higher contact and a controlled swing."
+    ],
+    "commonMistakes": [
+      "Crossing the attack line before takeoff.",
+      "Hitting down into the net from too far back."
+    ],
+    "makeEasier": "Mark the takeoff spot and use a tossed set.",
+    "makeHarder": "Add a live block and require the back-row hit to stay in a called zone."
+  },
+  {
+    "id": "attack-10",
+    "name": "Sideout Hitting Series",
+    "skill": "attack",
+    "level": "varsity",
+    "players": { "min": 8, "max": 14 },
+    "minutes": 18,
+    "equipment": ["volleyballs", "court", "scoreboard"],
+    "setup": "A full receive team faces serves. Hitters must earn points by winning rallies after a serve receive.",
+    "steps": [
+      "Each rally starts with a serve to the hitting team.",
+      "The hitting team runs its offense and tries to score.",
+      "Play a short series, then switch sides.",
+      "Review whether misses came from the pass, the set, or the swing."
+    ],
+    "coachingCues": [
+      "A good swing starts with a playable pass.",
+      "Choose a shot the defense has not taken away."
+    ],
+    "commonMistakes": [
+      "Forcing a hard swing from a poor set.",
+      "Repeating the same shot after the defense adjusts."
+    ],
+    "makeEasier": "Start rallies with a free ball instead of a serve.",
+    "makeHarder": "A point counts only if the first attack is a kill or forces a broken play."
+  },
+  {
+    "id": "block-01",
+    "name": "Net Ready Hands",
+    "skill": "block",
+    "level": "beginner",
+    "players": { "min": 2, "max": 16 },
+    "minutes": 8,
+    "equipment": ["court"],
+    "setup": "Players stand a short step from the net with space between them.",
+    "steps": [
+      "Start with feet shoulder width and hands at chest height.",
+      "On a clap, press the hands up above the net without touching the net.",
+      "Hold the shape, then return to ready.",
+      "Repeat, checking that the hands stay in front of the shoulders."
+    ],
+    "coachingCues": [
+      "Show the hands early.",
+      "Keep the elbows in a strong, slightly bent shape."
+    ],
+    "commonMistakes": [
+      "Reaching the hands back behind the head.",
+      "Touching or leaning on the net."
+    ],
+    "makeEasier": "Practice the hand press away from the net.",
+    "makeHarder": "Add a small jump with the hand press and a balanced landing."
+  },
+  {
+    "id": "block-02",
+    "name": "Shuffle and Press",
+    "skill": "block",
+    "level": "beginner",
+    "players": { "min": 2, "max": 14 },
+    "minutes": 10,
+    "equipment": ["court"],
+    "setup": "Blockers start in the middle of the net. A coach points left or right.",
+    "steps": [
+      "Shuffle two steps in the pointed direction without crossing the feet.",
+      "Stop, square to the net, and press the hands up.",
+      "Return to the middle and repeat the other way.",
+      "Keep the chest facing the net the whole time."
+    ],
+    "coachingCues": [
+      "Move the feet first, then press.",
+      "Stop under control before the hands go up."
+    ],
+    "commonMistakes": [
+      "Crossing the feet and losing balance.",
+      "Pressing the hands while still moving sideways."
+    ],
+    "makeEasier": "Take one shuffle step only.",
+    "makeHarder": "Add a jump after the stop."
+  },
+  {
+    "id": "block-03",
+    "name": "Mirror the Hitter",
+    "skill": "block",
+    "level": "beginner",
+    "players": { "min": 2, "max": 12 },
+    "minutes": 12,
+    "equipment": ["volleyballs", "court"],
+    "setup": "A hitter on one side tosses and catches a ball at the net. The blocker mirrors the hitter's position.",
+    "steps": [
+      "The hitter moves along the net with the ball.",
+      "The blocker shuffles to stay in front of the hitter.",
+      "When the hitter shows the ball high, the blocker presses the hands.",
+      "Switch roles after a short round."
+    ],
+    "coachingCues": [
+      "Watch the hitter's shoulders and the ball.",
+      "Stay square; do not turn and run along the net."
+    ],
+    "commonMistakes": [
+      "Watching only the ball and arriving late.",
+      "Reaching over the net before the hitter contacts the ball."
+    ],
+    "makeEasier": "The hitter moves slowly and pauses before showing the ball.",
+    "makeHarder": "The hitter can fake one way and show the ball the other way."
+  },
+  {
+    "id": "block-04",
+    "name": "Soft Toss Block Touch",
+    "skill": "block",
+    "level": "beginner",
+    "players": { "min": 2, "max": 12 },
+    "minutes": 12,
+    "equipment": ["volleyballs", "court"],
+    "setup": "A partner on the other side tosses a ball softly over the net. The blocker jumps and redirects it down.",
+    "steps": [
+      "The tosser sends a high, slow ball near the net.",
+      "The blocker times the jump and presses the hands over the net.",
+      "The blocker redirects the ball down into the tosser's court.",
+      "Land, recover, and repeat."
+    ],
+    "coachingCues": [
+      "Press through the ball; do not swat down with the wrists only.",
+      "Land on both feet and stay off the net."
+    ],
+    "commonMistakes": [
+      "Jumping too early and falling as the ball arrives.",
+      "Swinging the arms instead of pressing."
+    ],
+    "makeEasier": "Block without jumping.",
+    "makeHarder": "The tosser can place the ball slightly left or right of the blocker."
+  },
+  {
+    "id": "block-05",
+    "name": "Read the Setter Release",
+    "skill": "block",
+    "level": "club",
+    "players": { "min": 4, "max": 12 },
+    "minutes": 14,
+    "equipment": ["volleyballs", "court"],
+    "setup": "A setter on the other side receives a pass and sets left or right. Blockers start in base and move after reading the setter.",
+    "steps": [
+      "Blockers watch the setter's hands and shoulders.",
+      "When the set goes to a pin, the pin blocker closes and the middle helps if time allows.",
+      "The block jumps as the hitter swings.",
+      "Reset to base after each ball."
+    ],
+    "coachingCues": [
+      "See the setter, then the hitter.",
+      "Leave on the set, not on the hitter's jump."
+    ],
+    "commonMistakes": [
+      "Guessing a side before the set.",
+      "Watching the passer and missing the setter."
+    ],
+    "makeEasier": "The setter calls the side out loud.",
+    "makeHarder": "Add a middle attacker so the block cannot always leave early."
+  },
+  {
+    "id": "block-06",
+    "name": "Close the Seam",
+    "skill": "block",
+    "level": "club",
+    "players": { "min": 4, "max": 12 },
+    "minutes": 14,
+    "equipment": ["volleyballs", "court"],
+    "setup": "Two blockers work together at the net. A hitter attacks the pin. The goal is a closed two-person block with no gap.",
+    "steps": [
+      "The outside blocker sets the line or angle by coach call.",
+      "The middle blocker closes to the outside blocker.",
+      "Both jump together and press.",
+      "Check the seam after landing and repeat."
+    ],
+    "coachingCues": [
+      "The outside blocker arrives first and sets the wall.",
+      "The middle closes the inside shoulder, not a step away."
+    ],
+    "commonMistakes": [
+      "Leaving a gap between the two blockers.",
+      "Jumping at different times."
+    ],
+    "makeEasier": "Practice the close with no hitter.",
+    "makeHarder": "The hitter can swing line or angle, and the outside blocker must set the wall late."
+  },
+  {
+    "id": "block-07",
+    "name": "Swing Block Timing",
+    "skill": "block",
+    "level": "club",
+    "players": { "min": 3, "max": 12 },
+    "minutes": 14,
+    "equipment": ["volleyballs", "court"],
+    "setup": "A hitter uses a full approach. The blocker practices jumping with the hitter, not before.",
+    "steps": [
+      "The blocker watches the hitter's approach and arm swing.",
+      "The blocker jumps as the hitter leaves the floor.",
+      "Press the hands and land balanced.",
+      "Repeat, adjusting if the blocker is early or late."
+    ],
+    "coachingCues": [
+      "Jump with the hitter.",
+      "Stay tall in the air; do not drift into the net."
+    ],
+    "commonMistakes": [
+      "Jumping on the hitter's first step.",
+      "Waiting until the ball is already past the hands."
+    ],
+    "makeEasier": "Use a slower approach.",
+    "makeHarder": "Mix quick and high sets so the timing changes."
+  },
+  {
+    "id": "block-08",
+    "name": "Three-Person Block Shift",
+    "skill": "block",
+    "level": "varsity",
+    "players": { "min": 6, "max": 12 },
+    "minutes": 16,
+    "equipment": ["volleyballs", "court"],
+    "setup": "Three blockers face a setter and two or three hitters. The offense can set any front-row attacker.",
+    "steps": [
+      "Blockers start in base.",
+      "On the set, they shift to the attacker and form the best available block.",
+      "The middle helps on pin sets when the tempo allows.",
+      "After the play, blockers recover and talk about who took which hitter."
+    ],
+    "coachingCues": [
+      "Talk before the serve and after the set.",
+      "A late help block is better than two players on one hitter and none on another."
+    ],
+    "commonMistakes": [
+      "All three blockers chasing the first movement they see.",
+      "Leaving the middle open on a quick set."
+    ],
+    "makeEasier": "Limit the offense to two hitters.",
+    "makeHarder": "Add a back-row attack so the block must also respect a second tempo."
+  },
+  {
+    "id": "block-09",
+    "name": "Block Then Release",
+    "skill": "block",
+    "level": "varsity",
+    "players": { "min": 6, "max": 12 },
+    "minutes": 15,
+    "equipment": ["volleyballs", "court"],
+    "setup": "Blockers face an attack. After landing, they must leave the net and become available for the next offensive play.",
+    "steps": [
+      "The blocker jumps and lands.",
+      "The blocker turns off the net and moves to an approach path or coverage spot.",
+      "A coach tosses a free ball so the team can set and attack.",
+      "The former blocker must be ready to hit or cover on that next ball."
+    ],
+    "coachingCues": [
+      "Land, then leave.",
+      "Do not watch the blocked ball and forget the next play."
+    ],
+    "commonMistakes": [
+      "Standing at the net after the block.",
+      "Turning into the net instead of opening to the court."
+    ],
+    "makeEasier": "Walk off the net after the block.",
+    "makeHarder": "The next set can go to the player who just blocked."
+  },
+  {
+    "id": "block-10",
+    "name": "Block Touch Scoring",
+    "skill": "block",
+    "level": "varsity",
+    "players": { "min": 8, "max": 14 },
+    "minutes": 18,
+    "equipment": ["volleyballs", "court", "scoreboard"],
+    "setup": "Two teams play short rallies. The blocking team earns extra credit for a legal block touch that leads to a playable ball.",
+    "steps": [
+      "Play a normal rally.",
+      "A block stuff scores two. A block touch that the defense can play scores one.",
+      "A net touch or illegal reach scores zero and ends the rally.",
+      "Play to a set score, then switch."
+    ],
+    "coachingCues": [
+      "Hands firm, wrists strong.",
+      "A touch that keeps the ball alive is still a win for the block."
+    ],
+    "commonMistakes": [
+      "Reaching over early and touching the net.",
+      "Turning the hands away and deflecting the ball out."
+    ],
+    "makeEasier": "Count any legal block touch as a point.",
+    "makeHarder": "Only stuff blocks count, and the offense may tip or tool."
+  },
+  {
+    "id": "defense-01",
+    "name": "Athletic Base Hold",
+    "skill": "defense",
+    "level": "beginner",
+    "players": { "min": 2, "max": 18 },
+    "minutes": 8,
+    "equipment": ["none required"],
+    "setup": "Players spread out in the back court with space to move.",
+    "steps": [
+      "Drop into a defensive base with knees bent, chest slightly forward, and hands ready.",
+      "Hold the position while breathing normally.",
+      "On a clap, shuffle left or right and rebuild the base.",
+      "Check that the heels can still lift and the player is not sitting straight down."
+    ],
+    "coachingCues": [
+      "Stay low enough to move, not so low that you cannot react.",
+      "Keep the hands in front of the body."
+    ],
+    "commonMistakes": [
+      "Standing tall between balls.",
+      "Locking the knees."
+    ],
+    "makeEasier": "Hold the base without moving.",
+    "makeHarder": "Add a drop step and recovery after each shuffle."
+  },
+  {
+    "id": "defense-02",
+    "name": "Kneel and Recover",
+    "skill": "defense",
+    "level": "beginner",
+    "players": { "min": 2, "max": 16 },
+    "minutes": 10,
+    "equipment": ["volleyballs", "optional mats"],
+    "setup": "Players work on a clear floor. Mats may be used for comfort. This is a controlled recovery drill, not a diving contest.",
+    "steps": [
+      "Start in a defensive base.",
+      "On a toss to the side, drop one knee, play or catch the ball, and stand back up.",
+      "Reset the base before the next ball.",
+      "Keep the movement slow and controlled."
+    ],
+    "coachingCues": [
+      "Get low with control.",
+      "Stand up ready for the next ball."
+    ],
+    "commonMistakes": [
+      "Falling sideways without a plan to recover.",
+      "Looking down and losing the ball."
+    ],
+    "makeEasier": "Catch the ball from a kneel without a toss.",
+    "makeHarder": "Play the ball up to a partner after the kneel."
+  },
+  {
+    "id": "defense-03",
+    "name": "Dig a Tossed Ball",
+    "skill": "defense",
+    "level": "beginner",
+    "players": { "min": 2, "max": 16 },
+    "minutes": 12,
+    "equipment": ["volleyballs"],
+    "setup": "A partner tosses or hits a soft ball toward the defender. The defender digs it up.",
+    "steps": [
+      "The defender starts in base.",
+      "The partner sends a medium ball toward the defender.",
+      "The defender moves behind the ball and digs it high to a target.",
+      "Switch roles after ten balls."
+    ],
+    "coachingCues": [
+      "Move the feet, then angle the platform.",
+      "Dig the ball up, not forward into the floor."
+    ],
+    "commonMistakes": [
+      "Swinging at the ball.",
+      "Waiting for the ball with straight legs."
+    ],
+    "makeEasier": "Catch the tossed ball at platform height.",
+    "makeHarder": "The partner can send the ball one step to either side."
+  },
+  {
+    "id": "defense-04",
+    "name": "Sideline Pursuit Dig",
+    "skill": "defense",
+    "level": "beginner",
+    "players": { "min": 3, "max": 12 },
+    "minutes": 12,
+    "equipment": ["volleyballs", "court"],
+    "setup": "The defender starts in the middle of the back court. Balls are tossed toward the sideline.",
+    "steps": [
+      "Read the toss and open the hips toward the sideline.",
+      "Move under control and dig the ball back toward the middle of the court.",
+      "Recover to base after each ball.",
+      "Keep the pursuit inside the court; do not run into walls or benches."
+    ],
+    "coachingCues": [
+      "Turn and run; do not shuffle the whole way if the ball is wide.",
+      "Play the ball back into the court."
+    ],
+    "commonMistakes": [
+      "Reaching with one arm while the feet stay put.",
+      "Digging the ball out of bounds."
+    ],
+    "makeEasier": "Toss closer to the defender.",
+    "makeHarder": "Mix middle and sideline tosses so the defender must read first."
+  },
+  {
+    "id": "defense-05",
+    "name": "Tip Coverage Circle",
+    "skill": "defense",
+    "level": "club",
+    "players": { "min": 4, "max": 12 },
+    "minutes": 14,
+    "equipment": ["volleyballs", "court"],
+    "setup": "A hitter tips over the net. Defenders cover the short area behind the block and the middle of the court.",
+    "steps": [
+      "Defenders start in base and watch the hitter.",
+      "On a tip, the nearest defender moves forward and plays the ball high.",
+      "Other defenders cover the space the first defender left.",
+      "Reset after each tip."
+    ],
+    "coachingCues": [
+      "Read tip when the hitter's arm slows down.",
+      "Play the first ball high enough for a teammate to set."
+    ],
+    "commonMistakes": [
+      "Staying deep on a tip.",
+      "Two defenders chasing the same short ball."
+    ],
+    "makeEasier": "The hitter calls tip before contact.",
+    "makeHarder": "The hitter can swing or tip without a call."
+  },
+  {
+    "id": "defense-06",
+    "name": "Line Dig Reading",
+    "skill": "defense",
+    "level": "club",
+    "players": { "min": 4, "max": 12 },
+    "minutes": 14,
+    "equipment": ["volleyballs", "court"],
+    "setup": "A line defender starts near the sideline. A hitter attacks from the opposite pin.",
+    "steps": [
+      "The defender watches the hitter's shoulder and approach.",
+      "On a line swing, the defender holds or moves slightly to the line and digs.",
+      "The ball is played high toward the setter area.",
+      "Rotate defenders after a short series."
+    ],
+    "coachingCues": [
+      "See the hitter, then the ball.",
+      "Stay available on the line until the ball is clearly going elsewhere."
+    ],
+    "commonMistakes": [
+      "Leaving the line before the hitter swings.",
+      "Turning away from a hard line shot."
+    ],
+    "makeEasier": "The hitter hits only line shots at medium speed.",
+    "makeHarder": "The hitter can go line or angle, and the defender must read the swing."
+  },
+  {
+    "id": "defense-07",
+    "name": "Crosscourt Dig Angle",
+    "skill": "defense",
+    "level": "club",
+    "players": { "min": 4, "max": 12 },
+    "minutes": 14,
+    "equipment": ["volleyballs", "court"],
+    "setup": "A crosscourt defender starts deeper than the line defender. Hitters attack from the opposite pin.",
+    "steps": [
+      "The defender reads a crosscourt swing.",
+      "The defender moves to the ball and digs it high to the middle of the court.",
+      "If the swing is tipped or blocked, the defender adjusts forward or holds.",
+      "Recover to the starting spot after each ball."
+    ],
+    "coachingCues": [
+      "Give yourself room to move forward or back.",
+      "Angle the platform to the middle, not to the sideline."
+    ],
+    "commonMistakes": [
+      "Standing too close to the net on a hard crosscourt swing.",
+      "Digging the ball toward the antenna."
+    ],
+    "makeEasier": "Use coach-hit balls at a steady speed.",
+    "makeHarder": "Add a block so the defender must read deflection as well as the swing."
+  },
+  {
+    "id": "defense-08",
+    "name": "Emergency Floor Save",
+    "skill": "defense",
+    "level": "varsity",
+    "players": { "min": 3, "max": 12 },
+    "minutes": 12,
+    "equipment": ["volleyballs", "court", "optional mats"],
+    "setup": "Use a clear floor and optional mats. Players practice a controlled emergency save only after they can recover safely. No player is asked to dive onto a hard or crowded floor.",
+    "steps": [
+      "The coach tosses a ball just out of normal reach.",
+      "The defender uses a low, controlled save with one or two hands and immediately recovers.",
+      "A teammate plays the saved ball if it stays up.",
+      "Stop the drill if landings become uncontrolled."
+    ],
+    "coachingCues": [
+      "Save the ball only if the path is clear.",
+      "Get back to the feet as soon as the ball is played."
+    ],
+    "commonMistakes": [
+      "Diving when a shuffle would reach the ball.",
+      "Staying on the floor and watching the next contact."
+    ],
+    "makeEasier": "Play the ball from a kneel or sprawl on a mat.",
+    "makeHarder": "Add a second ball so the defender must recover and play again."
+  },
+  {
+    "id": "defense-09",
+    "name": "Dig After a Block Touch",
+    "skill": "defense",
+    "level": "varsity",
+    "players": { "min": 6, "max": 12 },
+    "minutes": 15,
+    "equipment": ["volleyballs", "court"],
+    "setup": "A block jumps at the net. Hitters swing into the block so defenders must play deflections.",
+    "steps": [
+      "Defenders start in base and watch both the hitter and the block.",
+      "When the ball touches the block, the nearest defender plays it high.",
+      "Other defenders cover tips and balls that clear the block.",
+      "Reset and talk about who had the deflection."
+    ],
+    "coachingCues": [
+      "Expect the ball to change direction off the block.",
+      "Stay low until the ball is clearly past the block."
+    ],
+    "commonMistakes": [
+      "Watching only the hitter and missing the deflection.",
+      "Standing up as soon as the block jumps."
+    ],
+    "makeEasier": "Use soft swings into a standing block.",
+    "makeHarder": "Mix swings, tips, and tools so defenders cannot assume a deflection."
+  },
+  {
+    "id": "defense-10",
+    "name": "Wash Drill Defense",
+    "skill": "defense",
+    "level": "varsity",
+    "players": { "min": 8, "max": 14 },
+    "minutes": 18,
+    "equipment": ["volleyballs", "court"],
+    "setup": "One team defends repeated attacks. They stay on defense until they earn a clean transition point.",
+    "steps": [
+      "The attacking side hits or tips a ball.",
+      "The defense must dig, set, and send a controlled ball back.",
+      "If the defense wins the rally cleanly, they wash off and a new group defends.",
+      "If they fail, they stay and face another ball."
+    ],
+    "coachingCues": [
+      "First contact high, second contact calm.",
+      "Talk on every ball."
+    ],
+    "commonMistakes": [
+      "Trying to end the rally with a wild swing after a poor dig.",
+      "Going silent after a missed dig."
+    ],
+    "makeEasier": "A wash happens after any successful dig and set.",
+    "makeHarder": "The wash requires a kill after the dig."
+  },
+  {
+    "id": "transition-01",
+    "name": "Serve Then Find Base",
+    "skill": "transition",
+    "level": "beginner",
+    "players": { "min": 6, "max": 14 },
+    "minutes": 10,
+    "equipment": ["volleyballs", "court"],
+    "setup": "Players serve, then immediately move to their defensive or receive base on the same side.",
+    "steps": [
+      "The player serves one ball.",
+      "After contact, the player jogs to the assigned base spot.",
+      "A partner on the other side sends a free ball, and the server-turned-defender plays it.",
+      "Rotate so every player serves and then defends."
+    ],
+    "coachingCues": [
+      "Serve, then move.",
+      "Arrive in base before the next ball is played."
+    ],
+    "commonMistakes": [
+      "Watching the serve land and staying on the end line.",
+      "Sprinting without knowing the base spot."
+    ],
+    "makeEasier": "Walk to base after the serve.",
+    "makeHarder": "The free ball is sent quickly, so the player must find base sooner."
+  },
+  {
+    "id": "transition-02",
+    "name": "Pass Then Cover",
+    "skill": "transition",
+    "level": "beginner",
+    "players": { "min": 4, "max": 12 },
+    "minutes": 12,
+    "equipment": ["volleyballs", "court"],
+    "setup": "A passer receives a serve or free ball, then moves to a coverage spot behind the hitter.",
+    "steps": [
+      "The passer plays the first ball to the setter.",
+      "After the pass, the passer moves to a short coverage spot.",
+      "The hitter swings or tips, and the passer is ready for a blocked ball.",
+      "Reset and repeat."
+    ],
+    "coachingCues": [
+      "Pass, then cover.",
+      "Watch the hitter after you finish the pass."
+    ],
+    "commonMistakes": [
+      "Standing still after a good pass.",
+      "Turning away from the net too soon."
+    ],
+    "makeEasier": "Walk to the coverage spot.",
+    "makeHarder": "The hitter can tip, so the passer must read and move again."
+  },
+  {
+    "id": "transition-03",
+    "name": "Dig Then Approach",
+    "skill": "transition",
+    "level": "beginner",
+    "players": { "min": 4, "max": 12 },
+    "minutes": 12,
+    "equipment": ["volleyballs", "court"],
+    "setup": "A player digs a tossed ball, then leaves the dig spot and approaches to hit a later set.",
+    "steps": [
+      "The player digs the first ball high to a teammate.",
+      "The player then moves off the net and starts an approach path.",
+      "A setter delivers a high set, and the player catches or hits it.",
+      "Rotate roles after a short round."
+    ],
+    "coachingCues": [
+      "Finish the dig before you leave.",
+      "Get off the net so the approach has room."
+    ],
+    "commonMistakes": [
+      "Starting the approach before the dig is finished.",
+      "Approaching from too close to the net."
+    ],
+    "makeEasier": "Catch the set after a simple toss instead of a dig.",
+    "makeHarder": "The player must dig, approach, and hit over the net."
+  },
+  {
+    "id": "transition-04",
+    "name": "Land and Leave the Net",
+    "skill": "transition",
+    "level": "beginner",
+    "players": { "min": 3, "max": 12 },
+    "minutes": 10,
+    "equipment": ["court"],
+    "setup": "Players practice a block jump, then leave the net to a ready position.",
+    "steps": [
+      "Jump at the net with hands pressed.",
+      "Land on both feet.",
+      "Open the hips and move two or three steps off the net.",
+      "Show a ready position facing the court."
+    ],
+    "coachingCues": [
+      "Land first, then turn.",
+      "Face the court, not the net, after you leave."
+    ],
+    "commonMistakes": [
+      "Turning in the air and landing off balance.",
+      "Staying at the net after the jump."
+    ],
+    "makeEasier": "Step off the net without jumping.",
+    "makeHarder": "After leaving the net, catch a tossed ball in the court."
+  },
+  {
+    "id": "transition-05",
+    "name": "Setter Release After Serve",
+    "skill": "transition",
+    "level": "club",
+    "players": { "min": 5, "max": 12 },
+    "minutes": 14,
+    "equipment": ["volleyballs", "court"],
+    "setup": "The setter starts in a serve-receive spot, then releases to the net as the serve is contacted.",
+    "steps": [
+      "The opponent serves.",
+      "The setter releases to the target while the pass is in the air.",
+      "The setter takes the pass and sets a hitter.",
+      "After the set, the setter covers or moves to a defensive spot."
+    ],
+    "coachingCues": [
+      "Leave on the serve, not on the pass.",
+      "Be stopped and ready before the pass arrives."
+    ],
+    "commonMistakes": [
+      "Watching the serve and releasing late.",
+      "Setting while still moving."
+    ],
+    "makeEasier": "Use a free ball instead of a serve.",
+    "makeHarder": "The pass may be off the net, so the setter must adjust the last steps."
+  },
+  {
+    "id": "transition-06",
+    "name": "Free Ball Transition",
+    "skill": "transition",
+    "level": "club",
+    "players": { "min": 6, "max": 14 },
+    "minutes": 15,
+    "equipment": ["volleyballs", "court"],
+    "setup": "A coach sends a free ball. The team must pass, set, and attack, then recover for the next ball.",
+    "steps": [
+      "Call the free ball early.",
+      "Pass to the setter, set a hitter, and attack.",
+      "After the attack, every player finds a base for the next free ball.",
+      "Play several balls in a row without a long pause."
+    ],
+    "coachingCues": [
+      "Free ball means attack, but only after a calm pass.",
+      "Recover before you watch the other side."
+    ],
+    "commonMistakes": [
+      "Letting the free ball drop because everyone waits.",
+      "Celebrating the attack and missing the next ball."
+    ],
+    "makeEasier": "Pause between free balls.",
+    "makeHarder": "The coach can send the next free ball as soon as the first rally ends."
+  },
+  {
+    "id": "transition-07",
+    "name": "Down Ball Counterattack",
+    "skill": "transition",
+    "level": "club",
+    "players": { "min": 6, "max": 14 },
+    "minutes": 15,
+    "equipment": ["volleyballs", "court"],
+    "setup": "The other side sends a standing down ball. The defending team must dig, set, and counterattack.",
+    "steps": [
+      "Defenders play the down ball high.",
+      "The setter delivers a hittable ball.",
+      "A hitter attacks the counter.",
+      "The team then recovers to defense in case the rally continues."
+    ],
+    "coachingCues": [
+      "A down ball is a chance to score, not a reason to rush.",
+      "Give the setter a ball they can handle."
+    ],
+    "commonMistakes": [
+      "Swinging at the down ball on the first contact.",
+      "Setting too fast after a deep dig."
+    ],
+    "makeEasier": "Use a tossed down ball with a high arc.",
+    "makeHarder": "The down ball can go to any defender, and the counter must go to a called zone."
+  },
+  {
+    "id": "transition-08",
+    "name": "Out-of-System Counter",
+    "skill": "transition",
+    "level": "varsity",
+    "players": { "min": 6, "max": 14 },
+    "minutes": 16,
+    "equipment": ["volleyballs", "court"],
+    "setup": "The first contact is pulled off the net or deep. The team must still build a counterattack.",
+    "steps": [
+      "Play the difficult first ball high to a reachable setter.",
+      "The setter chooses the hitter who can see the ball.",
+      "The hitter attacks with control.",
+      "Score the rally only if the team gets a real swing."
+    ],
+    "coachingCues": [
+      "Height first, speed second.",
+      "The best hitter is the one who can attack this ball."
+    ],
+    "commonMistakes": [
+      "Forcing the usual pin from a broken play.",
+      "Dumping every out-of-system ball with the setter."
+    ],
+    "makeEasier": "Allow any front-row player to set the second ball.",
+    "makeHarder": "The assigned setter must take the second ball whenever possible."
+  },
+  {
+    "id": "transition-09",
+    "name": "Fast Transition Tempo",
+    "skill": "transition",
+    "level": "varsity",
+    "players": { "min": 6, "max": 14 },
+    "minutes": 16,
+    "equipment": ["volleyballs", "court"],
+    "setup": "The team defends an attack, then must transition quickly into offense before the other side resets.",
+    "steps": [
+      "Defend the first attack.",
+      "Hitters leave the net or the dig spot and start their approaches on the set.",
+      "The setter delivers a faster ball than a free-ball set.",
+      "After the counter, the team recovers to defense again."
+    ],
+    "coachingCues": [
+      "Transition starts when the dig goes up.",
+      "Match the approach to a faster set."
+    ],
+    "commonMistakes": [
+      "Waiting to see a perfect set before leaving the net.",
+      "Approaching at free-ball speed on a quick transition set."
+    ],
+    "makeEasier": "Use a higher, slower transition set.",
+    "makeHarder": "Add a live block on the counterattack."
+  },
+  {
+    "id": "transition-10",
+    "name": "Rally Transition Scoring",
+    "skill": "transition",
+    "level": "varsity",
+    "players": { "min": 8, "max": 14 },
+    "minutes": 18,
+    "equipment": ["volleyballs", "court", "scoreboard"],
+    "setup": "Teams play full rallies. A point is worth more if it comes after a successful transition from defense to offense.",
+    "steps": [
+      "Play a normal rally.",
+      "A point from serve receive scores one.",
+      "A point won after defending an attack and countering scores two.",
+      "Play to a set score and review which transitions broke down."
+    ],
+    "coachingCues": [
+      "Defend first, then become an offense.",
+      "Talk during the change from defense to attack."
+    ],
+    "commonMistakes": [
+      "Stopping after a good dig.",
+      "Leaving the net late and missing the counter."
+    ],
+    "makeEasier": "Count any successful counter that stays in play.",
+    "makeHarder": "The double point counts only if the counter is a kill."
+  },
+  {
+    "id": "conditioning-01",
+    "name": "Court Dynamic Warm-Up",
+    "skill": "conditioning",
+    "level": "beginner",
+    "players": { "min": 1, "max": 18 },
+    "minutes": 8,
+    "equipment": ["court"],
+    "setup": "Players spread out along the sideline with space to move forward.",
+    "steps": [
+      "Walk the length of the court with arm circles.",
+      "Skip lightly, then shuffle sideways, staying under control.",
+      "Add walking lunges only if every player can do them without pain.",
+      "Finish with easy bodyweight squats and ankle rocks."
+    ],
+    "coachingCues": [
+      "Move smoothly; this is a warm-up, not a race.",
+      "Keep landings quiet."
+    ],
+    "commonMistakes": [
+      "Sprinting the warm-up.",
+      "Skipping the slower movements and going straight to jumping."
+    ],
+    "makeEasier": "Use walking versions of every movement.",
+    "makeHarder": "Add a second easy lap with higher knees, still under control."
+  },
+  {
+    "id": "conditioning-02",
+    "name": "Court Line Footwork",
+    "skill": "conditioning",
+    "level": "beginner",
+    "players": { "min": 1, "max": 18 },
+    "minutes": 10,
+    "equipment": ["court"],
+    "setup": "Players use the court lines as paths. Each player needs a clear lane.",
+    "steps": [
+      "Jog to the attack line and backpedal under control to the end line.",
+      "Shuffle along the attack line and back.",
+      "Repeat for a short work period, then rest.",
+      "Keep the head up and the steps small enough to stop safely."
+    ],
+    "coachingCues": [
+      "Stay light on the feet.",
+      "Stop with bent knees, not locked legs."
+    ],
+    "commonMistakes": [
+      "Crossing the feet on the shuffle.",
+      "Backpedaling too fast and stumbling."
+    ],
+    "makeEasier": "Walk the pattern.",
+    "makeHarder": "Add a second round with a short rest between rounds."
+  },
+  {
+    "id": "conditioning-03",
+    "name": "Quiet Jump Landings",
+    "skill": "conditioning",
+    "level": "beginner",
+    "players": { "min": 1, "max": 16 },
+    "minutes": 8,
+    "equipment": ["court"],
+    "setup": "Players stand with space around them on a clear floor.",
+    "steps": [
+      "Jump a small height from two feet.",
+      "Land on both feet with knees bent and hold the landing.",
+      "Reset fully before the next jump.",
+      "Stop if a player cannot land quietly or feels knee pain."
+    ],
+    "coachingCues": [
+      "Land like you are catching your own weight.",
+      "Knees track over the toes."
+    ],
+    "commonMistakes": [
+      "Landing stiff-legged.",
+      "Jumping again before the landing is stable."
+    ],
+    "makeEasier": "Practice the landing from a small hop.",
+    "makeHarder": "Add a quarter turn in the air only after landings are quiet."
+  },
+  {
+    "id": "conditioning-04",
+    "name": "Partner Shadow Shuffle",
+    "skill": "conditioning",
+    "level": "beginner",
+    "players": { "min": 2, "max": 16 },
+    "minutes": 10,
+    "equipment": ["court"],
+    "setup": "Partners face each other a few meters apart. One leads, the other mirrors.",
+    "steps": [
+      "The leader shuffles left or right at a moderate pace.",
+      "The partner mirrors the movement and stays low.",
+      "Switch leaders after a short round.",
+      "Rest between rounds and keep the work playful, not frantic."
+    ],
+    "coachingCues": [
+      "Stay in a ready stance.",
+      "Change direction under control."
+    ],
+    "commonMistakes": [
+      "Standing tall while shuffling.",
+      "Colliding because partners drift forward."
+    ],
+    "makeEasier": "Walk the mirror pattern.",
+    "makeHarder": "The leader can add a short forward or backward step."
+  },
+  {
+    "id": "conditioning-05",
+    "name": "Short Court Intervals",
+    "skill": "conditioning",
+    "level": "club",
+    "players": { "min": 2, "max": 18 },
+    "minutes": 12,
+    "equipment": ["court"],
+    "setup": "Players line up on the end line. Work periods are short, and rest is built in.",
+    "steps": [
+      "Sprint or fast-shuffle to the attack line and stop under control.",
+      "Walk back to the end line.",
+      "Repeat for a small number of trips, then take a full rest.",
+      "Keep the effort high but short; this is not an all-out distance run."
+    ],
+    "coachingCues": [
+      "Stop on balance at the line.",
+      "Use the walk back as recovery."
+    ],
+    "commonMistakes": [
+      "Skipping the walk-back rest.",
+      "Running through the line and losing control."
+    ],
+    "makeEasier": "Jog instead of sprint.",
+    "makeHarder": "Add one extra trip after a full rest, still with controlled stops."
+  },
+  {
+    "id": "conditioning-06",
+    "name": "Approach Jump Repeats",
+    "skill": "conditioning",
+    "level": "club",
+    "players": { "min": 2, "max": 12 },
+    "minutes": 12,
+    "equipment": ["court"],
+    "setup": "Hitters use a clear approach lane. Jumps are repeated with rest, not as a nonstop contest.",
+    "steps": [
+      "Complete a controlled approach and jump.",
+      "Land on both feet and hold the landing.",
+      "Walk back to the start.",
+      "Repeat a small number of times, then rest before another set."
+    ],
+    "coachingCues": [
+      "Quality landings matter more than jump count.",
+      "Stop the set if landings get loud or uneven."
+    ],
+    "commonMistakes": [
+      "Rushing the next approach before recovering.",
+      "Landing on one foot."
+    ],
+    "makeEasier": "Use fewer jumps and a walking approach.",
+    "makeHarder": "Add a second short set after a full rest."
+  },
+  {
+    "id": "conditioning-07",
+    "name": "Lateral Shuffle Rounds",
+    "skill": "conditioning",
+    "level": "club",
+    "players": { "min": 2, "max": 16 },
+    "minutes": 12,
+    "equipment": ["court"],
+    "setup": "Players shuffle between two court lines. Each round is short.",
+    "steps": [
+      "Shuffle from the sideline to the middle and back.",
+      "Stay low and keep the feet from clicking together.",
+      "Rest after each short round.",
+      "Repeat for a few rounds, watching form as fatigue rises."
+    ],
+    "coachingCues": [
+      "Push off the outside foot.",
+      "Keep the chest quiet and the head up."
+    ],
+    "commonMistakes": [
+      "Crossing the feet when tired.",
+      "Standing up between touches of the line."
+    ],
+    "makeEasier": "Shorten the shuffle distance.",
+    "makeHarder": "Add a direction change on a coach clap."
+  },
+  {
+    "id": "conditioning-08",
+    "name": "Receive Movement Circuit",
+    "skill": "conditioning",
+    "level": "varsity",
+    "players": { "min": 3, "max": 12 },
+    "minutes": 14,
+    "equipment": ["volleyballs", "court"],
+    "setup": "Players move through receive spots and play easy tossed balls. The work is continuous but not maximal.",
+    "steps": [
+      "Start in a receive base.",
+      "Move to a tossed ball, pass it, and recover to the next spot.",
+      "Continue for a short circuit, then rest.",
+      "Keep the passes controlled; the goal is movement plus skill, not exhaustion."
+    ],
+    "coachingCues": [
+      "Move with the same stance you use in a match.",
+      "Breathe during the rest, not only at the end."
+    ],
+    "commonMistakes": [
+      "Sprinting so hard that the pass falls apart.",
+      "Skipping recovery between circuits."
+    ],
+    "makeEasier": "Walk between spots and catch the toss.",
+    "makeHarder": "Add one extra ball in the circuit after a full rest."
+  },
+  {
+    "id": "conditioning-09",
+    "name": "Controlled Rally Tempo",
+    "skill": "conditioning",
+    "level": "varsity",
+    "players": { "min": 6, "max": 14 },
+    "minutes": 15,
+    "equipment": ["volleyballs", "court"],
+    "setup": "Teams play cooperative rallies at a steady pace. The goal is repeatable movement, not a sprint to failure.",
+    "steps": [
+      "Start a rally with a free ball.",
+      "Keep the rally alive with controlled contacts.",
+      "After a set time or a set number of rallies, rest.",
+      "Resume only when players can move with good form again."
+    ],
+    "coachingCues": [
+      "Stay in the rally without wild swings.",
+      "Recover between rallies."
+    ],
+    "commonMistakes": [
+      "Turning the drill into uncontrolled chaos.",
+      "Continuing after form breaks down."
+    ],
+    "makeEasier": "Allow one catch per rally.",
+    "makeHarder": "Require three contacts on every ball and a shorter rest."
+  },
+  {
+    "id": "conditioning-10",
+    "name": "Cool-Down Mobility",
+    "skill": "conditioning",
+    "level": "beginner",
+    "players": { "min": 1, "max": 18 },
+    "minutes": 8,
+    "equipment": ["none required"],
+    "setup": "Players spread out with space to stretch. Movements stay gentle.",
+    "steps": [
+      "Walk slowly around the court and let breathing settle.",
+      "Stretch the calves, hips, and shoulders without bouncing.",
+      "Hold each stretch in a comfortable range.",
+      "Finish with easy shoulder circles and a short check-in for any pain."
+    ],
+    "coachingCues": [
+      "Stretch to comfort, not to pain.",
+      "Keep breathing slow."
+    ],
+    "commonMistakes": [
+      "Bouncing in a stretch.",
+      "Skipping the cool-down after hard work."
+    ],
+    "makeEasier": "Use shorter holds.",
+    "makeHarder": "Add a second gentle round of the same stretches."
+  }
+]
