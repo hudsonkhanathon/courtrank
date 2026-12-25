@@ -1,0 +1,162 @@
+[
+  {
+    "id": "outreach-01",
+    "name": "Parent first contact email",
+    "audience": "parents",
+    "channel": "email",
+    "subject": "Volleyball lessons in {{area}}",
+    "body": "Hi {{first}},\n\nI'm {{coach}}, a volleyball coach working with players in {{area}}. I offer private and small-group lessons focused on clear skills, safe training, and steady progress.\n\nIf you want to talk about goals, schedule, or whether lessons are a good fit, reply to this email and I will send available times.\n\nThank you,\n{{coach}}"
+  },
+  {
+    "id": "outreach-02",
+    "name": "Player first contact email",
+    "audience": "players",
+    "channel": "email",
+    "subject": "Training help for your volleyball skills",
+    "body": "Hi {{first}},\n\nI'm {{coach}}. I coach volleyball players in {{area}} and help with serving, passing, setting, attacking, and defense.\n\nIf you want to work on a specific skill, reply and tell me what you want to improve. I can share lesson options and open times.\n\n{{coach}}"
+  },
+  {
+    "id": "outreach-03",
+    "name": "Club first contact email",
+    "audience": "clubs",
+    "channel": "email",
+    "subject": "Coaching support for {{area}} clubs",
+    "body": "Hello {{first}},\n\nI'm {{coach}}, a volleyball coach in {{area}}. I work with clubs that want extra skill sessions, clinic days, or help for players who need more reps.\n\nIf that would be useful for your program, reply with a good time to talk. I can explain how a session usually runs and what I need from the club.\n\nThank you,\n{{coach}}"
+  },
+  {
+    "id": "outreach-04",
+    "name": "School first contact email",
+    "audience": "schools",
+    "channel": "email",
+    "subject": "Volleyball clinic option for {{area}}",
+    "body": "Hello {{first}},\n\nI'm {{coach}}, a volleyball coach serving {{area}}. I can run a skills clinic or a short series for a school team or PE group, with age-appropriate drills and clear safety rules.\n\nIf your school is looking for outside volleyball instruction, reply and I will send a simple outline and possible dates.\n\nThank you,\n{{coach}}"
+  },
+  {
+    "id": "outreach-05",
+    "name": "Parent first contact call",
+    "audience": "parents",
+    "channel": "call",
+    "subject": "Introduce lessons and ask if a short talk is welcome",
+    "body": "Hi {{first}}, this is {{coach}}. I coach volleyball in {{area}}. I'm calling to introduce private and small-group lessons and to ask whether you want a short conversation about your player's goals. If now is not a good time, I can call back later or send details by email. If you prefer not to get future calls, just tell me and I will stop."
+  },
+  {
+    "id": "outreach-06",
+    "name": "Parent follow-up email",
+    "audience": "parents",
+    "channel": "email",
+    "subject": "Following up on volleyball lessons",
+    "body": "Hi {{first}},\n\nI wanted to follow up on my earlier note about volleyball lessons in {{area}}. There is no pressure to decide today.\n\nIf you still want details, reply with the player's age, current level, and a few times that work. If you are not interested, reply and say so, and I will not follow up again.\n\n{{coach}}"
+  },
+  {
+    "id": "outreach-07",
+    "name": "Club follow-up call",
+    "audience": "clubs",
+    "channel": "call",
+    "subject": "Follow up on clinic or extra session interest",
+    "body": "Hi {{first}}, this is {{coach}} from {{area}}. I'm following up on my earlier message about volleyball coaching support for your club. Do you have a few minutes to talk about dates, group size, or whether this is useful this season? If not, I can send a short email instead. If you do not want more calls, tell me and I will take you off my list."
+  },
+  {
+    "id": "outreach-08",
+    "name": "School follow-up email",
+    "audience": "schools",
+    "channel": "email",
+    "subject": "Checking in about a volleyball clinic",
+    "body": "Hello {{first}},\n\nI'm following up on my note about a volleyball clinic for your school in {{area}}. If the timing is wrong, that is fine.\n\nIf you want the outline, reply with the age group and whether you need a one-day clinic or a short series. I will send details and wait for your decision.\n\n{{coach}}"
+  },
+  {
+    "id": "outreach-09",
+    "name": "Parent clinic invite email",
+    "audience": "parents",
+    "channel": "email",
+    "subject": "Volleyball clinic invite in {{area}}",
+    "body": "Hi {{first}},\n\nI'm hosting a volleyball skills clinic in {{area}}. The session covers serving, passing, and court movement, with groups kept small enough for coaching feedback.\n\nIf you want the date, location, and price, reply to this email. Spots are filled in the order families confirm, and you can ask questions before you decide.\n\n{{coach}}"
+  },
+  {
+    "id": "outreach-10",
+    "name": "Player clinic invite email",
+    "audience": "players",
+    "channel": "email",
+    "subject": "Skills clinic for players in {{area}}",
+    "body": "Hi {{first}},\n\nI'm running a volleyball skills clinic in {{area}} for players who want extra reps on serve, pass, and attack footwork.\n\nIf you want to come, reply and I will send the date and what to bring. Ask a parent or guardian to confirm if you are under 18.\n\n{{coach}}"
+  },
+  {
+    "id": "outreach-11",
+    "name": "School clinic invite email",
+    "audience": "schools",
+    "channel": "email",
+    "subject": "Clinic dates for {{area}} school volleyball",
+    "body": "Hello {{first}},\n\nI have clinic dates available for school volleyball groups in {{area}}. A typical session includes a warm-up, skill stations, and a short coached game, with rest and water breaks built in.\n\nIf you want to review a sample plan, reply with the grade or age range and a preferred week. I will send the plan and wait for your approval.\n\n{{coach}}"
+  },
+  {
+    "id": "outreach-12",
+    "name": "Club clinic invite call",
+    "audience": "clubs",
+    "channel": "call",
+    "subject": "Invite the club to a skills clinic",
+    "body": "Hi {{first}}, this is {{coach}}. I'm calling clubs in {{area}} about an upcoming volleyball skills clinic. The clinic is optional, and I can send the plan, date, and cost by email if you want to review it with your staff. Would you like me to send that, or is this not a fit right now? If you prefer no more calls, tell me and I will stop."
+  },
+  {
+    "id": "outreach-13",
+    "name": "Parent pack renewal email",
+    "audience": "parents",
+    "channel": "email",
+    "subject": "Lesson pack renewal for {{first}}",
+    "body": "Hi {{first}},\n\nThe current lesson pack is almost finished. If you want to continue, I can renew the same pack or adjust the schedule.\n\nReply with whether you want to continue, pause, or stop. I will not charge or book new sessions until you confirm.\n\nThank you,\n{{coach}}"
+  },
+  {
+    "id": "outreach-14",
+    "name": "Player pack renewal call",
+    "audience": "players",
+    "channel": "call",
+    "subject": "Ask whether the player wants to continue lessons",
+    "body": "Hi {{first}}, this is {{coach}}. Your current lesson pack is nearly done. I'm calling to ask whether you want to keep training, change the schedule, or stop for now. If a parent or guardian needs to confirm, I can talk with them too. There is no need to decide on this call."
+  },
+  {
+    "id": "outreach-15",
+    "name": "Parent win-back email",
+    "audience": "parents",
+    "channel": "email",
+    "subject": "Lessons are still available in {{area}}",
+    "body": "Hi {{first}},\n\nIt has been a while since we last trained. If your player wants to return, I still have lesson times in {{area}}.\n\nIf you want to restart, reply with a few available days. If you prefer not to hear from me, reply and I will remove you from future notes.\n\n{{coach}}"
+  },
+  {
+    "id": "outreach-16",
+    "name": "Player win-back email",
+    "audience": "players",
+    "channel": "email",
+    "subject": "Want to train again?",
+    "body": "Hi {{first}},\n\nIf you want to get back into volleyball training, I can help you restart with a simple plan for the skills you care about.\n\nReply if you want to talk about times. If you are not interested, you can ignore this or ask me to stop emailing.\n\n{{coach}}"
+  },
+  {
+    "id": "outreach-17",
+    "name": "Club win-back email",
+    "audience": "clubs",
+    "channel": "email",
+    "subject": "Open to another clinic this season?",
+    "body": "Hello {{first}},\n\nWe worked together earlier, and I wanted to check whether your club in {{area}} wants another clinic or skill session this season.\n\nIf yes, reply with a few possible dates. If not, reply and I will not follow up.\n\nThank you,\n{{coach}}"
+  },
+  {
+    "id": "outreach-18",
+    "name": "Parent thank-you email",
+    "audience": "parents",
+    "channel": "email",
+    "subject": "Thank you for training with me",
+    "body": "Hi {{first}},\n\nThank you for trusting me with your player's volleyball training. I appreciate the time, communication, and effort that went into the sessions.\n\nIf you have feedback or questions about next steps, reply anytime.\n\n{{coach}}"
+  },
+  {
+    "id": "outreach-19",
+    "name": "Player thank-you email",
+    "audience": "players",
+    "channel": "email",
+    "subject": "Thanks for the work in practice",
+    "body": "Hi {{first}},\n\nThank you for the work you put into training. Showing up and practicing the details is what helps skills stick.\n\nIf you want notes on what to keep working on, reply and I will send a short list.\n\n{{coach}}"
+  },
+  {
+    "id": "outreach-20",
+    "name": "School thank-you call",
+    "audience": "schools",
+    "channel": "call",
+    "subject": "Thank the school after a clinic",
+    "body": "Hi {{first}}, this is {{coach}}. I'm calling to thank you and the school for hosting the volleyball clinic in {{area}}. If you have feedback on the session, I would like to hear it. If you want a short written recap, I can email one. Thank you again."
+  }
+]
