@@ -2,6 +2,9 @@
 
 Keep context small: read only the file needed for your change.
 
+Product/architecture blueprints: `docs/FITNESS_BLUEPRINT.md` (Coach + Player fitness, Clients & Finances, Mac/Apple/accessibility).
+Olympic video rubric & analysis machine: `docs/OLYMPIC_VIDEO_RUBRIC.md` (8-phase match rubric, course progression, 4-stage video pipeline).
+
 ## Architecture
 - **Backend**: `rust-core/` (zero-dep `std` Rust HTTP/1.1 + SSE server, embedded assets).
   - `src/main.rs` — CLI (`--port`, `--data-file`, `--dev-dir`).
