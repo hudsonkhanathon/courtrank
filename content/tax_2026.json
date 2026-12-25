@@ -1,0 +1,517 @@
+{
+  "year": 2026,
+  "checkedOn": "2026-12-25",
+  "notes": "Figures below were copied from official pages on irs.gov, ssa.gov, tax.ny.gov, and nyc.gov on 2026-12-25. married means married filing jointly. head means head of household. Bracket upTo is the top of that band; null means no upper limit. Rates are decimals. This file is a reference pack, not tax advice.",
+  "federal": {
+    "standardDeduction": {
+      "single": 16100,
+      "married": 32200,
+      "head": 24150
+    },
+    "brackets": {
+      "single": [
+        { "upTo": 12400, "rate": 0.10 },
+        { "upTo": 50400, "rate": 0.12 },
+        { "upTo": 105700, "rate": 0.22 },
+        { "upTo": 201775, "rate": 0.24 },
+        { "upTo": 256225, "rate": 0.32 },
+        { "upTo": 640600, "rate": 0.35 },
+        { "upTo": null, "rate": 0.37 }
+      ],
+      "married": [
+        { "upTo": 24800, "rate": 0.10 },
+        { "upTo": 100800, "rate": 0.12 },
+        { "upTo": 211400, "rate": 0.22 },
+        { "upTo": 403550, "rate": 0.24 },
+        { "upTo": 512450, "rate": 0.32 },
+        { "upTo": 768700, "rate": 0.35 },
+        { "upTo": null, "rate": 0.37 }
+      ],
+      "head": [
+        { "upTo": 17700, "rate": 0.10 },
+        { "upTo": 67450, "rate": 0.12 },
+        { "upTo": 105700, "rate": 0.22 },
+        { "upTo": 201750, "rate": 0.24 },
+        { "upTo": 256200, "rate": 0.32 },
+        { "upTo": 640600, "rate": 0.35 },
+        { "upTo": null, "rate": 0.37 }
+      ]
+    },
+    "qbi": {
+      "simpleForm": "Eligible owners of a sole proprietorship, partnership, S corporation, or certain trusts and estates may deduct up to 20 percent of qualified business income, plus 20 percent of qualified REIT dividends and qualified publicly traded partnership income. The deduction is generally limited to 20 percent of taxable income minus net capital gain. Wage, property, and specified-service limits can apply above the taxable-income thresholds. For tax years beginning after 2025, a minimum deduction for active qualified business income may also apply. Employee wages and C corporation income do not qualify. This is the simple form only; use IRS Forms 8995 or 8995-A for a full computation.",
+      "rate": 0.20,
+      "taxableIncomeThreshold": {
+        "single": 201750,
+        "married": 403500,
+        "head": 201750
+      },
+      "phaseInRangeEnd": {
+        "single": 276750,
+        "married": 553500,
+        "head": 276750
+      },
+      "minimumDeduction": {
+        "amount": 400,
+        "minimumActiveQbi": 1000,
+        "note": "Beginning in 2026, if the taxpayer has at least $1,000 of total qualified business income from an active trade or business, a minimum QBI deduction of $400 may apply."
+      }
+    }
+  },
+  "selfEmployment": {
+    "combinedRate": 0.153,
+    "socialSecurityRate": 0.124,
+    "medicareRate": 0.029,
+    "netEarningsFactor": 0.9235,
+    "socialSecurityWageBase": 184500,
+    "minimumNetEarnings": 400,
+    "deductibleHalf": 0.50,
+    "additionalMedicareTax": {
+      "rate": 0.009,
+      "threshold": {
+        "single": 200000,
+        "married": 250000,
+        "head": 200000,
+        "marriedSeparate": 125000
+      },
+      "note": "The 0.9 percent Additional Medicare Tax applies to self-employment income above the filing-status threshold. Thresholds are not indexed for inflation. If the taxpayer also has Medicare wages, those wages reduce the threshold used for self-employment income, but not below zero."
+    }
+  },
+  "newYorkState": {
+    "standardDeduction": {
+      "single": 8000,
+      "married": 16050,
+      "head": 11200,
+      "singleDependent": 3100
+    },
+    "brackets": {
+      "single": [
+        { "upTo": 8500, "rate": 0.039 },
+        { "upTo": 11700, "rate": 0.044 },
+        { "upTo": 13900, "rate": 0.0515 },
+        { "upTo": 80650, "rate": 0.054 },
+        { "upTo": 215400, "rate": 0.059 },
+        { "upTo": 1077550, "rate": 0.0685 },
+        { "upTo": 5000000, "rate": 0.0965 },
+        { "upTo": 25000000, "rate": 0.103 },
+        { "upTo": null, "rate": 0.109 }
+      ],
+      "married": [
+        { "upTo": 17150, "rate": 0.039 },
+        { "upTo": 23600, "rate": 0.044 },
+        { "upTo": 27900, "rate": 0.0515 },
+        { "upTo": 161550, "rate": 0.054 },
+        { "upTo": 323200, "rate": 0.059 },
+        { "upTo": 2155350, "rate": 0.0685 },
+        { "upTo": 5000000, "rate": 0.0965 },
+        { "upTo": 25000000, "rate": 0.103 },
+        { "upTo": null, "rate": 0.109 }
+      ],
+      "head": [
+        { "upTo": 12800, "rate": 0.039 },
+        { "upTo": 17650, "rate": 0.044 },
+        { "upTo": 20900, "rate": 0.0515 },
+        { "upTo": 107650, "rate": 0.054 },
+        { "upTo": 269300, "rate": 0.059 },
+        { "upTo": 1616450, "rate": 0.0685 },
+        { "upTo": 5000000, "rate": 0.0965 },
+        { "upTo": 25000000, "rate": 0.103 },
+        { "upTo": null, "rate": 0.109 }
+      ]
+    },
+    "taxBenefitRecapture": "If New York adjusted gross income is more than $107,650, the ordinary New York State tax table or tax rate schedule is not the final computation. The taxpayer must use the New York State tax computation worksheets. Those worksheets recapture the benefit of lower bracket rates so that, as income rises, tax moves toward a flatter tax on taxable income. New York describes this as a supplemental tax that recaptures the tax benefit that results from income being taxed at less than the top marginal rate. The 2026 IT-201 instructions still use the $107,650 New York adjusted gross income trigger.",
+    "recaptureTriggerNyagi": 107650
+  },
+  "newYorkCity": {
+    "residentBrackets": {
+      "single": [
+        { "upTo": 12000, "rate": 0.03078 },
+        { "upTo": 25000, "rate": 0.03762 },
+        { "upTo": 50000, "rate": 0.03819 },
+        { "upTo": null, "rate": 0.03876 }
+      ],
+      "married": [
+        { "upTo": 21600, "rate": 0.03078 },
+        { "upTo": 45000, "rate": 0.03762 },
+        { "upTo": 90000, "rate": 0.03819 },
+        { "upTo": null, "rate": 0.03876 }
+      ],
+      "head": [
+        { "upTo": 14400, "rate": 0.03078 },
+        { "upTo": 30000, "rate": 0.03762 },
+        { "upTo": 60000, "rate": 0.03819 },
+        { "upTo": null, "rate": 0.03876 }
+      ]
+    },
+    "note": "These are the 2026 New York City resident tax rate schedule amounts in the New York State IT-201 instructions. A December 8, 2026 nyc.gov news release proposed higher city rates for some high-income residents. That proposal is not treated as enacted here because the 2026 IT-201 instructions still print the schedule above."
+  },
+  "mctmt": {
+    "appliesTo": "Self-employed individuals, including partners, with net earnings from self-employment allocated to Zone 1 or Zone 2 of the Metropolitan Commuter Transportation District.",
+    "thresholdComputedIndividually": true,
+    "thresholdNote": "The $150,000 threshold is computed on an individual basis for each zone, even on a joint return. A person can owe MCTMT in both zones. If allocated net earnings in a zone are $150,000 or less, MCTMT for that zone is not due.",
+    "zones": {
+      "zone1": {
+        "rate": 0.0060,
+        "threshold": 150000,
+        "counties": [
+          "New York (Manhattan)",
+          "Bronx",
+          "Kings (Brooklyn)",
+          "Queens",
+          "Richmond (Staten Island)"
+        ]
+      },
+      "zone2": {
+        "rate": 0.0034,
+        "threshold": 150000,
+        "counties": [
+          "Rockland",
+          "Nassau",
+          "Suffolk",
+          "Orange",
+          "Putnam",
+          "Dutchess",
+          "Westchester"
+        ]
+      }
+    }
+  },
+  "dueDates": [
+    {
+      "jurisdiction": "federal",
+      "taxYear": 2026,
+      "installment": 1,
+      "period": "January 1 through March 31, 2026",
+      "date": "2026-04-15"
+    },
+    {
+      "jurisdiction": "federal",
+      "taxYear": 2026,
+      "installment": 2,
+      "period": "April 1 through May 31, 2026",
+      "date": "2026-06-15"
+    },
+    {
+      "jurisdiction": "federal",
+      "taxYear": 2026,
+      "installment": 3,
+      "period": "June 1 through August 31, 2026",
+      "date": "2026-09-15"
+    },
+    {
+      "jurisdiction": "federal",
+      "taxYear": 2026,
+      "installment": 4,
+      "period": "September 1 through December 31, 2026",
+      "date": "2027-01-15"
+    },
+    {
+      "jurisdiction": "newYork",
+      "covers": ["newYorkState", "newYorkCity", "mctmt"],
+      "taxYear": 2026,
+      "installment": 1,
+      "date": "2026-04-15"
+    },
+    {
+      "jurisdiction": "newYork",
+      "covers": ["newYorkState", "newYorkCity", "mctmt"],
+      "taxYear": 2026,
+      "installment": 2,
+      "date": "2026-06-15"
+    },
+    {
+      "jurisdiction": "newYork",
+      "covers": ["newYorkState", "newYorkCity", "mctmt"],
+      "taxYear": 2026,
+      "installment": 3,
+      "date": "2026-09-15"
+    },
+    {
+      "jurisdiction": "newYork",
+      "covers": ["newYorkState", "newYorkCity", "mctmt"],
+      "taxYear": 2026,
+      "installment": 4,
+      "date": "2027-01-15"
+    }
+  ],
+  "dueDateNotes": {
+    "weekendHolidayRule": "If an estimated-tax due date falls on a Saturday, Sunday, or legal holiday, the payment is on time if made on the next business day.",
+    "federalJanuaryPaymentException": null,
+    "newYorkJanuaryPaymentException": "New York IT-2105-I (2026) says that if the taxpayer files the 2026 New York State income tax return on or before January 31, 2027, and pays the full balance due, the January 15, 2027 installment is not required."
+  },
+  "sources": [
+    {
+      "covers": "federal.standardDeduction",
+      "url": "https://www.irs.gov/publications/p505",
+      "quotedFigure": "Single or Married filing separately—$16,100. Married filing jointly or Qualifying surviving spouse—$32,200. Head of household—$24,150.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "federal.standardDeduction",
+      "url": "https://www.irs.gov/irb/2025-45_IRB",
+      "quotedFigure": "Married Individuals Filing Joint Returns and Surviving Spouses $32,200; Heads of Households $24,150; Unmarried Individuals $16,100.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "federal.brackets.single",
+      "url": "https://www.irs.gov/publications/p505",
+      "quotedFigure": "Schedule X Single: 10% not over $12,400; 12% over $12,400 but not over $50,400; 22% over $50,400 but not over $105,700; 24% over $105,700 but not over $201,775; 32% over $201,775 but not over $256,225; 35% over $256,225 but not over $640,600; 37% over $640,600.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "federal.brackets.married",
+      "url": "https://www.irs.gov/publications/p505",
+      "quotedFigure": "Schedule Y-1 Married filing jointly: 10% not over $24,800; 12% over $24,800 but not over $100,800; 22% over $100,800 but not over $211,400; 24% over $211,400 but not over $403,550; 32% over $403,550 but not over $512,450; 35% over $512,450 but not over $768,700; 37% over $768,700.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "federal.brackets.head",
+      "url": "https://www.irs.gov/publications/p505",
+      "quotedFigure": "Schedule Z Head of household: 10% not over $17,700; 12% over $17,700 but not over $67,450; 22% over $67,450 but not over $105,700; 24% over $105,700 but not over $201,750; 32% over $201,750 but not over $256,200; 35% over $256,200 but not over $640,600; 37% over $640,600.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "federal.brackets",
+      "url": "https://www.irs.gov/irb/2025-45_IRB",
+      "quotedFigure": "Rev. Proc. 2025-32 Tables 1-3 print the same 2026 taxable-income breakpoints and rates for married filing jointly, heads of households, and unmarried individuals.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "selfEmployment.combinedRate",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+      "quotedFigure": "The self-employment tax rate is 15.3%. The rate consists of two parts: 12.4% for social security and 2.9% for Medicare.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "selfEmployment.socialSecurityRate",
+      "url": "https://www.irs.gov/pub/irs-pdf/f1040sse.pdf",
+      "quotedFigure": "Multiply the smaller of line 6 or line 9 by 12.4% (0.124).",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "selfEmployment.medicareRate",
+      "url": "https://www.irs.gov/pub/irs-pdf/f1040sse.pdf",
+      "quotedFigure": "Multiply line 6 by 2.9% (0.029).",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "selfEmployment.netEarningsFactor",
+      "url": "https://www.irs.gov/pub/irs-pdf/f1040sse.pdf",
+      "quotedFigure": "If line 3 is more than zero, multiply line 3 by 92.35% (0.9235).",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "selfEmployment.netEarningsFactor",
+      "url": "https://www.irs.gov/taxtopics/tc554",
+      "quotedFigure": "Generally, the amount subject to self-employment tax is 92.35% of your net earnings from self-employment.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "selfEmployment.socialSecurityWageBase",
+      "url": "https://www.ssa.gov/benefits/retirement/planner/maxtax.html",
+      "quotedFigure": "2026 maximum taxable earnings: $184,500.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "selfEmployment.socialSecurityWageBase",
+      "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html",
+      "quotedFigure": "Social Security (OASDI only) maximum taxable earnings 2026: $184,500. Self-employed tax rate 2026: 15.30%.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "selfEmployment.socialSecurityWageBase",
+      "url": "https://www.irs.gov/pub/irs-pdf/f1040sse.pdf",
+      "quotedFigure": "Maximum amount of combined wages and self-employment earnings subject to social security tax ... for 2026 ... $184,500.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "selfEmployment.minimumNetEarnings",
+      "url": "https://www.irs.gov/taxtopics/tc554",
+      "quotedFigure": "You usually must pay self-employment tax if you had net earnings from self-employment of $400 or more.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "selfEmployment.deductibleHalf",
+      "url": "https://www.irs.gov/pub/irs-pdf/f1040sse.pdf",
+      "quotedFigure": "Deduction for one-half of self-employment tax. Multiply line 12 by 50% (0.50).",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "selfEmployment.additionalMedicareTax",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+      "quotedFigure": "Additional 0.9% Medicare Tax thresholds: Married filing jointly $250,000; Married filing separate $125,000; Single $200,000; Head of household $200,000.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "selfEmployment.additionalMedicareTax",
+      "url": "https://www.irs.gov/pub/irs-pdf/i1040sse.pdf",
+      "quotedFigure": "A 0.9% Additional Medicare Tax may apply if Schedule SE line 6 exceeds Married filing jointly $250,000; Married filing separately $125,000; Single, Head of household, or Qualifying surviving spouse $200,000.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "federal.qbi.rate",
+      "url": "https://www.irs.gov/newsroom/qualified-business-income-deduction",
+      "quotedFigure": "The deduction allows eligible taxpayers to deduct up to 20 percent of their QBI, plus 20 percent of qualified REIT dividends and qualified PTP income. The deduction is limited to the lesser of the QBI component plus the REIT/PTP component or 20 percent of the taxpayer's taxable income minus net capital gain.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "federal.qbi.taxableIncomeThreshold",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+      "quotedFigure": "2026 QBI threshold / phase-in range: Married filing jointly $403,500 / $553,500; All Other Returns $201,750 / $276,750.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "federal.qbi.taxableIncomeThreshold",
+      "url": "https://www.irs.gov/irb/2025-45_IRB",
+      "quotedFigure": "For taxable years beginning in 2026, the threshold amounts under § 199A(e)(2) and phase-in range amounts: Married Individuals Filing Joint Returns $403,500 and $553,500; All Other Returns $201,750 and $276,750.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "federal.qbi.minimumDeduction",
+      "url": "https://www.irs.gov/publications/p505",
+      "quotedFigure": "Beginning in 2026, if you have a minimum of $1,000 in total qualified business income from an active trade or business, you may be able to claim a minimum QBID of $400.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "federal.qbi.minimumDeduction",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+      "quotedFigure": "Section 70105 of the OBBBA amended § 199A(i) to add a minimum deduction of $400. Additionally, a taxpayer will be required to have a minimum of $1,000 of qualified business income to be eligible for the deduction, effective for taxable years beginning after December 31, 2025.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "newYorkState.standardDeduction",
+      "url": "https://www.tax.ny.gov/pit/file/standard_deductions.htm",
+      "quotedFigure": "2026 standard deductions: Single (cannot be claimed as a dependent) $8,000; Single (can be claimed as a dependent) $3,100; Married filing joint return $16,050; Head of household $11,200.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "newYorkState.standardDeduction",
+      "url": "https://www.tax.ny.gov/forms/html-instructions/2026/it/it201i-2026.htm",
+      "quotedFigure": "New York State standard deduction table: Single item C No $8,000; Married filing joint return $16,050; Head of household $11,200; Single item C Yes $3,100.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "newYorkState.brackets.single",
+      "url": "https://www.tax.ny.gov/forms/html-instructions/2026/it/it201i-2026.htm",
+      "quotedFigure": "Single: 3.9% over $0 but not over $8,500; 4.4% to $11,700; 5.15% to $13,900; 5.4% to $80,650; 5.9% to $215,400; 6.85% to $1,077,550; 9.65% to $5,000,000; 10.3% to $25,000,000; 10.9% over $25,000,000.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "newYorkState.brackets.married",
+      "url": "https://www.tax.ny.gov/forms/html-instructions/2026/it/it201i-2026.htm",
+      "quotedFigure": "Married filing jointly: 3.9% over $0 but not over $17,150; 4.4% to $23,600; 5.15% to $27,900; 5.4% to $161,550; 5.9% to $323,200; 6.85% to $2,155,350; 9.65% to $5,000,000; 10.3% to $25,000,000; 10.9% over $25,000,000.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "newYorkState.brackets.head",
+      "url": "https://www.tax.ny.gov/forms/html-instructions/2026/it/it201i-2026.htm",
+      "quotedFigure": "Head of household: 3.9% over $0 but not over $12,800; 4.4% to $17,650; 5.15% to $20,900; 5.4% to $107,650; 5.9% to $269,300; 6.85% to $1,616,450; 9.65% to $5,000,000; 10.3% to $25,000,000; 10.9% over $25,000,000.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "newYorkState.taxBenefitRecapture",
+      "url": "https://www.tax.ny.gov/forms/html-instructions/2026/it/it201i-2026.htm",
+      "quotedFigure": "Is line 33 (your New York adjusted gross income) $107,650 or less? If No, see Tax computation – New York adjusted gross income of more than $107,650.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "newYorkState.taxBenefitRecapture",
+      "url": "https://www.tax.ny.gov/data/stats/ter/fiscal-year26/personal-income-tax.htm",
+      "quotedFigure": "If New York adjusted gross income exceeds $107,650, then taxpayers must also compute a supplemental tax that recaptures the tax benefit that results from income being taxed at less than the top marginal rate.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "newYorkCity.residentBrackets.married",
+      "url": "https://www.tax.ny.gov/forms/html-instructions/2026/it/it201i-2026.htm",
+      "quotedFigure": "NYC married filing jointly: 3.078% over $0 but not over $21,600; 3.762% to $45,000; 3.819% to $90,000; 3.876% over $90,000.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "newYorkCity.residentBrackets.single",
+      "url": "https://www.tax.ny.gov/forms/html-instructions/2026/it/it201i-2026.htm",
+      "quotedFigure": "NYC single: 3.078% over $0 but not over $12,000; 3.762% to $25,000; 3.819% to $50,000; 3.876% over $50,000.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "newYorkCity.residentBrackets.head",
+      "url": "https://www.tax.ny.gov/forms/html-instructions/2026/it/it201i-2026.htm",
+      "quotedFigure": "NYC head of household: 3.078% over $0 but not over $14,400; 3.762% to $30,000; 3.819% to $60,000; 3.876% over $60,000.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "newYorkCity.note",
+      "url": "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-calls-to-tax-the-rich-to-cut-our-costs--",
+      "quotedFigure": "Proposed City Income Tax on Millionaires: increasing the city rate from 3.876% to 5.876% for incomes between $1 million and $2.5 million, and to 6.876% over $2.5 million. This page presents the change as a proposal.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "mctmt.zones",
+      "url": "https://www.tax.ny.gov/bus/mctmt/selfemp.htm",
+      "quotedFigure": "Zone 1: New York (Manhattan), Bronx, Kings (Brooklyn), Queens, and Richmond (Staten Island). Zone 2: Rockland, Nassau, Suffolk, Orange, Putnam, Dutchess, and Westchester.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "mctmt.zones.zone1.rate",
+      "url": "https://www.tax.ny.gov/pdf/2026/inc/it2105i_2026.pdf",
+      "quotedFigure": ".60% (.0060) of an individual’s net earnings from self-employment allocated to Zone 1 of the MCTD, if such earnings exceed $150,000.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "mctmt.zones.zone2.rate",
+      "url": "https://www.tax.ny.gov/pdf/2026/inc/it2105i_2026.pdf",
+      "quotedFigure": ".34% (.0034) of an individual’s net earnings from self-employment allocated to Zone 2 of the MCTD, if such earnings exceed $150,000.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "mctmt.zones.threshold",
+      "url": "https://www.tax.ny.gov/pit/file/nyc_yonkers_residents.htm",
+      "quotedFigure": "The threshold is $50,000 for tax years 2025 and prior. $150,000 for tax year 2026 and after. The threshold is computed on an individual basis for each zone, even if you file a joint income tax return.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "mctmt.zones",
+      "url": "https://www.tax.ny.gov/forms/html-instructions/2026/it/it201i-2026.htm",
+      "quotedFigure": "If an individual’s net earnings from self-employment allocated to either zone exceed $150,000 for the tax year, then you are subject to the MCTMT. Line 54c: Multiply the amount on line 54a by 0.60% (0.0060). Line 54d: Multiply the amount on line 54b by 0.34% (0.0034).",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "dueDates.federal",
+      "url": "https://www.irs.gov/publications/p505",
+      "quotedFigure": "Tax year 2026 due dates: April 15, 2026; June 15, 2026; Sept. 15, 2026; Jan. 15, 2027.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "dueDates.federal",
+      "url": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf",
+      "quotedFigure": "1st payment April 15, 2026; 2nd payment June 15, 2026; 3rd payment Sept. 15, 2026; 4th payment Jan. 15, 2027.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "dueDates.newYork",
+      "url": "https://www.tax.ny.gov/pdf/2026/inc/it2105i_2026.pdf",
+      "quotedFigure": "Generally, you must make your first payment of 2026 estimated tax by April 15, 2026. You can pay all your estimated tax with the first voucher or pay it in four equal installments on April 15, June 15, September 15, 2026, and January 15, 2027.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "dueDateNotes.newYorkJanuaryPaymentException",
+      "url": "https://www.tax.ny.gov/pdf/2026/inc/it2105i_2026.pdf",
+      "quotedFigure": "If you file your 2026 New York State income tax return on or before January 31, 2027, and pay the full balance of tax due, you do not have to make any payment which would otherwise be due on January 15, 2027.",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "covers": "dueDateNotes.weekendHolidayRule",
+      "url": "https://www.irs.gov/publications/p505",
+      "quotedFigure": "If the due date for an estimated tax payment falls on a Saturday, Sunday, or legal holiday, the payment will be on time if you make it on the next day that isn’t a Saturday, Sunday, or a holiday.",
+      "checkedOn": "2026-12-25"
+    }
+  ],
+  "unconfirmed": [
+    {
+      "item": "dueDateNotes.federalJanuaryPaymentException",
+      "reason": "IRS Publication 505 (2026) says the January 15, 2027 installment is not required if the taxpayer files the 2026 Form 1040 or 1040-SR by January 31, 2027 and pays the rest of the tax owed. The 2026 Form 1040-ES says the same installment is not required if the taxpayer files the 2026 tax return by February 1, 2027 and pays the entire balance due. Because the two official IRS pages disagree, the federal January skip-payment filing date is left null."
+    },
+    {
+      "item": "newYorkCity.proposedHighIncomeRates",
+      "reason": "A December 8, 2026 nyc.gov mayor's office release proposed raising the NYC resident rate above 3.876% for some incomes over $1 million. The 2026 IT-201 instructions on tax.ny.gov still print the four-bracket resident schedule ending at 3.876%. No official page confirmed that the proposal was enacted for tax year 2026, so those proposed rates were not entered as current brackets."
+    }
+  ]
+}
